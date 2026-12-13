@@ -1,12 +1,11 @@
 {
-"generated": "2026-12-13 14:38 UTC",
+"generated": "2026-12-13 14:42 UTC",
 "count": 50,
 "status": {
 "Arbeitsagentur": "ok (133)",
 "Arbetsförmedlingen": "ok (101)",
 "EURAXESS": "ok (54)",
 "Apify": "off: add the APIFY_TOKEN secret",
-"thyssenkrupp Steel Europe": "error: 429 Client Error: Too Many Requests for url: https://steeleurope.wd3.myworkdayjobs.com/wday/cxs/steeleurope/Job_Board/jobs",
 "SSAB": "ok (0)",
 "Calderys": "ok (0)"
 },
