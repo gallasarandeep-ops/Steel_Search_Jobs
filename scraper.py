@@ -387,25 +387,21 @@ def src_arbeitsagentur(s, status):
             data = _ba_get({"was": q, "angebotsart": 1, "veroeffentlichtseit": s.get("days", 7),
                             "size": s.get("size", 50), "page": 1, "pav": "false"})
             items = data.get("stellenangebote") or data.get("ergebnisliste") or data.get("ergebnisse") or []
-            if q == s["queries"][0]:
-                print(f"[Arbeitsagentur] {BA_PATHS[0]} keys {list(data)[:8]}; item keys {list(items[0])[:30] if items else None}")
-                if items:
-                    print("[Arbeitsagentur] sample", json.dumps(items[0], ensure_ascii=False)[:900])
             for it in items:
                 refnr = it.get("refnr") or it.get("referenznummer") or ""
                 url = it.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}"
-                ort = it.get("arbeitsort") or (it.get("arbeitsorte") or [{}])[0] or {}
+                ort = it.get("arbeitsort") or {}
+                if not ort and it.get("stellenlokationen"):
+                    ort = (it["stellenlokationen"][0] or {}).get("adresse", {})
                 if isinstance(ort, list):
                     ort = ort[0] if ort else {}
-                loc = ", ".join(x for x in [ort.get("ort", ""), ort.get("land", "")] if x)
-                title = (it.get("titel") or it.get("stellenangebotsTitel") or it.get("stellenbezeichnung")
-                         or it.get("jobtitel") or it.get("beruf", ""))
-                emp = it.get("arbeitgeber") or it.get("arbeitgeberName") or ""
-                if isinstance(emp, dict):
-                    emp = emp.get("name", "")
+                loc = ", ".join(x for x in [ort.get("ort", ""), "Germany"] if x)
+                title = (it.get("titel") or it.get("stellenangebotsTitel") or it.get("beruf") or it.get("hauptberuf", ""))
+                emp = it.get("arbeitgeber") or it.get("firma") or ""
+                berufe = " ".join(filter(None, [it.get("hauptberuf"), it.get("alternativBeruf1"), " ".join(it.get("alleBerufe") or [])]))
                 out.append(make_job(title, emp, loc, "DE", url,
-                                    it.get("aktuelleVeroeffentlichungsdatum") or it.get("veroeffentlichungsdatum") or it.get("eintrittsdatum"),
-                                    "Arbeitsagentur", it.get("beruf", "")))
+                                    it.get("datumErsteVeroeffentlichung") or it.get("aktuelleVeroeffentlichungsdatum") or it.get("eintrittsdatum"),
+                                    "Arbeitsagentur", berufe))
         except Exception as e:
             errs.append(f"{q}: {e}")
     return out, errs
