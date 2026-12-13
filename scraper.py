@@ -386,9 +386,11 @@ def src_arbeitsagentur(s, status):
         try:
             data = _ba_get({"was": q, "angebotsart": 1, "veroeffentlichtseit": s.get("days", 7),
                             "size": s.get("size", 50), "page": 1, "pav": "false"})
-            items = data.get("stellenangebote") or data.get("ergebnisse") or data.get("jobs") or []
-            if not items and q == s["queries"][0]:
-                print(f"[Arbeitsagentur] {BA_PATHS[0]} answered with keys {list(data)[:12]} for '{q}'")
+            items = data.get("stellenangebote") or data.get("ergebnisliste") or data.get("ergebnisse") or []
+            if q == s["queries"][0]:
+                print(f"[Arbeitsagentur] {BA_PATHS[0]} keys {list(data)[:8]}; item keys {list(items[0])[:30] if items else None}")
+                if items:
+                    print("[Arbeitsagentur] sample", json.dumps(items[0], ensure_ascii=False)[:900])
             for it in items:
                 refnr = it.get("refnr") or it.get("referenznummer") or ""
                 url = it.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}"
@@ -396,7 +398,8 @@ def src_arbeitsagentur(s, status):
                 if isinstance(ort, list):
                     ort = ort[0] if ort else {}
                 loc = ", ".join(x for x in [ort.get("ort", ""), ort.get("land", "")] if x)
-                title = it.get("titel") or it.get("stellenangebotsTitel") or it.get("beruf", "")
+                title = (it.get("titel") or it.get("stellenangebotsTitel") or it.get("stellenbezeichnung")
+                         or it.get("jobtitel") or it.get("beruf", ""))
                 emp = it.get("arbeitgeber") or it.get("arbeitgeberName") or ""
                 if isinstance(emp, dict):
                     emp = emp.get("name", "")
