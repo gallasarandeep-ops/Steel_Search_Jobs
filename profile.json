@@ -1,0 +1,82 @@
+{
+  "_comment": "Your CV facts used for scoring and tailoring. Only edit if your CV changes. Contact details are deliberately NOT stored here (public repo).",
+  "name": "Kusuma Himachala Sarandeep Galla",
+
+  "skills": [
+    {"label": "Steelmaking (EAF-LF-RH)", "terms": ["eaf", "electric arc", "lichtbogenofen", "elektrostahl", "steelmaking", "stahlerzeugung", "stahlwerk", "steel plant", "steel shop", "aciérie", "stålverk"]},
+    {"label": "Secondary metallurgy", "terms": ["secondary metallurgy", "sekundärmetallurgie", "ladle", "pfannenofen", "vacuum degas", "vakuumentgas", "rh-anlage", "rh degass", "métallurgie secondaire"]},
+    {"label": "Continuous casting", "terms": ["continuous casting", "stranggie", "strangguss", "coulée continue"]},
+    {"label": "Hot rolling / forming", "terms": ["hot rolling", "warmwalz", "walzwerk", "rolling mill", "umformtechnik", "metal forming", "forging", "schmiede", "laminage"]},
+    {"label": "Steel cleanliness / inclusions", "terms": ["inclusion", "einschl", "reinheitsgrad", "cleanliness", "clean steel"]},
+    {"label": "Slag chemistry", "terms": ["slag", "schlacke", "laitier"]},
+    {"label": "Bearing steel 100Cr6", "terms": ["100cr6", "bearing steel", "wälzlager", "waelzlager", "bearing"]},
+    {"label": "Thermodynamic modelling (FactSage)", "terms": ["factsage", "thermodynam", "thermo-calc", "thermocalc", "calphad", "phase diagram", "phasendiagramm"]},
+    {"label": "SEM-EDS", "terms": ["sem", "rem", "eds", "edx", "rasterelektronen", "scanning electron"]},
+    {"label": "Metallography", "terms": ["metallograph", "metallografie", "schliff", "gefüge", "microstructure", "mikrostruktur", "optical microscop", "lichtmikroskop"]},
+    {"label": "Hardness testing", "terms": ["hardness", "härteprüf", "haerte", "härte", "vickers", "rockwell", "brinell"]},
+    {"label": "Materials testing", "terms": ["materials testing", "werkstoffprüf", "material testing", "prüflabor", "testing laboratory", "test lab", "werkstoffanalytik", "materialprüf"]},
+    {"label": "Failure / damage analysis", "terms": ["failure analysis", "schadensanalyse", "schadensfall", "damage analysis", "fractograph", "fraktograf"]},
+    {"label": "Corrosion", "terms": ["corrosion", "korrosion"]},
+    {"label": "Root cause analysis", "terms": ["root cause", "ursachenanalyse", "rca", "8d", "ishikawa", "5 why", "5-why"]},
+    {"label": "CAPA", "terms": ["capa", "corrective action", "korrekturmaßnahm", "preventive action"]},
+    {"label": "Incoming inspection", "terms": ["incoming inspection", "incoming goods", "wareneingang", "eingangsprüfung"]},
+    {"label": "Supplier quality", "terms": ["supplier quality", "lieferantenqualität", "lieferantenmanagement", "supplier development"]},
+    {"label": "Quality assurance", "terms": ["quality assurance", "qualitätssicherung", "quality control", "qualitätskontrolle", "assurance qualité", "kvalitetssäkring"]},
+    {"label": "Process optimisation", "terms": ["process optimi", "prozessoptimierung", "optimierung", "continuous improvement", "kontinuierliche verbesserung"]},
+    {"label": "Production data analysis (Excel)", "terms": ["excel", "data analysis", "datenanalyse", "statistic", "statisti", "kpi", "level 2", "level-2"]},
+    {"label": "Test reports / documentation", "terms": ["test report", "prüfbericht", "documentation", "dokumentation"]},
+    {"label": "Mechanical engineering / FEA", "terms": ["mechanical engineering", "maschinenbau", "finite element", "fea", "fem"]},
+    {"label": "Aluminium composites (BSc thesis)", "terms": ["aluminium", "aluminum", "composite", "verbundwerkstoff", "tribolog", "machining"]},
+    {"label": "Research / scientific work", "terms": ["research", "forschung", "wissenschaftlich", "phd", "doktorand", "promotion", "publication", "publikation"]}
+  ],
+
+  "gap_terms": [
+    ["Thermo-Calc / DICTRA", ["thermo-calc", "dictra"]], ["NDT / ZfP", ["ndt", "zfp", "zerstörungsfrei", "non-destructive", "ultrasonic", "ultraschall"]],
+    ["Tensile / mechanical testing", ["tensile", "zugversuch", "zugprüf", "charpy", "kerbschlag", "fatigue", "ermüdung"]],
+    ["XRD", ["xrd", "x-ray diffraction", "röntgendiffrakt"]], ["EBSD", ["ebsd"]], ["TEM", ["tem ", "transmission electron"]],
+    ["Spectrometry (OES/XRF)", ["oes", "spark spectro", "funkenspektro", "xrf", "rfa", "spektrometr"]],
+    ["FMEA", ["fmea"]], ["SPC", ["spc", "statistical process control", "statistische prozessregelung"]],
+    ["Six Sigma / Lean", ["six sigma", "lean"]], ["IATF 16949", ["iatf"]], ["ISO 9001", ["iso 9001"]], ["ISO/IEC 17025", ["17025"]],
+    ["PPAP / APQP", ["ppap", "apqp"]], ["VDA 6.3", ["vda 6.3", "vda6.3"]], ["DoE", ["design of experiment", "doe", "versuchsplanung"]],
+    ["SAP", ["sap"]], ["Python / MATLAB", ["python", "matlab"]], ["Minitab", ["minitab"]],
+    ["Heat treatment", ["heat treatment", "wärmebehandlung", "härterei", "traitement thermique"]],
+    ["Welding", ["welding", "schweiß", "schweiss", "soudage"]], ["Powder metallurgy / AM", ["powder metallurgy", "pulvermetallurgie", "additive manufacturing", "additive fertigung", "3d print"]],
+    ["Superalloys / Ni-base", ["superalloy", "nickel-base", "nickelbasis", "inconel"]], ["Titanium", ["titanium", "titan"]],
+    ["Copper / non-ferrous", ["copper", "kupfer", "non-ferrous", "nichteisen"]], ["Investment casting / foundry", ["investment casting", "feinguss", "foundry", "gießerei", "giesserei"]],
+    ["Hydrogen / DRI", ["hydrogen", "wasserstoff", "dri", "direct reduc", "direktreduktion"]], ["Batteries / electrochemistry", ["battery", "batterie", "electrochem", "elektrochem"]],
+    ["CAD", ["cad", "catia", "solidworks", "creo"]], ["Driving licence", ["führerschein", "driving licen"]]
+  ],
+
+  "bullets": [
+    {"id": "dew_otot", "tags": ["steelmaking", "process", "quality", "research", "inclusion", "rca"], "en": "Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).", "de": "Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW)."},
+    {"id": "dew_chain", "tags": ["steelmaking", "process", "production"], "en": "Monitored the EAF - ladle furnace - continuous casting - hot rolling chain with process KPIs and initiated corrective actions (DEW).", "de": "Überwachung der Prozesskette EAF - Pfannenofen - Stranggießen - Warmwalzen mit prozessspezifischen KPIs und Einleitung von Korrekturmaßnahmen (DEW)."},
+    {"id": "dew_sem", "tags": ["testing", "inclusion", "research", "materials"], "en": "Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).", "de": "Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW)."},
+    {"id": "dew_data", "tags": ["data", "process", "quality"], "en": "Evaluated industrial production data (Primetals Level 2, Excel pivot and statistics) to identify process instabilities (DEW).", "de": "Auswertung industrieller Produktionsdaten (Primetals Level 2, Excel-Pivot und Statistik) zur Identifikation von Prozessinstabilitäten (DEW)."},
+    {"id": "horn_test", "tags": ["testing", "lab", "materials", "quality"], "en": "Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).", "de": "Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."},
+    {"id": "horn_report", "tags": ["lab", "quality", "data", "testing"], "en": "Documented measurement data in Excel databases and wrote test reports supporting QA release decisions (Horn & Co. Gruppe).", "de": "Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."},
+    {"id": "amara_inc", "tags": ["quality", "supplier"], "en": "Ran incoming goods inspection of raw materials and components (dimensions, specifications, structural integrity) (Amara Raja).", "de": "Wareneingangsprüfung von Rohstoffen und Komponenten (Maßhaltigkeit, Spezifikationen, strukturelle Integrität) (Amara Raja)."},
+    {"id": "amara_capa", "tags": ["quality", "supplier", "rca"], "en": "Supported supplier CAPA to resolve recurring quality deviations (Amara Raja).", "de": "Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja)."},
+    {"id": "thesis", "tags": ["research", "steelmaking", "materials"], "en": "Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions.", "de": "Masterarbeit (Note 1,3): Prozessoptimierung der 100Cr6-Herstellung bei DEW Siegen mit FactSage-Modellierung von Schlacke und Einschlüssen."}
+  ],
+
+  "tracks": {
+    "Metallurgy & Process": {"lead": ["dew_otot", "dew_chain", "dew_data"], "headline_en": "Process Metallurgist (M.Sc.) | Steelmaking & Secondary Metallurgy", "headline_de": "Metallurge / Prozessingenieur (M.Sc.) | Stahlerzeugung & Sekundärmetallurgie",
+      "summary_en": "Metallurgist with an M.Sc. in Metallic Materials Technology (TU Bergakademie Freiberg) and industrial experience across the EAF-LF-RH-CC-hot rolling route at Deutsche Edelstahlwerke, where my thesis (grade 1.3) cut total oxygen in 100Cr6 from 12 to 7 ppm.",
+      "summary_de": "Metallurge mit M.Sc. in Metallic Materials Technology (TU Bergakademie Freiberg) und Industrieerfahrung entlang der Route EAF-LF-RH-Stranggießen-Warmwalzen bei den Deutschen Edelstahlwerken; Masterarbeit (Note 1,3) mit Senkung von O_tot in 100Cr6 von 12 auf 7 ppm."},
+    "Testing & Lab": {"lead": ["horn_test", "dew_sem", "horn_report"], "headline_en": "Materials Testing Engineer (M.Sc.) | SEM-EDS & Metallography", "headline_de": "Werkstoffprüfingenieur (M.Sc.) | REM-EDX & Metallographie",
+      "summary_en": "Materials engineer with hands-on laboratory experience in SEM-EDS, metallographic preparation, hardness testing and slag analysis (Horn & Co. Gruppe) and inclusion characterisation for 100Cr6 bearing steel (Deutsche Edelstahlwerke).",
+      "summary_de": "Werkstoffingenieur mit praktischer Laborerfahrung in REM-EDX, metallographischer Präparation, Härteprüfung und Schlackenanalyse (Horn & Co. Gruppe) sowie Einschlusscharakterisierung an 100Cr6-Wälzlagerstahl (Deutsche Edelstahlwerke)."},
+    "Materials": {"lead": ["dew_sem", "dew_otot", "horn_test"], "headline_en": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation", "headline_de": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+      "summary_en": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
+      "summary_de": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe."},
+    "Quality": {"lead": ["amara_capa", "dew_otot", "horn_report"], "headline_en": "Quality Engineer (M.Sc.) | Metals, RCA & CAPA", "headline_de": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+      "summary_en": "Quality-focused materials engineer with experience in root cause analysis, supplier CAPA and incoming inspection (Amara Raja), QA test reporting (Horn & Co. Gruppe) and a measurable quality improvement in 100Cr6 bearing steel (12 to 7 ppm O_tot).",
+      "summary_de": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm)."},
+    "PhD & Research": {"lead": ["thesis", "dew_sem", "dew_otot"], "headline_en": "Metallurgist (M.Sc., thesis 1.3) | Research in Steel Cleanliness & Thermodynamics", "headline_de": "Metallurge (M.Sc., Masterarbeit 1,3) | Forschung zu Reinheitsgrad & Thermodynamik",
+      "summary_en": "M.Sc. Metallic Materials Technology graduate (TU Bergakademie Freiberg) with an industry-based thesis (grade 1.3) combining FactSage thermodynamic modelling, SEM-EDS inclusion analysis and plant trials, motivated to pursue doctoral research.",
+      "summary_de": "Absolvent M.Sc. Metallic Materials Technology (TU Bergakademie Freiberg) mit industrieller Masterarbeit (Note 1,3), die FactSage-Modellierung, REM-EDX-Einschlussanalyse und Betriebsversuche verbindet; motiviert für eine Promotion."},
+    "Production & General": {"lead": ["dew_chain", "dew_data", "amara_inc"], "headline_en": "Production & Process Engineer (M.Sc.) | Metals Manufacturing", "headline_de": "Produktions- und Prozessingenieur (M.Sc.) | Metallverarbeitung",
+      "summary_en": "Engineer (M.Sc. Metallic Materials Technology, B.E. Mechanical Engineering) with production experience in KPI-based process monitoring, data analysis and corrective actions in steel manufacturing.",
+      "summary_de": "Ingenieur (M.Sc. Metallic Materials Technology, B.E. Maschinenbau) mit Produktionserfahrung in KPI-basierter Prozessüberwachung, Datenanalyse und Korrekturmaßnahmen in der Stahlherstellung."}
+  }
+}

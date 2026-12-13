@@ -1,0 +1,39 @@
+name: Jobwatch daily update
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 05:00 UTC = 06:00 Berlin (winter) / 07:00 (summer)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobwatch
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Collect and score jobs
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python scraper.py
+      - name: AI tailoring (only if ANTHROPIC_API_KEY secret exists)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python tailor_ai.py
+      - name: Commit updated data
+        run: |
+          git config user.name  "jobwatch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs.json data/seen.json
+          git commit -m "Daily jobs $(date -u +'%Y-%m-%d')" || echo "No changes"
+          git push

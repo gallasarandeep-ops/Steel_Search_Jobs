@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jobwatch | Metallurgy & materials roles</title>
+<style>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#16233a;--soft:#4a5d78;--muted:#7a8aa3;--line:#e3e8f0;--accent:#2f5bea;--green:#15925a;--amber:#c27a00;--red:#c0392b;--violet:#6d3fd1;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans)}
+a{color:var(--accent)}.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header{background:linear-gradient(110deg,#1b2b4f,#2f5bea 60%,#1a9c8c);color:#fff;padding:16px 0}
+header .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{margin:0;font-size:19px;letter-spacing:.04em}header .sub{opacity:.85;font-size:12px}
+header .run{font:12px var(--mono);text-align:right;opacity:.9}
+.health{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}.pill{font:11px var(--mono);padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--muted)}
+.pill.ok{color:var(--green);border-color:#bfe6cd}.pill.err{color:var(--amber);border-color:#f3d79c;background:#fffaf0}
+.pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0 10px}
+.chip{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;text-align:left;font:inherit}
+.chip b{display:block;font:700 22px var(--mono)}.chip span{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.chip.on{border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,91,234,.15)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.filters input[type=search]{flex:1;min-width:200px}.filters select,.filters input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.filters label{font-size:12.5px;color:var(--soft);display:flex;gap:5px;align-items:center}
+.btn{font:600 12.5px var(--sans);padding:6px 11px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--soft)}
+.btn:hover{border-color:var(--accent);color:var(--accent)}.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.count{margin:12px 2px 6px;color:var(--muted);font-size:12.5px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px;display:grid;grid-template-columns:56px 1fr auto;gap:12px}
+.fit{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font:700 18px var(--mono);color:#fff}
+.fit.h{background:var(--green)}.fit.m{background:#3d7be0}.fit.l{background:#8a97ab}
+.job h3{margin:0;font-size:15.5px}.job h3 a{color:var(--ink);text-decoration:none}.job h3 a:hover{color:var(--accent)}
+.meta{color:var(--soft);font-size:12.5px;margin-top:2px}.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tag{font-size:11px;padding:1px 7px;border-radius:6px;background:#eef2fb;color:#3a4f75}
+.tag.new{background:#e6f7ee;color:var(--green);font-weight:700}.tag.warn{background:#fff4e0;color:var(--amber)}.tag.bad{background:#fdecea;color:var(--red)}
+.tag.visa{background:#f1ebfd;color:var(--violet)}.tag.good{background:#e6f7ee;color:var(--green)}
+.side{display:flex;flex-direction:column;gap:6px;align-items:flex-end}.side select{font:inherit;font-size:12.5px;padding:4px 6px;border-radius:8px;border:1px solid var(--line)}
+.tailor{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:10px;display:none}.tailor.open{display:block}
+.tailor h4{margin:8px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tailor p,.tailor li{margin:2px 0;font-size:13px}.tailor ul{margin:0;padding-left:18px}
+.ai{background:#f7f5ff;border:1px solid #e2dbfb;border-radius:10px;padding:8px 10px;margin-top:8px}
+.empty{text-align:center;color:var(--muted);padding:40px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#16233a;color:#fff;padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:.2s}
+.toast.show{opacity:1}
+@media(max-width:760px){.pipe{grid-template-columns:repeat(3,1fr)}.job{grid-template-columns:44px 1fr}.side{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap}.fit{width:42px;height:42px;font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="row">
+    <div><h1>JOBWATCH</h1><div class="sub">Metallurgy · materials · testing · quality · PhD roles in DE AT CH SE BE NL LU FR</div></div>
+    <div class="run" id="run">loading…</div>
+  </div>
+  <div class="health" id="health"></div>
+</div></header>
+
+<main class="wrap">
+  <div class="pipe" id="pipe"></div>
+  <div class="filters">
+    <input type="search" id="q" placeholder="Search title, company, city…">
+    <select id="country"><option value="">All countries</option></select>
+    <select id="track"><option value="">All tracks</option></select>
+    <select id="minfit"><option value="0">Any fit</option><option value="50">Fit 50+</option><option value="60" selected>Fit 60+</option><option value="70">Fit 70+</option><option value="80">Fit 80+</option></select>
+    <label><input type="checkbox" id="newonly"> New (3 days)</label>
+    <label><input type="checkbox" id="hideapplied"> Hide companies I applied to</label>
+    <label><input type="checkbox" id="english"> English ads only</label>
+    <button class="btn" id="export">Export CSV</button>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const STAGES=[["review","To review"],["applied","Applied"],["interview","Interview"],["rejected","Rejected"],["skip","Not interested"],["all","All"]];
+const CNAME={DE:"Germany",AT:"Austria",CH:"Switzerland",SE:"Sweden",BE:"Belgium",NL:"Netherlands",LU:"Luxembourg",FR:"France"};
+let DATA={jobs:[]},view="review";
+const st=JSON.parse(localStorage.getItem("jw_status")||"{}");
+const save=()=>localStorage.setItem("jw_status",JSON.stringify(st));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=new Date().toISOString().slice(0,10);
+const daysAgo=d=>d?Math.round((Date.parse(today)-Date.parse(d))/864e5):999;
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1600)}
+function stage(j){return (st[j.id]&&st[j.id].s)||"review"}
+
+fetch("jobs.json?"+Date.now()).then(r=>r.json()).then(d=>{DATA=d;init()}).catch(()=>{$("list").innerHTML='<div class="empty">No data yet. Run the workflow once (Actions tab).</div>'});
+
+function init(){
+  $("run").innerHTML=`Last run <b>${esc(DATA.generated||"never")}</b><br>${DATA.count||0} roles · ${DATA.applied_total||0} applications in tracker`;
+  $("health").innerHTML=Object.entries(DATA.status||{}).map(([k,v])=>`<span class="pill ${/^ok/.test(v)?"ok":"err"}" title="${esc(v)}">${esc(k)}: ${esc(String(v).slice(0,40))}</span>`).join("");
+  const cs=[...new Set(DATA.jobs.map(j=>j.country))].sort();$("country").innerHTML+=cs.map(c=>`<option value="${c}">${CNAME[c]||c}</option>`).join("");
+  const ts=[...new Set(DATA.jobs.map(j=>j.track))].sort();$("track").innerHTML+=ts.map(t=>`<option>${esc(t)}</option>`).join("");
+  ["q","country","track","minfit","newonly","hideapplied","english"].forEach(id=>$(id).addEventListener("input",render));
+  $("export").onclick=exportCsv;render();
+}
+
+function filtered(){
+  const q=$("q").value.toLowerCase(),c=$("country").value,t=$("track").value,mf=+$("minfit").value;
+  return DATA.jobs.filter(j=>{
+    if(view!=="all"&&stage(j)!==view)return false;
+    if(c&&j.country!==c)return false; if(t&&j.track!==t)return false;
+    if(view==="review"&&j.fit<mf)return false;
+    if($("newonly").checked&&daysAgo(j.firstSeen)>3)return false;
+    if($("hideapplied").checked&&j.applied_co)return false;
+    if($("english").checked&&j.lang!=="en")return false;
+    if(q&&!(j.t+" "+j.co+" "+j.loc).toLowerCase().includes(q))return false;
+    return true;
+  });
+}
+
+function render(){
+  const counts={};STAGES.forEach(([k])=>counts[k]=0);
+  DATA.jobs.forEach(j=>{counts[stage(j)]++;counts.all++});
+  $("pipe").innerHTML=STAGES.map(([k,l])=>`<button class="chip ${k===view?"on":""}" data-k="${k}"><b>${counts[k]}</b><span>${l}</span></button>`).join("");
+  document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{view=b.dataset.k;render()});
+  const list=filtered();
+  $("count").textContent=`${list.length} role${list.length===1?"":"s"} shown`;
+  $("list").innerHTML=list.length?list.map(card).join(""):'<div class="empty">Nothing here with these filters.</div>';
+  list.forEach(j=>{
+    const el=document.querySelector(`[data-id="${j.id}"]`);
+    el.querySelector("select").onchange=e=>{st[j.id]={s:e.target.value,d:today,t:j.t,co:j.co,loc:j.loc,c:j.country,src:j.src,url:j.url};save();render()};
+    el.querySelector(".tbtn").onclick=()=>el.querySelector(".tailor").classList.toggle("open");
+    el.querySelector(".cbtn").onclick=()=>copyClaude(j);
+  });
+}
+
+function card(j){
+  const fc=j.fit>=75?"h":j.fit>=60?"m":"l",isNew=daysAgo(j.firstSeen)<=3;
+  const tags=[];
+  if(isNew)tags.push('<span class="tag new">NEW</span>');
+  tags.push(j.country==="DE"?'<span class="tag good">Blue Card route</span>':`<span class="tag visa">Work permit needed (${esc(j.country)})</span>`);
+  if(j.applied_role)tags.push('<span class="tag bad">Already applied to this role</span>');
+  else if(j.applied_co)tags.push(`<span class="tag warn">Applied to this company ${j.applied_co}× before</span>`);
+  (j.flags||[]).forEach(f=>tags.push(`<span class="tag ${/support|Entry/.test(f)?"good":"warn"}">${esc(f)}</span>`));
+  (j.tags||[]).forEach(t=>tags.push(`<span class="tag">${esc(t)}</span>`));
+  const T=j.tailor||{},A=j.ai;
+  const opts=STAGES.filter(s=>s[0]!=="all").map(([k,l])=>`<option value="${k}" ${stage(j)===k?"selected":""}>${l}</option>`).join("");
+  return `<div class="job" data-id="${j.id}">
+    <div class="fit ${fc}" title="Fit score">${j.fit}</div>
+    <div><h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.t)}</a></h3>
+      <div class="meta">${esc(j.co)} · ${esc(j.loc||CNAME[j.country]||"")} · ${esc(j.track)} · ${esc(j.src)}${j.also&&j.also.length>1?" (+"+(j.also.length-1)+")":""} · posted ${esc(j.posted||"?")} · ad in ${esc((j.lang||"?").toUpperCase())}</div>
+      <div class="tags">${tags.join("")}</div></div>
+    <div class="side"><select aria-label="Status">${opts}</select>
+      <button class="btn tbtn">Tailor CV</button><button class="btn primary cbtn">Copy for Claude</button></div>
+    <div class="tailor">
+      <h4>Headline</h4><p>${esc(T.headline)}</p>
+      <h4>Profile summary</h4><p>${esc(T.summary)}</p>
+      <h4>Lead with these bullets</h4><ul>${(T.lead||[]).map(b=>`<li>${esc(b)}</li>`).join("")}</ul>
+      <h4>Your skills the ad asks for (put these in the CV wording)</h4><div class="tags">${(T.match||[]).map(m=>`<span class="tag good">${esc(m)}</span>`).join("")||"<span class='tag'>none detected</span>"}</div>
+      <h4>Ad keywords you don't have (don't claim them; mention learning if relevant)</h4><div class="tags">${(T.gaps||[]).map(m=>`<span class="tag warn">${esc(m)}</span>`).join("")||"<span class='tag'>none detected</span>"}</div>
+      ${A?`<div class="ai"><h4>AI-tailored draft</h4><p><b>Summary:</b> ${esc(A.summary)}</p><ul>${(A.bullets||[]).map(b=>`<li>${esc(b)}</li>`).join("")}</ul><p><b>Cover letter opening:</b> ${esc(A.opening)}</p><p><b>Gap:</b> ${esc(A.gap_note)}</p></div>`:""}
+    </div></div>`;
+}
+
+function copyClaude(j){
+  const txt=`Please run the full application workflow for this role.\n\nRole: ${j.t}\nCompany: ${j.co}\nLocation: ${j.loc} (${CNAME[j.country]||j.country})\nLink: ${j.url}\nDashboard fit score: ${j.fit}\n\nJob description:\n${j.desc||"(not captured, please open the link)"}`;
+  navigator.clipboard.writeText(txt).then(()=>toast("Copied. Paste it into your Claude project."),()=>toast("Copy failed"));
+}
+
+function exportCsv(){
+  const rows=[["Company","Role","Location","Type","Date","Source","Result","Link"]];
+  Object.values(st).forEach(v=>{if(v.s&&v.s!=="review")rows.push([v.co,v.t,`${v.loc}, ${CNAME[v.c]||v.c}`,"Full-time",v.d.split("-").reverse().join("."),v.src,{applied:"Applied",interview:"Interview",rejected:"Rejected",skip:"Not interested"}[v.s],v.url])});
+  const csv=rows.map(r=>r.map(x=>`"${String(x??"").replace(/"/g,'""')}"`).join(",")).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+csv],{type:"text/csv"}));a.download="jobwatch-applications.csv";a.click();
+}
+</script>
+</body>
+</html>

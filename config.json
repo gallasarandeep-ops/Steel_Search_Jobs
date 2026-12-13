@@ -1,0 +1,140 @@
+{
+  "_comment": "Jobwatch configuration. Edit queries, caps and on/off switches here; no Python needed.",
+
+  "settings": {
+    "recency_new_days": 3,
+    "keep_job_days": 30,
+    "min_fit_to_keep": 35,
+    "target_countries": ["DE", "AT", "CH", "SE", "BE", "NL", "LU", "FR"],
+    "apify_monthly_budget_usd": 4.5,
+    "desc_chars_kept": 2500
+  },
+
+  "sources": {
+    "arbeitsagentur": {
+      "enabled": true,
+      "_note": "Free official API of the Bundesagentur fuer Arbeit (largest German job database, incl. universities and institutes). No key needed.",
+      "days": 7,
+      "size": 50,
+      "queries": ["Werkstoffingenieur", "Metallurge", "Metallurgie Ingenieur", "Werkstofftechnik", "Werkstoffpruefung Ingenieur",
+        "Werkstoffpruefer", "Metallographie", "Prozessingenieur Stahl", "Stahlwerk Ingenieur", "Qualitaetsingenieur Metall",
+        "Qualitaetsingenieur Stahl", "Schadensanalyse", "Materials Engineer", "Wissenschaftlicher Mitarbeiter Werkstofftechnik",
+        "Wissenschaftlicher Mitarbeiter Metallurgie", "Doktorand Werkstoff", "Laboringenieur Werkstoff", "Waermebehandlung Ingenieur",
+        "Giesserei Ingenieur", "Umformtechnik Ingenieur"]
+    },
+
+    "jobtech_se": {
+      "enabled": true,
+      "_note": "Free official API of Arbetsformedlingen (Sweden).",
+      "days": 7,
+      "limit": 50,
+      "queries": ["metallurg", "materialingenjör", "materials engineer", "processingenjör stål", "kvalitetsingenjör metall",
+        "metallurgist", "research engineer materials", "doktorand materialteknik", "laboratorieingenjör material"]
+    },
+
+    "indeed": {
+      "enabled": true,
+      "actor": "valig~indeed-jobs-scraper",
+      "limit_per_query": 20,
+      "date_posted": "3",
+      "queries": [
+        {"country": "de", "title": "Werkstoffingenieur", "location": "Deutschland"},
+        {"country": "de", "title": "Metallurgie", "location": "Deutschland"},
+        {"country": "de", "title": "Werkstoffprüfung", "location": "Deutschland"},
+        {"country": "de", "title": "Qualitätsingenieur Stahl", "location": "Deutschland"},
+        {"country": "de", "title": "materials engineer", "location": "Deutschland"},
+        {"country": "at", "title": "Werkstofftechnik", "location": "Österreich"},
+        {"country": "at", "title": "Metallurgie", "location": "Österreich"},
+        {"country": "ch", "title": "Werkstoffingenieur", "location": "Schweiz"},
+        {"country": "ch", "title": "materials engineer", "location": "Schweiz"},
+        {"country": "se", "title": "materials engineer", "location": "Sweden"},
+        {"country": "nl", "title": "materials engineer", "location": "Nederland"},
+        {"country": "nl", "title": "metallurgist", "location": "Nederland"},
+        {"country": "be", "title": "materials engineer", "location": "Belgium"},
+        {"country": "be", "title": "metallurgist", "location": "Belgium"},
+        {"country": "lu", "title": "engineer steel", "location": "Luxembourg"},
+        {"country": "fr", "title": "ingénieur matériaux", "location": "France"},
+        {"country": "fr", "title": "ingénieur métallurgie", "location": "France"}
+      ]
+    },
+
+    "linkedin": {
+      "enabled": true,
+      "_note": "valig/linkedin-jobs-scraper, ~$0.40 per 1,000 jobs. date_posted r86400 = last 24h.",
+      "actor": "valig~linkedin-jobs-scraper",
+      "limit_per_query": 25,
+      "date_posted": "r86400",
+      "title_exclude": ["senior", "head of", "director", "werkstudent", "working student", "internship", "praktikum", "sales"],
+      "queries": [
+        {"keywords": "materials engineer", "location": "Germany", "country": "DE"},
+        {"keywords": "metallurgist OR metallurgy engineer", "location": "Germany", "country": "DE"},
+        {"keywords": "Werkstoffingenieur OR Werkstofftechnik", "location": "Germany", "country": "DE"},
+        {"keywords": "materials testing OR Werkstoffprüfung", "location": "Germany", "country": "DE"},
+        {"keywords": "quality engineer steel OR metal", "location": "Germany", "country": "DE"},
+        {"keywords": "PhD metallurgy OR materials science", "location": "European Union", "country": ""},
+        {"keywords": "materials engineer OR metallurgist", "location": "Austria", "country": "AT"},
+        {"keywords": "materials engineer OR metallurgist", "location": "Switzerland", "country": "CH"},
+        {"keywords": "materials engineer OR metallurgist", "location": "Sweden", "country": "SE"},
+        {"keywords": "process engineer steel", "location": "Sweden", "country": "SE"},
+        {"keywords": "materials engineer OR metallurgist", "location": "Netherlands", "country": "NL"},
+        {"keywords": "materials engineer OR metallurgist", "location": "Belgium", "country": "BE"},
+        {"keywords": "engineer steel OR metallurgy", "location": "Luxembourg", "country": "LU"},
+        {"keywords": "materials engineer OR metallurgist", "location": "France", "country": "FR"}
+      ]
+    },
+
+    "stepstone": {
+      "enabled": true,
+      "_note": "valig/stepstone-jobs-scraper (StepStone Germany). ag=age_1 means last 24h.",
+      "actor": "valig~stepstone-jobs-scraper",
+      "limit_per_query": 25,
+      "age": "age_7",
+      "queries": ["Werkstoffingenieur", "Metallurgie", "Werkstoffprüfung", "Qualitätsingenieur Metall", "Prozessingenieur Stahl",
+        "Materials Engineer", "Wissenschaftlicher Mitarbeiter Werkstoff"]
+    },
+
+    "career_feed": {
+      "enabled": true,
+      "_note": "Company career pages via Fantastic.jobs (~$0.012 per job). Runs only on the weekdays listed to stay inside the free Apify credit.",
+      "actor": "fantastic-jobs~career-site-job-listing-api",
+      "run_weekdays": [0],
+      "limit": 40,
+      "locations": ["Germany", "Austria", "Switzerland", "Sweden", "Belgium", "Netherlands", "Luxembourg", "France"],
+      "titles": ["metallurg", "materials", "werkstoff", "process engineer", "prozessingenieur", "quality engineer", "qualitätsingenieur", "R&D", "PhD", "doktorand"],
+      "organizations": ["Deutsche Edelstahlwerke", "Swiss Steel", "thyssenkrupp", "Salzgitter", "ArcelorMittal", "Dillinger", "Saarstahl",
+        "Georgsmarienhütte", "GMH", "Badische Stahlwerke", "Outokumpu", "Ovako", "SSAB", "Sandvik", "Alleima", "voestalpine", "Aperam",
+        "Primetals", "SMS group", "RHI Magnesita", "Danieli", "Tenova", "Inteco", "Calderys", "Vesuvius", "Schaeffler", "ZF",
+        "Bosch", "Voith", "Knorr-Bremse", "Siemens Energy", "MTU Aero Engines", "Rolls-Royce", "GKN", "Benteler", "Mahle",
+        "Rheinmetall", "VDM Metals", "Plansee", "Böhler", "Uddeholm", "Stegra", "Höganäs", "Tata Steel", "Nyrstar", "Umicore",
+        "Paul Wurth", "Constellium", "Novelis", "Hydro", "Aurubis", "Fraunhofer", "Max-Planck", "Empa", "SGS", "TÜV", "Dekra", "Element Materials"]
+    },
+
+    "successfactors": {
+      "enabled": true,
+      "actor": "signalcrawl~successfactors-jobs-api",
+      "run_weekdays": [0, 3],
+      "max_jobs": 40,
+      "posted_last_days": 14,
+      "startUrls": [
+        "https://careers.outokumpu.com/search/?locale=en_GB",
+        "https://careers.rhimagnesita.com/search/",
+        "https://career.benteler.jobs/",
+        "https://career.sms-group.com/de/jobs"
+      ]
+    },
+
+    "euraxess": {
+      "enabled": true,
+      "_note": "EURAXESS research/PhD portal, read directly (free). Best effort: if the page layout changes this source reports an error and the rest continues.",
+      "queries": ["metallurgy", "steel", "metallic materials", "materials science alloy", "corrosion", "materials characterisation"],
+      "countries": ["Germany", "Austria", "Switzerland", "Sweden", "Belgium", "Netherlands", "Luxembourg", "France"]
+    }
+  },
+
+  "companies": [
+    {"name": "thyssenkrupp Steel Europe", "country": "DE", "ats": "workday", "enabled": true,
+      "host": "steeleurope.wd3.myworkdayjobs.com", "tenant": "steeleurope", "site": "Job_Board", "search": "ingenieur"},
+    {"name": "SSAB", "country": "SE", "ats": "oracle", "enabled": true, "host": "iaacwm.fa.ocs.oraclecloud.eu", "site": "SSAB"},
+    {"name": "Calderys", "country": "DE", "ats": "oracle", "enabled": true, "host": "egmk.fa.us6.oraclecloud.com", "site": "CX"}
+  ]
+}
