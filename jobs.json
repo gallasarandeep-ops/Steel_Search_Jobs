@@ -1,6 +1,6 @@
 {
 "generated": "2026-12-13 14:45 UTC",
-"count": 78,
+"count": 73,
 "status": {
 "Arbeitsagentur": "ok (133)",
 "Arbetsförmedlingen": "ok (101)",
@@ -449,66 +449,9 @@
 "applied_role": false
 },
 {
-"t": "Leitung operative Qualitätssicherung (m/w/d)",
-"co": "GKD Group",
-"loc": "Düren, North Rhine-Westphalia, Germany",
-"country": "DE",
-"url": "https://de.linkedin.com/jobs/view/leitung-operative-qualit%C3%A4tssicherung-m-w-d-at-gkd-group-4499566800",
-"posted": "2026-12-12",
-"src": "LinkedIn",
-"fit": 82,
-"tags": [
-"Materials",
-"Testing / characterisation",
-"Failure analysis",
-"Inclusions / cleanliness",
-"Quality (QA/QC/CAPA)"
-],
-"flags": [
-"Asks for 5+ / several years",
-"German C1+ asked"
-],
-"lang": "de",
-"track": "Quality",
-"tailor": {
-"lang": "de",
-"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
-"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
-"lead": [
-"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW)."
-],
-"match": [
-"Steel cleanliness / inclusions",
-"Hardness testing",
-"Materials testing",
-"Root cause analysis",
-"CAPA",
-"Incoming inspection",
-"Supplier quality",
-"Quality assurance",
-"Process optimisation",
-"Test reports / documentation",
-"Mechanical engineering / FEA",
-"Research / scientific work"
-],
-"gaps": []
-},
-"desc": "GKD - FOR A HEALTHIER, CLEANER, SAFER WORLD Wir fertigen technische Gewebe – seit 1925. Inhabergeführt und im Familienbesitz stehen wir für innovative und hocheffiziente Gewebelösungen für Industrie und Architektur. Weltweit arbeiten 800 Mitarbeitende bei GKD und verwirklichen unsere Vision einer gesünderen, sauberen, sicheren Welt.Leitung operative Qualitätssicherung (m/w/d)Zum nächstmöglichen Zeitpunkt. Für unser GKD-Team. In Düren.Deine Aufgaben Sicherstellung der operativen Produkt- und Prozessqualität im Werk entlang der gesamten Wertschöpfungskette von Wareneingang über Produktion bis zur AuslieferungFührung, Aufbau und Weiterentwicklung der Qualitätsorganisation im Werk sowie Sicherstellung der wirksamen Umsetzung von Qualitätsstandards und Methoden im operativen TagesgeschäftAktive Steuerung der Qualitätsperformance über Kennzahlen (z. B. PPM, Reklamationen, Ausschuss, Nacharbeit) und Ableitung sowie konsequente Nachverfolgung von VerbesserungsmaßnahmenSystematische Analyse von Qualitätstrends und -abweichungen (z.B. Interne Reklamationen) und Kundenreklamationen sowie Sicherstellung nachhaltiger Ursachenanalysen und wirksamer KorrekturmaßnahmenStarke Präsenz im Shopfloor zur Sicherstellung stabiler Prozesse, frühzeitigen Identifikation von Qualitätsrisiken und Unterstützung der Produktion bei operativen Qualitätsfragen Partner für Produktion und Industrial Engineering zur Integration von Qualitätsanforderungen in Produktionsprozesse, Prozessverbesserungen und industrielle AbläufeZusammenarbeit mit Einkauf, Supply Chain und Lieferantenmanagement zur Sicherstellung stabiler Lieferantenqualität und zur Umsetzung von Verbesserungsmaßnahmen in der LieferketteLeitung und strategische Weiterentwicklung unseres Labors für mechanisch-technische Werkstoffprüfungen im Rahmen der Qualitätssicherung, sowie fachliche und disziplinarische Führung des LaborteamsVerantwortung für die Durchführung sowie die kontinuierliche Optimierung mechanischer Prüfverfahren (z. B. Zug-, Druck-, Biege-, Härte- oder Torsionsprüfungen) zur Bewertung von Werkstoffen, Halbzeugen und BauteilenEnge Zusammenarbeit mit der F&E bei der Entwicklung und Validierung neuer Prüfmethoden und Prüfstände – mit Fokus auf material- und bauteilspezifische Anforderungen, sowie in Ausnahmefällen nach verfahrenstechnischen KriterienBewertung, Interpretation und anschauliche Aufbereitung der Prüfergebnisse – einschließlich Ableitung technischer Maßnahmen zur Prozess- und ProduktoptimierungErstellung te",
-"id": "9a3380ada8ac",
-"also": [
-"LinkedIn"
-],
-"firstSeen": "2026-12-13",
-"applied_co": 1,
-"applied_role": false
-},
-{
 "t": "WERKSTOFF- UND PROZESSINGENIEUR (M/W/D)",
 "co": "Schmitt Engineering",
-"loc": "{'location': 'Laupheim', 'postCode': None, 'addressHead': None, 'addressText': None, 'latitude': None, 'longitude': None}",
+"loc": "Laupheim",
 "country": "DE",
 "url": "https://www.stepstone.de/stellenangebote--WERKSTOFF-UND-PROZESSINGENIEUR-M-W-D-Laupheim-Schmitt-Engineering--14863368-inline.html",
 "posted": "2026-12-09",
@@ -588,57 +531,6 @@
 "id": "ae38d1f782fb",
 "firstSeen": "2026-12-13",
 "applied_co": 0,
-"applied_role": false
-},
-{
-"t": "Dozent (m/w/d) für ZfP-Prüfpersonal-Lehrgänge",
-"co": "GSI - Gesellschaft für Schweißtechnik International mbH",
-"loc": "Hannover, Lower Saxony, Germany",
-"country": "DE",
-"url": "https://de.linkedin.com/jobs/view/dozent-m-w-d-f%C3%BCr-zfp-pr%C3%BCfpersonal-lehrg%C3%A4nge-at-gsi-gesellschaft-f%C3%BCr-schwei%C3%9Ftechnik-international-mbh-4499599591",
-"posted": "2026-12-13",
-"src": "LinkedIn",
-"fit": 76,
-"tags": [
-"Materials",
-"Testing / characterisation",
-"Corrosion",
-"Quality (QA/QC/CAPA)",
-"R&D / PhD / research"
-],
-"flags": [
-"Asks for 5+ / several years"
-],
-"lang": "de",
-"track": "Testing & Lab",
-"tailor": {
-"lang": "de",
-"headline": "Werkstoffprüfingenieur (M.Sc.) | REM-EDX & Metallographie",
-"summary": "Werkstoffingenieur mit praktischer Laborerfahrung in REM-EDX, metallographischer Präparation, Härteprüfung und Schlackenanalyse (Horn & Co. Gruppe) sowie Einschlusscharakterisierung an 100Cr6-Wälzlagerstahl (Deutsche Edelstahlwerke).",
-"lead": [
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW)."
-],
-"match": [
-"Corrosion",
-"Quality assurance",
-"Research / scientific work"
-],
-"gaps": [
-"NDT / ZfP",
-"Welding",
-"Driving licence"
-]
-},
-"desc": "Die GSI – Gesellschaft für Schweißtechnik International mbH mit ihren Niederlassungen und kooperierenden Einrichtungen ist national und international erfolgreicher Marktführer und Schrittmacher der Fügetechnik. Dieses Selbstverständnis ist das Resultat der über 85-jährigen Erfahrung und fügetechnischen Kompetenz in den Kernbereichen Aus- und Weiterbildung, Forschung und Entwicklung, Qualitätssicherung, Werkstofftechnik sowie den übrigen Tätigkeitsfeldern der GSI. Aus diesen Kompetenzen leiten wir die Dienstleistungen für unsere Kunden ab: für Einzelpersonen, für Unternehmen aus Industrie und Handwerk sowie für Organisationen.Die wichtigste Ressource der GSI ist die fachliche und soziale Kompetenz der Mitarbeiter. Mit über 400 Mitarbeitern gestalten wir unser Unternehmen und schaffen die nunmehr 85-jährige Kompetenz und Erfahrung in der Verbindungs- und Prüftechnik: fachlich fundiert, leistungsstark und zuverlässig. Neben Stellenangeboten finden Sie auf den folgenden Seiten Informationen zu Forschungsstipendien, Diplomarbeiten und Praktika. Bewerben Sie sich jetzt! Aufgaben Die GSI - Gesellschaft für Schweißtechnik International mbH ist eines der weltweit führenden Unternehmen in der Aus- und Weiterbildung, Werkstofftechnik, Qualitätssicherung sowie Forschung und Entwicklung auf den Gebieten der Schweiß-, Füge-, Oberflächen-, Prüf- und Korrosionsschutztechnik. Diese Stelle in unserer Niederlassung SLV Hannover ist zum nächstmöglichen Zeitpunkt zu besetzen.Ihre AufgabenVortragstätigkeiten in Lehrgängen und Seminaren (vorrangig Lehrgänge für Prüfpersonal in der zerstörungsfreien Prüfung) sowohl in unserer Niederlassung in Hannover als auch auf AußenlehrgängenVorbereitung von fachtheoretischen LehrgängenFachliche Betreuung der Teilnehmenden in den Kursen Beratungstätigkeit für Industrie und Handwerk hinsichtlich der theoretischen AusbildungProfil Abgeschlossene Ausbildung / abgeschlossenes Studium im metalltechnischen BereichZusatzausbildung im ZfP-Bereich (Stufe 2 gem. DIN EN ISO 9712) in einem oder mehreren der Verfahren VT, MT, PT, RT oder UT Mehrjährige Erfahrung in der Wissensvermittlung im Rahmen der ErwachsenenbildungIdealerweise Zusatzqualifikationen in der Schweißtechnik (z.B. SFM, ST oder SFI)Außendienst-/Reisebereitschaft und Führerschein Klasse B Bereitschaft zur ständigen persönlichen WeiterbildungGute Englischkenntnisse in Wort und Schrift Wir bieten Leistungsgerechte Bezahlung und Sozialleistungen/ betriebliche Altersvorsorge30 Urlau",
-"id": "228104878810",
-"also": [
-"LinkedIn"
-],
-"firstSeen": "2026-12-13",
-"applied_co": 1,
 "applied_role": false
 },
 {
@@ -1353,60 +1245,6 @@
 "applied_role": false
 },
 {
-"t": "Leiter Qualitätssicherung und Schweißaufsicht (m/w/d)",
-"co": "Roba Industrial Piping GmbH",
-"loc": "Obernburg am Main, Bavaria, Germany",
-"country": "DE",
-"url": "https://de.linkedin.com/jobs/view/leiter-qualit%C3%A4tssicherung-und-schwei%C3%9Faufsicht-m-w-d-at-roba-industrial-piping-gmbh-4501750854",
-"posted": "2026-12-13",
-"src": "LinkedIn",
-"fit": 62,
-"tags": [
-"Materials",
-"Testing / characterisation",
-"Failure analysis",
-"Inclusions / cleanliness",
-"Quality (QA/QC/CAPA)"
-],
-"flags": [
-"Senior title",
-"Asks for 5+ / several years",
-"German C1+ asked"
-],
-"lang": "de",
-"track": "Quality",
-"tailor": {
-"lang": "de",
-"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
-"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
-"lead": [
-"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW)."
-],
-"match": [
-"Steel cleanliness / inclusions",
-"Root cause analysis",
-"Quality assurance",
-"Test reports / documentation"
-],
-"gaps": [
-"NDT / ZfP",
-"ISO 9001",
-"Welding"
-]
-},
-"desc": "html Leiter Qualitätssicherung und Schweißaufsicht (m/w/d) WIR VERBINDEN ENERGIE - IM ROHRLEITUNGS- UND ANLAGENBAU Als professioneller Lösungsanbieter mit über 30 Jahren internationaler Erfahrung unterstützen wir optimal die Prozesse unserer Kunden im Anlagenbau mit individuellen Lösungen. Wir stehen für hochwertigen Rohrleitungsbau und Komponenten für Kraftwerks- und Industrieanlagen und verfügen über eine eigene Fertigung mit Spezialisten für Projektierung, Planung und Montage. 1989 gegründet, sind wir seit 2021 Teil der Heitkamp Industrial Solutions, einem renommierten Unter-nehmen der Bau- und Anlagenbaubranche mit Sitz in Essen, Nordrhein-Westfalen. Dadurch nutzen wir die technischen und finanziellen Möglichkeiten der Muttergesellschaft Rönesans Holding. Zum Ausbau unserer Geschäftsaktivitäten suchen wir für den Standort Obernburg am Main, sowie auf unseren Baustellen einen Leiter Qualitätssicherung und Schweißaufsicht (m/w/d) In dieser verantwortungsvollen Position übernehmen Sie die fachliche Leitung der Qualitätssicherung und der schweißtechnischen Überwachung unserer Fertigung. Gemeinsam mit der Standortleitung stellen Sie sicher, dass unsere Produkte höchsten Qualitätsanforderungen entsprechen. Ihre Aufgaben: Fachliche Leitung und kontinuierliche Weiterentwicklung der Qualitätssicherung Sicherstellung der Einhaltung aller Kundenanforderungen sowie gesetzlicher, normativer und interner Qualitätsvorgaben Verantwortung für die schweißtechnische Überwachung gemäß DIN EN ISO 14731 Erstellung, Prüfung und Weiterentwicklung von Qualitätsplänen (QAP), Inspektions- und Testplänen (ITP) sowie Fertigungs- und Prüfdokumentationen Planung, Begleitung und Durchführung interner sowie externer Audits Sicherstellung und Weiterentwicklung unseres Qualitätsmanagementsystems nach ISO 9001 sowie weiterer relevanter Normen und Regelwerke Verantwortung für Zertifizierungen und deren erfolgreiche Aufrechterhaltung (u. a. ISO 9001, DIN EN ISO 3834-2, DIN EN 13480, AD 2000, PED, EN 1090 sowie ASME) Steuerung des Reklamations-, Abweichungs- und Verbesserungsmanagements einschließlich Ursachenanalysen und Wirksamkeitskontrollen (NCR) Koordination und Überwachung zerstörungsfreier Prüfungen (ZfP) sowie externer Prüfdienstleister Sicherstellung der Rückverfolgbarkeit aller qualitätsrelevanten Fertigungsprozesse Ansprechpartner für Kunden, Sachverständige, Zertifizierungsstellen und Lieferanten in allen qualitätsrelevanten Fragestellungen Erstellung und Freigabe qualitätsrelev",
-"id": "b4c04d2f9423",
-"also": [
-"LinkedIn"
-],
-"firstSeen": "2026-12-13",
-"applied_co": 0,
-"applied_role": false
-},
-{
 "t": "Prozesstechniker Metallumformung - Rollprofilieren (m/w/d)",
 "co": "LINDE + WIEMANN Group",
 "loc": "Hagenbach, Rhineland-Palatinate, Germany",
@@ -2014,7 +1852,7 @@
 {
 "t": "Qualitätsingenieur/in Automotive (m/w/d)",
 "co": "Cosmos Pfullendorf GmbH",
-"loc": "{'location': 'Pfullendorf', 'postCode': None, 'addressHead': 'Cosmos Pfullendorf GmbH', 'addressText': 'Hesselbühl 9, 88630 Pfullendorf, Deutschland', 'latitude': 47.9293, 'longitude': 9.2436}",
+"loc": "Pfullendorf",
 "country": "DE",
 "url": "https://www.stepstone.de/stellenangebote--Qualitaetsingenieur-in-Automotive-m-w-d-Pfullendorf-Cosmos-Pfullendorf-GmbH--14014759-inline.html",
 "posted": "2026-12-13",
@@ -2339,7 +2177,7 @@
 {
 "t": "Werkstoffprüfer (m/w/d)",
 "co": "Piening GmbH",
-"loc": "{'location': 'Ilsenburg', 'postCode': None, 'addressHead': 'Piening GmbH', 'addressText': '38871 Ilsenburg, Germany', 'latitude': 51.8667, 'longitude': 10.6833}",
+"loc": "Ilsenburg",
 "country": "DE",
 "url": "https://www.stepstone.de/stellenangebote--Werkstoffpruefer-m-w-d-Ilsenburg-Piening-GmbH--14903691-inline.html",
 "posted": "2026-12-13",
@@ -2536,48 +2374,6 @@
 },
 "desc": "Deine AufgabenDu kümmerst Dich um innerbetriebliche Qualitätssicherung.Erstellung von Messreports und Freigabe von qualitätsrelevanten Messungen? Easy!Du bist Experte und alle kommen zu Dir, wenn es um Qualitätssicherungsfragen geht.Durchführung PMÜ und 8D-Reports machst Du genauso schnell, wie die Kaffeemaschine einen Café Latte vorbereitet.Reklamationen? Sollen nicht passieren. Aber wenn, dann hast Du diese schnell mit Kunden geklärt.Du bist immer bereit mit internen und externen Kunden die wichtigsten Fragen zu klären und Sonderfreigaben zu holen.Du teilst gerne Dein Wissen. Dafür organisierst Du Schulungen für Mitarbeitern zu QS-Themen.Die Geschäftsführung ist immer auf dem neusten Stand der Dinge Dank Deiner Berichte.Ein Kopf ist gut, zwei sind besser. Du wirkst an der kontinuierlichen Verbesserung der Qualität und Produktivität der QS.Ein einziges Stück? Du bevorzugst den ganzen Kuchen! Die Unterstützung des Teams in ALLEN Aufgabenbereichen des QMS ist für Dich gesetzt.Langeweile? Nicht bei unsNeben dem Daily Business erwarten Dich spannende Projektaufgaben. Hier kannst Du Dich mit Deinen Ideen und Kompetenzen gezielt einbringen.Das Bringst Du MitDu hast Dein erfolgreich abgeschlossenes natur- oder ingenieurwissenschaftliches Studium, staatlich anerkannter Techniker, Aus- bzw. Weiterbildung zum Qualitätstechniker o.ä. schon in der Tasche? Wir feiern das!Berufserfahrung im Bereich Metallbau oder Optik hast Du schon gesammelt und bist bereit diese anzuwenden.Selbständig und strukturiert arbeiten? Für Dich kein Problem.Analytische und kommunikative Fähigkeiten sind nicht mehr Skills, sondern Teil Deiner Persönlichkeit.Ob Deutsch oder Englisch spielt für Dich keine Rolle, Du bist fit in beidem.Technische Zeichnungen kannst Du genauso gut lesen und verstehen, wie eine Anleitung.Das Bieten WirFlexible Arbeitszeiten mit Gleitzeit in einer 38-Stunden-WocheUnbefristeter Arbeitsvertrag mit attraktiver VergütungFrühaufsteher oder Langschläfer? Du entscheidest selbst, wann Du anfängst.Nachhaltigkeit ist für uns in allen Bereichen wichtig, deswegen geben wir Dir einen unbefristeten Arbeitsvertrag, kümmern uns um Entwicklungs- und Weiterbildungsmöglichkeiten und sichern Dir einen modernen Arbeitsplatz mit nachhaltiger Zukunftsperspektive.Brauchst Du eine Entscheidung? Diese wird bei uns sehr schnell getroffen.Zweimal im Jahr feiern wir uns und unsere Erfolge mit zwei tollen Events.Kochen ist nicht so Deins und Döner kannst Du nicht mehr sehen? Kein Problem. Wir bi",
 "id": "b841333c9485",
-"firstSeen": "2026-12-13",
-"applied_co": 0,
-"applied_role": false
-},
-{
-"t": "Technischer Projektleiter Produktentwicklung (m/w/d)",
-"co": "Institut Dr. Foerster GmbH & Co. KG",
-"loc": "{'location': 'Reutlingen', 'postCode': None, 'addressHead': 'Institut Dr. Foerster GmbH & Co. KG', 'addressText': 'Reutlingen, Deutschland', 'latitude': 48.49592, 'longitude': 9.202817}",
-"country": "DE",
-"url": "https://www.stepstone.de/stellenangebote--Technischer-Projektleiter-Produktentwicklung-m-w-d-Reutlingen-Institut-Dr-Foerster-GmbH-Co-KG--14692094-inline.html",
-"posted": "2026-12-12",
-"src": "StepStone",
-"fit": 46,
-"tags": [
-"Materials",
-"Testing / characterisation",
-"R&D / PhD / research"
-],
-"flags": [
-"Senior title"
-],
-"lang": "de",
-"track": "Materials",
-"tailor": {
-"lang": "de",
-"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
-"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
-"lead": [
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
-"Masterarbeit (Note 1,3): Prozessoptimierung der 100Cr6-Herstellung bei DEW Siegen mit FactSage-Modellierung von Schlacke und Einschlüssen."
-],
-"match": [
-"Materials testing"
-],
-"gaps": [
-"NDT / ZfP"
-]
-},
-"desc": "Die FOERSTER Group bietet seit über 75 Jahren den entscheidenden technologischen Vorsprung im Bereich der zerstörungsfreien Werkstoffprüfung. Eine Marke von Weltruf, die für Zuverlässigkeit und Innovation steht. Die weltweit agierende Unternehmensgruppe mit Stammsitz in Reutlingen entwickelt, produz",
-"id": "99ad037f84e0",
 "firstSeen": "2026-12-13",
 "applied_co": 0,
 "applied_role": false
@@ -3085,7 +2881,7 @@
 {
 "t": "ZFP-/Werkstoffprüfer (m/w/d) Kraftwerksbau bis 30,89 €/Std.",
 "co": "expertum Holding GmbH",
-"loc": "{'location': 'Duisburg', 'postCode': None, 'addressHead': 'expertum Holding GmbH', 'addressText': '47053 Duisburg, Germany', 'latitude': 51.42982, 'longitude': 6.748468}",
+"loc": "Duisburg",
 "country": "DE",
 "url": "https://www.stepstone.de/stellenangebote--ZFP-Werkstoffpruefer-m-w-d-Kraftwerksbau-bis-30-89-EUR-Std-Duisburg-expertum-Holding-GmbH--14900172-inline.html",
 "posted": "2026-12-11",
@@ -3218,47 +3014,6 @@
 "applied_role": false
 },
 {
-"t": "Produktionsleiter Metallbau",
-"co": "HeyJobs",
-"loc": "Schlüchtern, Hesse, Germany",
-"country": "DE",
-"url": "https://de.linkedin.com/jobs/view/produktionsleiter-metallbau-at-heyjobs-4500921015",
-"posted": "2026-12-13",
-"src": "LinkedIn",
-"fit": 42,
-"tags": [
-"Steel",
-"Materials",
-"Quality (QA/QC/CAPA)"
-],
-"flags": [
-"Senior title"
-],
-"lang": "de",
-"track": "Quality",
-"tailor": {
-"lang": "de",
-"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
-"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
-"lead": [
-"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
-],
-"match": [],
-"gaps": [
-"TEM",
-"Welding"
-]
-},
-"desc": "Firma: Stephan Grinzinger Rudzok - Produktionsleiter / Werkstattleiter Metallbau (m/w/d)Schlüchtern Vollzeit 4-Tage-Woche unbefristet 40.000 bis 60.000 € im JahrAls Metallbaumeister oder Schlossermeister übernimmst du bei Rudzok Metall in Schlüchtern die Leitung von Werkstatt und Fertigung – mit 4-Tage-Woche und einem Maschinenpark, in dem fast alles im eigenen Haus entsteht.Das bekommst du40.000 bis 60.000 € brutto im Jahr, je nach Erfahrung4-Tage-Woche bei 40 Stunden, unbefristeter VertragWeihnachtsgeld und betriebliche AltersvorsorgeMaschinenpark, den du steuerst: Trumpf TruLaser 5030, Trumpf-Abkantpresse, Haeusler-Rollenmaschine, CNC-Fräse von DMG, Volz-Tafelschere und Schweißroboter in einer neuen Produktionshalle mit rund 1.400 m²Führungsverantwortung in einem inhabergeführten Betrieb mit direktem Draht zur GeschäftsführungWeiterbildung, Arbeitskleidung und WerkzeugDeine AufgabenFachliche und organisatorische Führung des Werkstattteams, tägliche Einteilung der MitarbeitendenFertigungsaufträge und Termine planen, steuern und überwachenZeichnungen, Material, Arbeitsfolgen und Fertigungsmöglichkeiten abstimmenQualität, Ordnung und Arbeitssicherheit sicherstellenBei technischen Problemen und in der Fertigung selbst mit anpackenEngpässe erkennen und Abläufe verbessernDas bringst du mitAusbildung im Metallbau, z. B. als Metallbauer oder KonstruktionsmechanikerMeister im Metallbau oder Schlosserhandwerk oder eine vergleichbare QualifikationBerufserfahrung in der Metallverarbeitung, schön, wenn auch in der FertigungssteuerungSicher im Lesen technischer Zeichnungen, Praxis im Schweißen von Stahl und EdelstahlFreude daran, Mitarbeitende anzuleiten, und eine klare, respektvolle KommunikationSo bewirbst du dichEin Anschreiben brauchst du nicht. Klick auf „Ich bin interessiert“ – wir freuen uns, wenn du danach das kurze HeyAssessment abschließt.Häufige FragenWas verdiene ich? 40.000 bis 60.000 € brutto im Jahr, je nach Erfahrung.Wie sind die Arbeitszeiten? 4-Tage-Woche mit 40 Wochenstunden.Ist das ein reiner Bürojob? Nein. Du planst und steuerst, packst aber auch in der Fertigung mit an.",
-"id": "0c539435e3f2",
-"firstSeen": "2026-12-13",
-"applied_co": 0,
-"applied_role": false
-},
-{
 "t": "Techniker/in - Werkstofftechnik",
 "co": "ACCO GesmbH",
 "loc": "Steyr, Germany",
@@ -3343,7 +3098,7 @@
 {
 "t": "Qualitätsprüfer - Kabel- und Gerätefertigung (m/w/d) in der Rüstungsindustrie",
 "co": "Piening GmbH",
-"loc": "{'location': 'Kassel', 'postCode': None, 'addressHead': 'Piening GmbH', 'addressText': '34125 Kassel, Germany', 'latitude': 51.315792, 'longitude': 9.476718}",
+"loc": "Kassel",
 "country": "DE",
 "url": "https://www.stepstone.de/stellenangebote--Qualitaetspruefer-Kabel-und-Geraetefertigung-m-w-d-in-der-Ruestungsindustrie-Kassel-Piening-GmbH--14903741-inline.html",
 "posted": "2026-12-13",
