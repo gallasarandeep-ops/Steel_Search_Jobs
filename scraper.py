@@ -101,13 +101,36 @@ EXCLUDE_ROLE = ["sales", "vertrieb", "vente", "account manager", "key account", 
                 "professor", "professur", "lecturer"]
 
 
+DOMAIN_TITLE = ["metallurg", "métallurg", "material", "werkstoff", "matériau", "materiaal", "steel", "stahl", "stål", "acier", "staal",
+                "metal", "alloy", "legier", "quality", "qualität", "qualitaet", "qualité", "kvalitet", "kwaliteit", "qs-", "qm-",
+                "process", "prozess", "procédé", "verfahren", "processingenjör", "prüf", "test engineer", "testing", "tester",
+                "labor", "laborat", "metallograph", "corrosion", "korrosion", "casting", "gieß", "giess", "foundry", "fonderie",
+                "forging", "schmied", "rolling", "walz", "umform", "forming", "heat treat", "wärmebehandl", "weld", "schweiß",
+                "phd", "ph.d", "doktorand", "doctoral", "doctorant", "promotion", "postdoc", "wissenschaftlich", "research",
+                "forschung", "r&d", "entwicklung", "development engineer", "production engineer", "produktion", "fertigung",
+                "failure", "schaden", "analytik", "werkstofftechn", "surface", "oberfläche", "coating", "beschichtung"]
+IT_TITLE = ["software", "cloud", "data ", "data-", "daten", "devops", "network", "netzwerk", "security", "cyber", "kubernetes",
+            "linux", "sap ", "machine learning", "ml ", "mlops", "ai ", " ki ", "frontend", "backend", "full stack", "fullstack",
+            "web", "platform engineer", "embedded", "firmware", "electrical", "electronic", "elektro", "elektronik", "it ",
+            "it-", "informatik", "database", "site reliability", "test automation", "testautomat", "app ", "ui ", "ux ",
+            "bioinformatic", "biolog", "medical", "medizin", "pharma", "clinical", "klinisch", "food", "lebensmittel",
+            "accounting", "account", "economics", "finance", "law ", "recht"]
+METAL_DOMAIN = ["steel", "stahl", "stål", "acier", "staal", "metal", "metall", "alloy", "legierung", "metallurg", "werkstoff",
+                "materials science", "materialwissenschaft", "materials engineering", "casting", "gieß", "giess", "foundry", "forging",
+                "schmied", "rolling mill", "walzwerk", "umformtechnik", "welding", "schweiß", "heat treatment", "wärmebehandlung",
+                "corrosion", "korrosion", "aluminium", "aluminum", "titan", "nickel", "copper", "kupfer", "powder metallurgy",
+                "pulvermetallurgie", "metallograph", "slag", "schlacke", "superalloy", "hardness", "härteprüf", "fractograph",
+                "microstructure", "gefüge", "mikrostruktur", "sem-eds", "rem-edx", "materialprüf", "werkstoffprüf", "materials testing"]
+
+
 def keep_job(j):
     title = " " + j["t"].lower() + " "
-    if not any(k in title for k in TARGET_ROLE):
+    if not any(k in title for k in TARGET_ROLE) or not any(k in title for k in DOMAIN_TITLE):
         return False
-    if any(k in title for k in EXCLUDE_ROLE):
+    if any(k in title for k in EXCLUDE_ROLE) or any(k in title for k in IT_TITLE):
         return False
     return j.get("country") in TARGETS
+
 
 # ---------------------------------------------------------------------------
 # Scoring
@@ -119,9 +142,9 @@ CONCEPTS = [
                                           "ladle", "pfanne", "secondary metall", "sekundärmetall", "vacuum degas", "vakuum", "aciérie", "stålverk", "converter", "konverter"]),
     ("Metallurgy", 14, ["metallurg", "métallurg", "metallurgi", "metal powder", "metallpulver", "alloy", "legierung"]),
     ("Materials", 12, ["material", "werkstoff", "matériau", "materiaal"]),
-    ("Testing / characterisation", 14, ["werkstoffprüf", "materialprüf", "werkstofftechnische prüf", "werkstoffuntersuch", "materials testing", "material testing", "prüflabor", "laboratory", "labor", "hardness", "härte",
+    ("Testing / characterisation", 14, ["werkstoffprüf", "materialprüf", "werkstofftechnische prüf", "werkstoffuntersuch", "materials testing", "material testing", "prüflabor", "hardness", "härte",
                                        "tensile", "zugversuch", "metallograph", "metallografie", "schliff", "sem", "rem", "edx", "eds", "microscop",
-                                       "mikroskop", "spectrom", "spektrom", "ndt", "zfp", "prüfung", "testing"]),
+                                       "mikroskop", "spectrom", "spektrom", "ndt", "zfp", "prüflabor", "werkstofflabor", "materials lab"]),
     ("Failure analysis", 10, ["failure analysis", "schadensanalyse", "schadensfall", "schadensursache", "bauteilfehler", "fehleranalyse", "damage", "fractograph", "root cause", "ursachenanalyse"]),
     ("Inclusions / cleanliness", 10, ["inclusion", "einschl", "reinheitsgrad", "cleanliness"]),
     ("Slag / thermodynamics", 10, ["slag", "schlacke", "laitier", "factsage", "thermo-calc", "thermodynam", "calphad"]),
@@ -215,6 +238,9 @@ def score(j, desc):
     lang = guess_lang(desc) or guess_lang(j["t"])
     if lang == "en":
         total += 4
+    if not has(text, METAL_DOMAIN):                 # nothing about metals/materials anywhere: not your field
+        total = min(total, 30)
+        flags.append("No metals/materials content")
     return max(0, min(100, total)), tags[:5], flags, lang
 
 
@@ -360,7 +386,10 @@ def src_arbeitsagentur(s, status):
         try:
             data = _ba_get({"was": q, "angebotsart": 1, "veroeffentlichtseit": s.get("days", 7),
                             "size": s.get("size", 50), "page": 1, "pav": "false"})
-            for it in data.get("stellenangebote", []) or data.get("stellenangebote", []) or []:
+            items = data.get("stellenangebote") or data.get("ergebnisse") or data.get("jobs") or []
+            if not items and q == s["queries"][0]:
+                print(f"[Arbeitsagentur] {BA_PATHS[0]} answered with keys {list(data)[:12]} for '{q}'")
+            for it in items:
                 refnr = it.get("refnr") or it.get("referenznummer") or ""
                 url = it.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}"
                 ort = it.get("arbeitsort") or (it.get("arbeitsorte") or [{}])[0] or {}
@@ -488,7 +517,7 @@ def src_euraxess(s, status):
     out, errs = [], []
     for q in s["queries"]:
         try:
-            r = requests.get("https://euraxess.ec.europa.eu/jobs/search", params={"keywords": q, "sort[name]": "created", "sort[direction]": "DESC"},
+            r = requests.get("https://euraxess.ec.europa.eu/jobs/search", params={"f[0]": f"keywords:{q}"},
                              headers={**UA, "Accept": "text/html"}, timeout=40)
             r.raise_for_status()
             page = r.text
