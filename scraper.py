@@ -98,7 +98,7 @@ EXCLUDE_ROLE = ["sales", "vertrieb", "vente", "account manager", "key account", 
                 "werkstudent", "working student", "praktikum", "praktikant", "internship", " intern ", "ausbildung", "azubi",
                 "apprentice", "duales studium", "dual student", "abschlussarbeit", "masterarbeit", "bachelorarbeit", "thesis",
                 "stage ", "alternance", "examensarbete", "hilfskraft", "studentische", "student assistant", "schüler",
-                "professor", "professur", "lecturer"]
+                "professor", "professur", "lecturer", "dozent", "leitung", "leiter ", "leiter/", "leiterin"]
 
 
 DOMAIN_TITLE = ["metallurg", "métallurg", "material", "werkstoff", "matériau", "materiaal", "steel", "stahl", "stål", "acier", "staal",
@@ -328,7 +328,16 @@ def norm_date(v):
     return (NOW - datetime.timedelta(days=days)).strftime("%Y-%m-%d")
 
 
+def _loc_text(loc):
+    if isinstance(loc, dict):
+        return ", ".join(str(loc[k]) for k in ("location", "city", "town", "region", "country") if loc.get(k))
+    if isinstance(loc, list):
+        return _loc_text(loc[0]) if loc else ""
+    return str(loc or "")
+
+
 def make_job(title, co, loc, country_hint, url, posted, source, desc=""):
+    loc = _loc_text(loc)
     title, co, loc, desc = clean(title), clean(co), clean(loc), clean(desc)
     j = {"t": title, "co": co, "loc": loc, "country": detect_country(loc, country_hint), "url": url or "",
          "posted": norm_date(posted), "src": source}
@@ -492,7 +501,7 @@ def src_stepstone(s, status):
                 if not title:
                     continue
                 out.append(make_job(title, first(it, "companyName", "company.name", "company"),
-                                    str(first(it, "location", "locations", "city")), "DE",
+                                    it.get("location") or it.get("locations") or it.get("city") or "", "DE",
                                     first(it, "url", "jobUrl", "link"), first(it, "datePosted", "postedAt", "date", "publishedAt"),
                                     "StepStone", first(it, "description", "descriptionText", "textSnippet")))
         except Exception as e:
