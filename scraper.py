@@ -114,7 +114,8 @@ IT_TITLE = ["software", "cloud", "data ", "data-", "daten", "devops", "network",
             "web", "platform engineer", "embedded", "firmware", "electrical", "electronic", "elektro", "elektronik", "it ",
             "it-", "informatik", "database", "site reliability", "test automation", "testautomat", "app ", "ui ", "ux ",
             "bioinformatic", "biolog", "medical", "medizin", "pharma", "clinical", "klinisch", "food", "lebensmittel",
-            "accounting", "account", "economics", "finance", "law ", "recht"]
+            "accounting", "account", "economics", "finance", "law ", "recht", "beton", "concrete", "asphalt", "holz", "wood",
+            "textil", "arbeiter", "worker", "helfer", "monteur", "fahrer", "pflege", "nurse"]
 METAL_DOMAIN = ["steel", "stahl", "stål", "acier", "staal", "metal", "metall", "alloy", "legierung", "metallurg", "werkstoff",
                 "materials science", "materialwissenschaft", "materials engineering", "casting", "gieß", "giess", "foundry", "forging",
                 "schmied", "rolling mill", "walzwerk", "umformtechnik", "welding", "schweiß", "heat treatment", "wärmebehandlung",
@@ -161,6 +162,10 @@ CONCEPTS = [
 ]
 LEVEL = ["entry level", "entry-level", "junior", "graduate", "absolvent", "berufseinsteiger", "young professional", "trainee",
          "jeune diplômé", "nyutexaminerad", "starter", "0-2 years", "0-3 years", "first professional"]
+AGENCY = ["€/std", "€ / std", "euro/std", "/stunde", "pro stunde", "arbeitnehmerüberlassung", "zeitarbeit", "personaldienstleist",
+          "personalservice", "personal gmbh", "personalmanagement", "manpower", "randstad", "adecco", "persona service", "ferchau",
+          "expertum", "jobwolf", "dekra arbeit", "synergie personal", "temperso", "cavio", "kdw hr", "epos personal", "alphaconsult",
+          "akkodis", "apero gmbh", "jobag", "arnold gmbh", "geat mbh", "iSK gmbh".lower(), "younivers"]
 SPONSOR = ["visa sponsorship", "visa support", "relocation support", "relocation package", "work permit support", "sponsor your visa",
            "relocation assistance", "we support relocation", "umzugsunterstützung"]
 SENIOR = ["senior", "lead ", "teamleiter", "team lead", "gruppenleiter", "principal", "manager", "leiter", "meister", "expert", "experte"]
@@ -212,6 +217,7 @@ def has(text, terms):
 def score(j, desc):
     title = " " + j["t"].lower() + " "
     text = " " + (j["t"] + " " + desc).lower() + " "
+    co_text = " " + (j["co"] + " " + j["t"]).lower() + " "
     total, tags, flags = 30, [], []
     for label, w, terms in CONCEPTS:
         if has(text, terms):
@@ -223,6 +229,14 @@ def score(j, desc):
     if has(text, SPONSOR):
         total += 5
         flags.append("Mentions visa/relocation support")
+    if has(title, ["ingenieur", "engineer", "ingénieur", "ingenjör", "metallurg", "wissenschaftlich", "scientist", "doktorand",
+                   "phd", "research associate", "researcher", "werkstoffwissenschaft"]):
+        total += 14
+    elif has(title, ["prüfer", "pruefer", "techniker", "technician", "mitarbeiter"]):
+        total -= 4
+    if has(co_text, AGENCY) or has(text, ["arbeitnehmerüberlassung", "zeitarbeit"]):
+        total -= 8
+        flags.append("Temp agency / Zeitarbeit: check visa rules")
     if has(title, SENIOR):
         total -= 20
         flags.append("Senior title")
@@ -607,7 +621,7 @@ def dedup(jobs):
     prio = {"Career page": 5, "Arbeitsagentur": 3, "Arbetsförmedlingen": 3, "LinkedIn": 4, "StepStone": 3, "Indeed": 2, "EURAXESS": 4}
     best = {}
     for j in jobs:
-        k = company_key(j["co"]) + "|" + role_key(j["t"])[:50]
+        k = (company_key(j["co"]) or j.get("loc", "").lower()) + "|" + role_key(j["t"])[:50]
         cur = best.get(k)
         if cur is None:
             best[k] = j
