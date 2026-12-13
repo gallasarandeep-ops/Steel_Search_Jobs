@@ -337,23 +337,43 @@ def runs_today(s):
 # ---------------------------------------------------------------------------
 # Sources
 # ---------------------------------------------------------------------------
+BA_BASE = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service"
+BA_PATHS = ["/pc/v6/jobs", "/pc/v4/jobs", "/pc/v4/app/jobs"]   # the BA moves versions; first that answers wins
+
+
+def _ba_get(params):
+    last = None
+    for path in list(BA_PATHS):
+        r = requests.get(BA_BASE + path, headers={**UA, "X-API-Key": "jobboerse-jobsuche"}, params=params, timeout=40)
+        if r.status_code == 200:
+            if BA_PATHS[0] != path:                       # remember the working version for the next queries
+                BA_PATHS.remove(path)
+                BA_PATHS.insert(0, path)
+            return r.json()
+        last = f"{path} -> HTTP {r.status_code}"
+    raise RuntimeError(last)
+
+
 def src_arbeitsagentur(s, status):
     out, errs = [], []
-    base = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/app/jobs"
     for q in s["queries"]:
         try:
-            r = requests.get(base, headers={**UA, "X-API-Key": "jobboerse-jobsuche"}, timeout=40,
-                             params={"was": q, "angebotsart": 1, "veroeffentlichtseit": s.get("days", 7),
-                                     "size": s.get("size", 50), "page": 1, "pav": "false"})
-            r.raise_for_status()
-            for it in r.json().get("stellenangebote", []) or []:
+            data = _ba_get({"was": q, "angebotsart": 1, "veroeffentlichtseit": s.get("days", 7),
+                            "size": s.get("size", 50), "page": 1, "pav": "false"})
+            for it in data.get("stellenangebote", []) or data.get("stellenangebote", []) or []:
                 refnr = it.get("refnr") or it.get("referenznummer") or ""
                 url = it.get("externeUrl") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}"
-                ort = it.get("arbeitsort") or {}
+                ort = it.get("arbeitsort") or (it.get("arbeitsorte") or [{}])[0] or {}
+                if isinstance(ort, list):
+                    ort = ort[0] if ort else {}
                 loc = ", ".join(x for x in [ort.get("ort", ""), ort.get("land", "")] if x)
-                out.append(make_job(it.get("titel") or it.get("beruf", ""), it.get("arbeitgeber", ""), loc, "DE", url,
-                                    it.get("aktuelleVeroeffentlichungsdatum") or it.get("eintrittsdatum"), "Arbeitsagentur",
-                                    it.get("beruf", "")))
+                title = it.get("titel") or it.get("stellenangebotsTitel") or it.get("beruf", "")
+                emp = it.get("arbeitgeber") or it.get("arbeitgeberName") or ""
+                if isinstance(emp, dict):
+                    emp = emp.get("name", "")
+                out.append(make_job(title, emp, loc, "DE", url,
+                                    it.get("aktuelleVeroeffentlichungsdatum") or it.get("veroeffentlichungsdatum") or it.get("eintrittsdatum"),
+                                    "Arbeitsagentur", it.get("beruf", "")))
         except Exception as e:
             errs.append(f"{q}: {e}")
     return out, errs
