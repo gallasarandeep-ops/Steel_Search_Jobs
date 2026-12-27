@@ -1,19 +1,1129 @@
 {
-"generated": "2026-12-26 05:34 UTC",
-"count": 647,
+"generated": "2026-12-27 05:38 UTC",
+"count": 668,
 "status": {
-"Arbeitsagentur": "ok (102)",
-"Arbetsförmedlingen": "ok (74)",
+"Arbeitsagentur": "ok (104)",
+"Arbetsförmedlingen": "ok (73)",
 "EURAXESS": "ok (60)",
-"Apify budget": "ok ($3.92 of $4.50 this month)",
-"Indeed": "ok (43)",
-"LinkedIn": "ok (265)",
+"Apify budget": "ok ($4.13 of $4.50 this month)",
+"Indeed": "ok (25)",
+"LinkedIn": "ok (255)",
 "StepStone": "ok (175)",
 "SSAB": "ok (0)",
 "Calderys": "ok (0)"
 },
 "applied_total": 246,
 "jobs": [
+{
+"t": "Ingénieure - Ingénieur chercheur R&D en Contrôle Non Destructif par Ultrasons F/H",
+"co": "EDF",
+"loc": "Moret-Loing-et-Orvanne, Île-de-France, France",
+"country": "FR",
+"url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieure-ing%C3%A9nieur-chercheur-r-d-en-contr%C3%B4le-non-destructif-par-ultrasons-f-h-at-edf-4506625289",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 100,
+"tags": [
+"Steel",
+"Metallurgy",
+"Materials",
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research"
+],
+"flags": [],
+"lang": "fr",
+"track": "Materials",
+"tailor": {
+"lang": "en",
+"headline": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation",
+"summary": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
+"lead": [
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions."
+],
+"match": [
+"Metallography"
+],
+"gaps": []
+},
+"desc": "Liez vos talents à l’énergie collective d’un groupe qui se mobilise autour du climat. Le groupe EDF, c’est 230 métiers et 230 façons d’alimenter l'avenir.EDF R&D, qui rassemble 1 900 collaborateurs de 29 nationalités différentes, a pour principales missions d’améliorer la performance des unités opérationnelles du groupe et d’identifier les relais de croissance à moyen et long terme.La R&D mobilise l’ensemble de ses experts de l’énergie pour répondre aux problématiques de ses clients. Elle s’appuie pour cela sur plus de 70 plateformes d’essais, de mesure et de simulation, parmi les plus modernes et performantes au monde, couvrant tous les domaines du secteur énergétique.Vous rejoindrez une équipe de 5 personnes (chercheurs, techniciens et doctorants), spécialisée dans les contrôles non destructifs par ultrasons. Ce laboratoire à taille humaine est intégré au groupe métallurgie, qui rassemble environ 40 collaborateurs, lui-même rattaché au département MMC (Matériaux et Mécanique des Composants) d'EDF R&D, fort d'environ 190 salariés, offrant ainsi un environnement riche en expertises et en collaborations multidisciplinaires.Au sein du laboratoire de Contrôle Non Destructif (CND) par ultrasons d'EDF R&D, vous contribuerez à des études de conception, d'optimisation et de démonstration de performances des méthodes de contrôle non destructif par ultrasons.Les travaux menés contribuent directement à la qualification et à l'amélioration des méthodes de contrôle utilisées pour la surveillance des composants nucléairesLe laboratoire réalise également des travaux de simulation numérique du contrôle par ultrasons et dispose d'une expertise reconnue sur les liens entre la microstructure métallurgique des matériaux et leur contrôlabilité par ultrasons, notamment pour les soudures en acier austénitique et les aciers austéno-ferritiques moulés.Les travaux de recherche du laboratoire se situent à l'interface entre le contrôle non destructif par ultrasons et la métallurgie. L'intégration au sein de l'équipe nécessite de développer une expertise approfondie dans ces deux domaines afin de comprendre les interactions entre les phénomènes de propagation ultrasonore et la microstructure des matériaux.MissionsConcevoir et optimiser des méthodes d'inspection non destructive par ultrasons.Réaliser des études d'optimisation et de démonstration des performances de méthodes d'END existantes, combinant expérimentations et simulations numériques.Développer et évaluer des techniques inno",
+"id": "eb8709725b68",
+"also": [
+"Indeed",
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Ingénieure - Ingénieur chercheur R&D en Contrôle Non Destructif par Ultrasons F/H",
+"co": "Groupe Talents Handicap",
+"loc": "La Rochette",
+"country": "FR",
+"url": "https://www.handicap-job.com/recherche/detail/oid/6749035/ingenieure-ingenieur-chercheur-rd-en-controle-non-destructif-par-ultrasons-fh.html",
+"posted": "2026-12-24",
+"src": "Indeed",
+"fit": 100,
+"tags": [
+"Steel",
+"Metallurgy",
+"Materials",
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research"
+],
+"flags": [],
+"lang": "fr",
+"track": "Materials",
+"tailor": {
+"lang": "en",
+"headline": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation",
+"summary": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
+"lead": [
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions."
+],
+"match": [
+"Metallography"
+],
+"gaps": []
+},
+"desc": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise EDF recherche actuellement des profils : Le groupe EDF est l'un des premiers électriciens mondiaux, à la pointe de l'innovation technologique. Le respect de la personne et celui de l'environnement, l'intégrité, la solidarité sont au cœur de nos actions. Face à l’urgence climatique, notre rôle est d’inventer un modèle énergétique qui respecte notre planète. Nous voulons construire un monde où il sera possible de produire une électricité neutre en CO2, grâce au nucléaire et aux énergies renouvelables, conciliant préservation de la planète, bien-être et développement, grâce à l’électricité et à des solutions et services innovants. \\n\\n Liez vos talents à l’énergie collective d’un groupe qui se mobilise autour du climat. Le groupe EDF, c’est 230 métiers et 230 façons d’alimenter l'avenir. EDF R&D, qui rassemble 1 900 collaborateurs de 29 nationalités différentes, a pour principales missions d’améliorer la performance des unités opérationnelles du groupe et d’identifier les relais de croissance à moyen et long terme. La R&D mobilise l’ensemble de ses experts de l’énergie pour répondre aux problématiques de ses clients. Elle s’appuie pour cela sur plus de 70 plateformes d’essais, de mesure et de simulation, parmi les plus modernes et performantes au monde, couvrant tous les domaines du secteur énergétique. Vous rejoindrez une équipe de 5 personnes (chercheurs, techniciens et doctorants), spécialisée dans les contrôles non destructifs par ultrasons. Ce laboratoire à taille humaine est intégré au groupe métallurgie, qui rassemble environ 40 collaborateurs, lui-même rattaché au département MMC (Matériaux et Mécanique des Composants) d'EDF R&D, fort d'environ 190 salariés, offrant ainsi un environnement riche en expertises et en collaborations multidisciplinaires. Au sein du laboratoire de Contrôle Non Destructif (CND) par ultrasons d'EDF R&D, vous contribuerez à des études de conception, d'optimisation et de démonstration de performances des méthodes de contrôle non destructif par ultrasons. Les travaux menés contribuent directement à la qualification et à l'amélioration des méthodes de contrôle utilisées pour la surveillance des composants nucléaires Le laboratoire réalise également des travaux de simulati",
+"id": "e98d4471c74e",
+"also": [
+"Indeed"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Technicien/ne confirmé(e) Metallographie",
+"co": "A2M Industrie",
+"loc": "Fraisses",
+"country": "FR",
+"url": "http://fr.indeed.com/job/technicienne-confirm%C3%A9e-metallographie-adf7134255f9c5b3",
+"posted": "2026-12-24",
+"src": "Indeed",
+"fit": 100,
+"tags": [
+"Steel",
+"Metallurgy",
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "fr",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "en",
+"headline": "Materials Testing Engineer (M.Sc.) | SEM-EDS & Metallography",
+"summary": "Materials engineer with hands-on laboratory experience in SEM-EDS, metallographic preparation, hardness testing and slag analysis (Horn & Co. Gruppe) and inclusion characterisation for 100Cr6 bearing steel (Deutsche Edelstahlwerke).",
+"lead": [
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Documented measurement data in Excel databases and wrote test reports supporting QA release decisions (Horn & Co. Gruppe).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW)."
+],
+"match": [
+"SEM-EDS",
+"Metallography",
+"Aluminium composites (BSc thesis)"
+],
+"gaps": [
+"ISO/IEC 17025",
+"Titanium"
+]
+},
+"desc": "*Technicien(ne) confirmé(e) en métallographie (H/F)* *CDI | Temps plein | Fraisses (42)* *Qui sommes-nous ?* A2M Industrie est un laboratoire privé et indépendant de 45 salariés, accrédité COFRAC selon la norme ISO/IEC 17025, NADCAP et agréé SAFRAN et AIRBUS. Spécialisée dans la caractérisation des matériaux métalliques, notre entreprise dispose de plusieurs pôles de compétences : usinage, essais mécaniques, métallographie, analyses chimiques et expertises métallurgiques. En forte croissance, A2M Industrie accompagne des industriels de secteurs de pointe, notamment l'aéronautique et le nucléaire. Notre structure à taille humaine privilégie la proximité, le travail en équipe, la qualité technique et la satisfaction de nos clients. *Vos missions* Rattaché(e) au responsable du département Métallurgie, vous intégrerez une équipe composée d'un ingénieur et de 14 techniciens. En tant que *technicien(ne) expert(e) en métallographie*, vous interviendrez sur des analyses métallographiques variées, dont certaines nécessitent une expertise approfondie des matériaux et de leurs microstructures. *Réalisation et interprétation des analyses métallographiques* * Effectuer les examens macrographiques et micrographiques sur différents matériaux métalliques : aciers, alliages base nickel, aluminium, titane, cobalt, etc. * Identifier et caractériser les microstructures, les phases métallurgiques et les éventuelles anomalies. * Interpréter les résultats conformément aux normes et spécifications applicables. * Rédiger les rapports d'essais et garantir la fiabilité des résultats. *Expertise et résolution de problématiques techniques* * Prendre en charge des analyses complexes nécessitant une expertise métallographique approfondie. * Analyser les résultats atypiques et participer à la recherche de leurs causes. * Proposer des méthodes de préparation et d'observation adaptées aux matériaux et aux problématiques rencontrées. * Apporter un regard critique sur les résultats obtenus et leur cohérence métallurgique. * Contribuer à la résolution des difficultés techniques rencontrées au laboratoire. * L’analyse de faciès de rupture au Microscope Electronique à Balayage *Votre profil* *Formation et expérience* * Formation Bac +2/3 en métallurgie, sciences et génie des matériaux, traitement des matériaux ou domaine équivalent. * *Expérience significative d'au moins 2 ans en métallographie*, idéalement acquise en laboratoire d'essais ou dans un environnement industriel exigeant. * Une expé",
+"id": "914f12f7c39c",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Process Engineer",
+"co": "Thionics",
+"loc": "Delft, South Holland, Netherlands",
+"country": "NL",
+"url": "https://nl.linkedin.com/jobs/view/process-engineer-at-thionics-4506396707",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 100,
+"tags": [
+"Metallurgy",
+"Materials",
+"Failure analysis",
+"Forming / casting / heat treatment",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [
+"Mentions visa/relocation support"
+],
+"lang": "en",
+"track": "Metallurgy & Process",
+"tailor": {
+"lang": "en",
+"headline": "Process Metallurgist (M.Sc.) | Steelmaking & Secondary Metallurgy",
+"summary": "Metallurgist with an M.Sc. in Metallic Materials Technology (TU Bergakademie Freiberg) and industrial experience across the EAF-LF-RH-CC-hot rolling route at Deutsche Edelstahlwerke, where my thesis (grade 1.3) cut total oxygen in 100Cr6 from 12 to 7 ppm.",
+"lead": [
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Monitored the EAF - ladle furnace - continuous casting - hot rolling chain with process KPIs and initiated corrective actions (DEW).",
+"Evaluated industrial production data (Primetals Level 2, Excel pivot and statistics) to identify process instabilities (DEW).",
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe)."
+],
+"match": [
+"Root cause analysis",
+"Quality assurance",
+"Production data analysis (Excel)",
+"Mechanical engineering / FEA"
+],
+"gaps": [
+"DoE",
+"Heat treatment",
+"Batteries / electrochemistry"
+]
+},
+"desc": "**Note: Visa sponsorship for this role is not available. Only applicants with a valid work permit/EU citizenship are invited to apply.**Thionics is looking for a Process Engineer – Battery Materials Location: Delft, Netherlands | Full-time | On-siteAs a fast-growing deep-tech spin-off from TU Delft, we are developing high-performance, moisture-stable sulfide solid-state electrolytes that will enable safer, lower-cost, and higher-energy-density batteries for electric vehicles, aviation, drones, and humanoid robots. Our mission is to support the energy transition by removing one of the biggest manufacturing barriers in the production of solid-state batteries. This will facilitate a faster commercialization of these batteries by using our innovative and easy-to-produce solid-state electrolyte. To help us achieve our mission, we are looking for an exceptional Process Engineer to help transform our breakthrough materials into scalable products. This is a unique opportunity to work at the intersection of materials science, electrochemistry, and manufacturing, and at the same time helping to build and shape Thionics. We are looking for a hands-on process engineer to help us go from lab batches to pilot production.What you will doTurn lab-scale powder synthesis into robust, repeatable processes, and scale them up to pilot levelSelect, commission, run and maintain equipment such as mills, furnaces and gloveboxes, analytical equipment, working directly with suppliersDesign experiments to link process parameters to purity, particle size, conductivity, moisture stability and yieldDevelop scalable synthesis routes and powder processing methods. Find the root cause when a batch or a machine misbehaves, and fix itSet up SOPs, quality control, and safe working practices, including H₂S risk managementHelp design our future pilot lineAnalyze experimental data and establish performance–property relationships. Contribute to patents, customer projects, and grant proposals. Most importantly, enjoy what you do! We are looking for:MSc in chemical engineering, materials/metallurgical engineering, chemistry, mechanical engineering, or similarA minimum of 3 years of Hands-on experience with powder synthesis, powder processing, or chemical process equipmentExperience working on mills, gas systems, and furnaces is a big plus.Demonstrated experience in developing, optimising or scaling up a process, preferably in battery materialsA practical mindset: you like being in the lab and take ",
+"id": "fa74adff3ea0",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Researcher in Testflow integration",
+"co": "Eindhoven University of Technology",
+"loc": "Eindhoven, North Brabant, Netherlands",
+"country": "NL",
+"url": "https://nl.linkedin.com/jobs/view/researcher-in-testflow-integration-at-eindhoven-university-of-technology-4497745358",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 90,
+"tags": [
+"Failure analysis",
+"Forming / casting / heat treatment",
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research",
+"Data analysis"
+],
+"flags": [
+"Dutch asked"
+],
+"lang": "en",
+"track": "PhD & Research",
+"tailor": {
+"lang": "en",
+"headline": "Metallurgist (M.Sc., thesis 1.3) | Research in Steel Cleanliness & Thermodynamics",
+"summary": "M.Sc. Metallic Materials Technology graduate (TU Bergakademie Freiberg) with an industry-based thesis (grade 1.3) combining FactSage thermodynamic modelling, SEM-EDS inclusion analysis and plant trials, motivated to pursue doctoral research.",
+"lead": [
+"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions.",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Evaluated industrial production data (Primetals Level 2, Excel pivot and statistics) to identify process instabilities (DEW)."
+],
+"match": [
+"Root cause analysis",
+"Production data analysis (Excel)",
+"Research / scientific work"
+],
+"gaps": [
+"TEM",
+"Investment casting / foundry"
+]
+},
+"desc": "IntroductionAre you a hands-on lab researcher that really wants to accelerate design capabilities, and get the maximum out of test campaigns and deep dive characterizations? At Eindhoven University of Technology, we work closely with industry partners to close the loop on application specific design using generic foundry processes. This is an excellent opportunity to contribute to test standardization and automation, sourcing, aggregating and mining measurements from fab to lab.Job DescriptionWorking within one of Europe's leading photonics environments, you will help harmonise test capabilities to support efficient, full-coverage testing. Photonics is one of the fastest-growing technology domains worldwide and is rapidly becoming a key driver of innovation across communications, sensing, imaging, quantum technologies, and emerging computing systems. While integrated electronics have transformed modern society over the past decades, photonic integration is only beginning to unlock its full potential. The integration of an increased diversity of photonic components into circuits is opening new frontiers in chip design, manufacturing and applications. Improved component performance enables breakthroughs in energy efficiency, precision and bandwidth for next-generation systems based on chips.You will be based at the Photonic Integration Technology Centre (PITC.nl), with close links to its Metrology Program Line and the Photonic Integration research group. The role connects industry-driven research with academic innovation. You will work with specialists who design, fabricate and measure photonic integrated circuits, as well as experts in the technologies that make this work possible.In PhotonDelta’s Standardised Workflow Project, You Will Develop And Refine Test Methods And Define, Implement And Validate Use Cases For Automating Design For Manufacture. The Wider Industry-focused Project Covers Cloud Infrastructure, Design And Foundry Services, And Testing At Scale. Your Research Will Focus On Evidence-based Methods For Failure Mode And Effects Analysis And Root Cause Analysis. You Will Integrate These Methods Into Yield Learning Programmes And Process-corner Analyses For Photonic Integrated Circuits. The Results Could Inform Testing Practice In The European Pilot Line Ecosystem Through PIXEurope And On Open-access Commercial Photonic Integration Platforms Through JePPIX. Specific Tasks IncludeDefinition and refinement of experiments and campaigns to accelerat",
+"id": "af43ce696ba1",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Materials Engineer | Remote",
+"co": "Crossing Hurdles",
+"loc": "Germany",
+"country": "DE",
+"url": "https://de.linkedin.com/jobs/view/materials-engineer-remote-at-crossing-hurdles-4505508132",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 84,
+"tags": [
+"Metallurgy",
+"Materials",
+"R&D / PhD / research"
+],
+"flags": [],
+"lang": "en",
+"track": "Materials",
+"tailor": {
+"lang": "en",
+"headline": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation",
+"summary": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
+"lead": [
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions."
+],
+"match": [
+"Research / scientific work"
+],
+"gaps": [
+"Python / MATLAB"
+]
+},
+"desc": "Position: Astronomy/Astrophysics ExpertType: ContractCompensation: $60 - $120/hourLocation: RemoteCommitment: 10-40 hrs/weekRole ResponsibilitiesSolve and validate computational materials science and engineering problems. Create material structures, compositions, and simulation inputs. Analyze material properties and performance using computational models. Run materials simulations and validate results using Python. Automate calculations, process data, and evaluate outputs. RequirementsMS or PhD in Materials Science, Metallurgy, or a related field. MS or PhD in Mechanical or Chemical Engineering with a strong materials background. Strong understanding of material properties and behavior. Experience in computational modeling, simulation, or materials analysis. Python programming and experience with coding agents. Application ProcessEasy Apply on LinkedIn Check email for next steps Participate in resume evaluation & interview stage",
+"id": "0db8bab6d687",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "TEM Materials Science Applications Specialist",
+"co": "Thermo Fisher Scientific",
+"loc": "Eindhoven, North Brabant, Netherlands",
+"country": "NL",
+"url": "https://nl.linkedin.com/jobs/view/tem-materials-science-applications-specialist-at-thermo-fisher-scientific-4504294680",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 84,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research",
+"Data analysis"
+],
+"flags": [],
+"lang": "en",
+"track": "Materials",
+"tailor": {
+"lang": "en",
+"headline": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation",
+"summary": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
+"lead": [
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Documented measurement data in Excel databases and wrote test reports supporting QA release decisions (Horn & Co. Gruppe)."
+],
+"match": [
+"Production data analysis (Excel)",
+"Test reports / documentation",
+"Research / scientific work"
+],
+"gaps": [
+"TEM"
+]
+},
+"desc": "Work ScheduleStandard (Mon-Fri)Environmental ConditionsOfficeAs part of the Thermo Fisher Scientific team, you’ll discover meaningful work that makes a positive impact on a global scale. Join our colleagues in bringing our Mission to life every single day to enable our customers to make the world healthier, cleaner and safer. We provide our global teams with the resources needed to achieve individual career goals while helping to take science a step beyond by developing solutions for some of the world’s toughest challenges, like protecting the environment, making sure our food is safe or helping find cures for cancer.Role summary:This role combines hands-on microscopy expertise, application development, customer training, and technical consultation to enable customers to achieve optimal instrument performance and research outcomes. Working closely with internal teams and external stakeholders, the TEM Applications Scientist supports the adoption of advanced microscopy technologies, addresses complex application challenges, and contributes to continuous product and workflow improvements.This is a fully on-site role in Eindhoven. Final candidate must be located in the area.Responsibilities:Provide expert scientific and technical support for advanced Transmission Electron Microscopy (TEM) systems and associated analytical techniques in Materials Science applications.Conduct high-quality product demonstrations, technical presentations, and application workshops for prospective and existing customers.Deliver comprehensive pre-sales and post-sales applications support, including instrument optimization, workflow development, and troubleshooting.Train customers on advanced TEM operation, imaging, analytical techniques, and best practices to maximize instrument performance and productivity.Support customers in the operation and optimization of image- and probe-corrected TEM systems, including advanced imaging and analytical workflows.Develop, optimize, and demonstrate innovative TEM applications and methodologies to address emerging scientific and industrial challenges.Collaborate closely with sales teams to understand customer requirements, provide technical expertise during the sales process, and support business opportunities.Work with R&D, product management, marketing, and service teams to communicate customer feedback, identify application needs, and contribute to product and workflow improvements.Troubleshoot complex scientific and technical challenges rela",
+"id": "77ef92287f60",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Quality Inspector (m/w/d) ZfP",
+"co": "Michael Page",
+"loc": "Graz, Styria, Austria",
+"country": "AT",
+"url": "https://at.linkedin.com/jobs/view/quality-inspector-m-w-d-zfp-at-michael-page-4498877276",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 80,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Inclusions / cleanliness",
+"Forming / casting / heat treatment",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [
+"Asks for 5+ / several years",
+"German C1+ asked"
+],
+"lang": "de",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW)."
+],
+"match": [
+"Hot rolling / forming",
+"Steel cleanliness / inclusions",
+"Materials testing",
+"Quality assurance",
+"Test reports / documentation",
+"Mechanical engineering / FEA"
+],
+"gaps": [
+"NDT / ZfP",
+"SAP",
+"Welding"
+]
+},
+"desc": "Verantwortungsvolle Position im internationalen Maschinen- und AnlagenbauHoher Anteil an internationaler Zusammenarbeit mit Lieferanten und PartnernFirmenprofilUnser Kunde ist ein international erfolgreiches Industrie- und Technologieunternehmen mit langjähriger Tradition und hoher Engineering-Kompetenz. Mit innovativen Lösungen, komplexen Kundenprojekten und höchsten Qualitätsansprüchen gehört das Unternehmen zu den führenden Anbietern innerhalb seines Marktsegments.Zur Verstärkung des Quality Management Teams am Standort Graz suchen wir eine erfahrene Persönlichkeit im Bereich der zerstörungsfreien Werkstoffprüfung, die zur Sicherstellung und Weiterentwicklung internationaler Qualitätsstandards beiträgt.AufgabengebietErstellung, Überarbeitung und Freigabe interner und externer Prüfanweisungen sowie Verfahrensanweisungen im Bereich der zerstörungsfreien WerkstoffprüfungZentrale Ansprechperson für internationale Lieferanten bei sämtlichen Fragestellungen rund um die zerstörungsfreie WerkstoffprüfungBeratung von Lieferanten hinsichtlich geeigneter Prüfverfahren sowie Unterstützung bei der Vorbereitung und Durchführung von PrüfungenFestlegung geeigneter Prüfverfahren für Oberflächen- und VolumenprüfungenPlanung und Durchführung von Lieferanteninspektionen und Abnahmen auf Basis vertraglicher Vereinbarungen sowie geltender NormenBewertung von Prüfdokumentationen und Prüfergebnissen sowie Sicherstellung der Einhaltung definierter QualitätsanforderungenBegleitung qualitätsrelevanter Themen über den gesamten Projektverlauf hinwegEnge Zusammenarbeit mit Projektmanagement, Engineering, Einkauf und weiteren qualitätsrelevanten FachbereichenAnforderungsprofilAbgeschlossene technische Ausbildung im Bereich Maschinenbau, Werkstofftechnik oder vergleichbare QualifikationMehrjährige Berufserfahrung im Bereich Qualitätssicherung, Qualitätsmanagement oder zerstörungsfreie Werkstoffprüfung innerhalb eines industriellen UmfeldsZertifizierung nach EN ISO 9712, mindestens Level II im Bereich UT, VT, MT und PTRT-Zertifizierung wünschenswert, jedoch keine VoraussetzungLevel III Qualifikation von VorteilErfahrung im Umgang mit gegossenen und geschmiedeten Bauteilen erforderlichErfahrung mit Schweisskonstruktionen von VorteilErfahrung in der Zusammenarbeit mit Lieferanten sowie bei Inspektionen und Abnahmen wünschenswertSehr gute Deutschkenntnisse (mindestens C1-Niveau) sowie gute Englischkenntnisse in Wort und SchriftGute MS-Office-Kenntnisse, SAP-Kenntnisse von VorteilReisebere",
+"id": "ebc9650e87d9",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Research Engineer - Laser and Optical Systems",
+"co": "University of Amsterdam",
+"loc": "Amsterdam, North Holland, Netherlands",
+"country": "NL",
+"url": "https://nl.linkedin.com/jobs/view/research-engineer-laser-and-optical-systems-at-university-of-amsterdam-4465639996",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 80,
+"tags": [
+"Materials",
+"Inclusions / cleanliness",
+"R&D / PhD / research"
+],
+"flags": [
+"Dutch asked"
+],
+"lang": "en",
+"track": "PhD & Research",
+"tailor": {
+"lang": "en",
+"headline": "Metallurgist (M.Sc., thesis 1.3) | Research in Steel Cleanliness & Thermodynamics",
+"summary": "M.Sc. Metallic Materials Technology graduate (TU Bergakademie Freiberg) with an industry-based thesis (grade 1.3) combining FactSage thermodynamic modelling, SEM-EDS inclusion analysis and plant trials, motivated to pursue doctoral research.",
+"lead": [
+"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions.",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe)."
+],
+"match": [
+"Steel cleanliness / inclusions",
+"Test reports / documentation",
+"Research / scientific work"
+],
+"gaps": [
+"TEM",
+"Python / MATLAB",
+"Investment casting / foundry"
+]
+},
+"desc": "Do you love turning demanding optical setups into robust hardware that others can rely on? Are you at home in the lab with lasers and optics, and comfortable working across electronics, control software, mechanics, and automation? Would you like to help build a deep-tech startup—not only by developing technology, but by turning it into products for real customers? The Institute of Physics (IoP) is looking for a hands-on Research Engineer to work with the Ultracold Strontium Gases group and its spin-off OpticsFoundry B.V.Working at the UvAJoin Us!OpticsFoundry is developing technology for the robotic manufacture of compact, stable optical circuits for quantum technology and other demanding applications. Our optical circuit boards are already used in the AQuRA optical lattice clock; the next challenge is to broaden the platform to lasers, optical cavities, frequency references, and other active systems. Working at the boundary between the University of Amsterdam and OpticsFoundry, and in collaboration with the Nonlinear Nanophotonics group at the University of Twente, you will help turn advanced laboratory optics into repeatable, manufacturable products. This is an opportunity to join at an early stage, shape both the technology and the way we build it, and—if there is a strong mutual fit—progressively move from UvA into a core engineering role at OpticsFoundry over the course of the project.A good salary Your salary will be determined on the basis of your experience and seniority, in accordance with the Labour agreement. Your grading and therefore the amounts mentioned are based on full employment of 38 hours per week. 232 vacation hours We also offer parental leave, partner leave and social engagement leave. Through the Employment Conditions Menu Card, there are opportunities for even more vacation hours.Financial arrangements On top of your salary, you receive holiday allowance (8%) and a year-end bonus (8.3%). You build up a good pension with ABP. And in addition, we offer many other allowances and schemes.Career development and room for growth The UvA encourages you to continue to professionalise through training courses and open UvA lectures.Family matters Relocating to the Netherlands with your family? Find out about daycare, schooling, health insurance or employment options and support for your partner or spouse. Including the IDCN-network which provides support for your spouse through various training sessions, social activities, and networking even",
+"id": "a23793156c2a",
+"firstSeen": "2026-12-27",
+"applied_co": 2,
+"applied_role": false
+},
+{
+"t": "Test Engineer (all genders)",
+"co": "Lam Research",
+"loc": "Villach, Carinthia, Austria",
+"country": "AT",
+"url": "https://at.linkedin.com/jobs/view/test-engineer-all-genders-at-lam-research-4454799986",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 72,
+"tags": [
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research",
+"Data analysis"
+],
+"flags": [],
+"lang": "en",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "en",
+"headline": "Materials Testing Engineer (M.Sc.) | SEM-EDS & Metallography",
+"summary": "Materials engineer with hands-on laboratory experience in SEM-EDS, metallographic preparation, hardness testing and slag analysis (Horn & Co. Gruppe) and inclusion characterisation for 100Cr6 bearing steel (Deutsche Edelstahlwerke).",
+"lead": [
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Documented measurement data in Excel databases and wrote test reports supporting QA release decisions (Horn & Co. Gruppe).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW)."
+],
+"match": [
+"Production data analysis (Excel)",
+"Research / scientific work"
+],
+"gaps": [
+"Six Sigma / Lean",
+"Python / MATLAB",
+"CAD"
+]
+},
+"desc": "The group you’ll be a part ofThe Global Operations Group brings information systems, facilities, supply chain, logistics, and high-volume manufacturing together to drive the engine of our global business operations. We help Lam deliver industry-leading solutions with speed and efficiency, while actively supporting the resilient and profitable growth of Lam's business.The impact you’ll makeAs a Test Engineer at Lam, you'll design and implement efficient testing methods for product development and manufacturing, improving quality and reducing cycle time. You'll perform diagnostic tests, design test features and equipment, and create detailed specifications for new products. Your strategic planning of labor, schedules, and equipment ensures effective testing operations. Join us in shaping the future of precision and reliability at Lam.What You’ll DoDesigns, develops, and implements cost-efficient methods to test and troubleshoot systemsand equipment for all phases of product development and manufacturing. Prepares test and diagnostic programs, designs test fixtures and equipment, and documentsspecifications and procedures for new products. Plans labor, cost, timeline, and equipment required for testingManaging of work packages for Lam internal and external resources, who supports with testfixture design and Python codingTransfer test fixtures to suppliers (including traveling and training)Off- and On-side support for supplierSupport Manufacturing Engineering activities like assembly instruction creation, BOM andassembly verification for specific programsImplement new ideas and defining new ways of testing to reduce costs and test time Who We’re Looking ForBachelor’s degree in electrical engineering, mechantronics engineering or related field with 3+ years of experience.Relevant work experience with Wet-Clean products.Programming skills (preferably Python).MS Office skills.Experience in lean manufacturing and Design for Manufacturing methodologies preferred.Hands-on experience with CAD, NX or similar tools.Excellent oral and written communication skills in English.Self-managed and proactive working style.Willingness to work overtime when required.Ability to travel to suppliers or other Lam locations.What We're OfferingThis position is subject to the Austrian Collective Bargaining Agreement for employees in the Metal Technology Industries in occupation group E or F, depending on education. A higher payment is negotiable depending on expertise and skills. The mo",
+"id": "472e304942ba",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Post-Doctoral Position in Quantum Materials Research H/F",
+"co": "CEA",
+"loc": "Saclay, Île-de-France, France",
+"country": "FR",
+"url": "https://fr.linkedin.com/jobs/view/post-doctoral-position-in-quantum-materials-research-h-f-at-cea-4264324335",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 70,
+"tags": [
+"Materials",
+"Inclusions / cleanliness",
+"R&D / PhD / research",
+"Data analysis"
+],
+"flags": [],
+"lang": "en",
+"track": "PhD & Research",
+"tailor": {
+"lang": "en",
+"headline": "Metallurgist (M.Sc., thesis 1.3) | Research in Steel Cleanliness & Thermodynamics",
+"summary": "M.Sc. Metallic Materials Technology graduate (TU Bergakademie Freiberg) with an industry-based thesis (grade 1.3) combining FactSage thermodynamic modelling, SEM-EDS inclusion analysis and plant trials, motivated to pursue doctoral research.",
+"lead": [
+"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions.",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Evaluated industrial production data (Primetals Level 2, Excel pivot and statistics) to identify process instabilities (DEW)."
+],
+"match": [
+"Steel cleanliness / inclusions",
+"Production data analysis (Excel)",
+"Research / scientific work"
+],
+"gaps": [
+"Python / MATLAB"
+]
+},
+"desc": "Position description Category Intrumentation, metrology and control Contract Fixed-term contract Job title Post-Doctoral Position in Quantum Materials Research H/F Socio-professional category Executive Contract duration (months) 24Job DescriptionJoin Our TeamWould you like to help crack the secrets behind high-temperature superconductivity and explore exotic states of matter like quantum spin liquids? We are seeking a bold and curious postdoc to pioneer next-generation thermal transport experiments on the micro-nano scale at École Polytechnique, France.Why This Position Is ExcitingHigh-temperature superconductivity and quantum spin liquids stand at the forefront of condensed matter physics. By joining our team at École Polytechnique, you will be at the heart of these discoveries, developing a next-generation thermal transport technique at the micro-nano scale to probe the most elusive phenomena in quantum materials.GroupPr. Gaël Grissonnanche’s group is freshly installed on the École Polytechnique campus. Our lab is equipped with two new cryostats ranging from room temperature to millikelvin and can reach large magnetic fields. Our expertise lies in electric, thermoelectric, and thermal experiments for studying quantum materials in extreme conditions. https://gaelgrissonnanche.com/Key ResponsibilitiesEngineer Novel Thermometers: Design and nanofabricate innovative thin-film thermometers in cleanroom.Perform High-Precision Measurements: Implement fast, next-generation thermal techniques to investigate unconventional superconductors and spin liquids.Collaborate and Innovate: Work closely with an energetic research team, exchanging ideas that fuel discoveries in quantum materials.Share Your Discoveries: Publish and present your groundbreaking results in leading journals and international conferences. Applicant Profile QualificationsPh.D. in Physics, Materials Science, or a related field.Hands-on experience with cleanroom nanofabrication.Familiarity with transport experiments (thermal, electrical) is a plus.Strong Analytical And Programming Skills (Python Preferred).Excellent written and verbal communication in English.Passion for exploring the frontiers of condensed matter physics.What We Offer Pioneering Research Environment: Leverage world-class facilities at Laboratoire des Solides Irradiés, including a specialized electron irradiator for controlled materials disordering. Professional Growth: Enhance your research profile while developing expertise in nano",
+"id": "9b30c6b68257",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Entwicklungsingenieur (m/w/d) – Produktionsnahe Werkstoffentwicklung",
+"co": "KYOCERA Fineceramics Europe GmbH",
+"loc": "Selb, Bavaria, Germany",
+"country": "DE",
+"url": "https://de.linkedin.com/jobs/view/entwicklungsingenieur-m-w-d-%E2%80%93-produktionsnahe-werkstoffentwicklung-at-kyocera-fineceramics-europe-gmbh-4506627252",
+"posted": "2026-12-27",
+"src": "LinkedIn",
+"fit": 66,
+"tags": [
+"Materials",
+"R&D / PhD / research"
+],
+"flags": [],
+"lang": "de",
+"track": "Materials",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
+"lead": [
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Masterarbeit (Note 1,3): Prozessoptimierung der 100Cr6-Herstellung bei DEW Siegen mit FactSage-Modellierung von Schlacke und Einschlüssen."
+],
+"match": [
+"Research / scientific work"
+],
+"gaps": []
+},
+"desc": "Deine AufgabenSie überführen Forschungsergebnisse zu Siliziumkarbid (SiC) und Siliziumnitrid (Si₃N₄) in die Fertigung und begleiten neue Werkstoffe und Herstellungsverfahren vom Versuch bis zur Serienreife.Sie planen und begleiten Fertigungsversuche, werten die Ergebnisse aus und leiten daraus Maßnahmen ab, mit denen sich Prozesse optimieren und dann stabil und reproduzierbar betreiben lassen.Sie klären technische Fragestellungen direkt mit Kunden (intern und extern) und erarbeiten gemeinsam mit der Produktion Lösungen für konkrete Werkstoff- und Prozessprobleme. Sie begleiten die Umsetzung und überprüfen die Wirksamkeit der Maßnahmen.Was wir erwartenAbgeschlossenes Studium der Werkstoffwissenschaften, Materialwissenschaften oder eines vergleichbaren Ingenieurstudiengangs mit werkstoffwissenschaftlichem Schwerpunkt.Kenntnisse zu Werkstoffeigenschaften und Herstellungsverfahren, idealerweise in der technischen Keramik.Interesse an praktischer Versuchsarbeit, an der Zusammenarbeit mit der Fertigung und am technischen Austausch mit Kunden.Kenntnisse im Projektmanagement und SixSigma sind wünschenswert.in Einstieg direkt nach dem Studium ist möglich.Deutsch und Englisch in Wort und Schrift.Über unsDie KYOCERA Fineceramics Europe GmbH ist ein Unternehmen des KYOCERA Konzerns. Bei KYOCERA in Selb werden hochkomplexe und präzise Bauteile aus technischer Keramik entwickelt und gefertigt. Das Unternehmen beliefert weltweit Kunden in den verschiedensten Branchen, wie der Halbleiterindustrie, dem Maschinen- und Anlagenbau oder der Öl- und Gasindustrie. Das Unternehmen verfügt über einen hochmodernen Maschinenpark mit 5-Achs-CNC Maschinen der neuesten Generation. Die KYOCERA Fineceramics Europe GmbH bietet seinen Mitarbeitern ein agiles und spannendes Arbeitsumfeld in einem zukunftsorientierten und aufstrebenden Unternehmen.",
+"id": "40ab5f0051ef",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Kunststofftechnologe Verfahrenstechnik Spritzgiessen (a) 80-100%",
+"co": "Geberit Schweiz",
+"loc": "Rapperswil-Jona, St Gallen, Switzerland",
+"country": "CH",
+"url": "https://ch.linkedin.com/jobs/view/kunststofftechnologe-verfahrenstechnik-spritzgiessen-a-80-100%25-at-geberit-schweiz-4481373879",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 66,
+"tags": [
+"Materials",
+"Failure analysis",
+"Forming / casting / heat treatment",
+"Quality (QA/QC/CAPA)",
+"Process optimisation"
+],
+"flags": [
+"Asks for 5+ / several years",
+"German C1+ asked"
+],
+"lang": "de",
+"track": "Metallurgy & Process",
+"tailor": {
+"lang": "de",
+"headline": "Metallurge / Prozessingenieur (M.Sc.) | Stahlerzeugung & Sekundärmetallurgie",
+"summary": "Metallurge mit M.Sc. in Metallic Materials Technology (TU Bergakademie Freiberg) und Industrieerfahrung entlang der Route EAF-LF-RH-Stranggießen-Warmwalzen bei den Deutschen Edelstahlwerken; Masterarbeit (Note 1,3) mit Senkung von O_tot in 100Cr6 von 12 auf 7 ppm.",
+"lead": [
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Überwachung der Prozesskette EAF - Pfannenofen - Stranggießen - Warmwalzen mit prozessspezifischen KPIs und Einleitung von Korrekturmaßnahmen (DEW).",
+"Auswertung industrieller Produktionsdaten (Primetals Level 2, Excel-Pivot und Statistik) zur Identifikation von Prozessinstabilitäten (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
+],
+"match": [
+"Root cause analysis",
+"Process optimisation",
+"Test reports / documentation"
+],
+"gaps": []
+},
+"desc": "Bist du auf der Suche nach einer neuen Herausforderung und möchtest Teil eines erfolgreichen Industrieunternehmens werden? Unterstütze uns in Rapperswil-Jona alsHAUPTAUFGABEN In unserer hochautomatisierten Spritzgussproduktion sorgst du mit deinem Know-how dafür, dass Werkzeuge erfolgreich bemustert werden und Prozesse zuverlässig funktionieren. Dabei gehst du Abweichungen systematisch auf den Grund und leitest gezielte Optimierungen ab. Dein Ziel ist es, das Zusammenspiel von Werkzeug, Prozess, Material und Maschine zu verstehen und daraus robuste, reproduzierbare Spritzgussprozesse für die Serienproduktion abzuleiten. Dein Aufgabenbereich umfasst:Bemusterung von Spritzgusswerkzeugen sowie Ermittlung und Dokumentation geeigneter ProzessparameterPlanung, Durchführung und Auswertung von Versuchen zur Ursachenanalyse und Optimierung von Werkzeug und SpritzgussprozessSystematische Analyse von Prozess- und Qualitätsabweichungen unter Berücksichtigung von Bauteil, Werkzeug, Prozess, Material und MaschineAbleitung und Koordination technischer Optimierungsmassnahmen gemeinsam mit Werkzeugbau, Konstruktion, Produktion und LieferantenSicherstellung robuster und reproduzierbarer Prozesse sowie technische Produktionsbetreuung bei Prozessabweichungen und komplexen ProblemstellungenPROFILFachliche Voraussetzung ist eine abgeschlossene Ausbildung als Kunststofftechnologe sowie mehrjährige Berufserfahrung im Spritzguss, insbesondere in der Bemusterung von Spritzgusswerkzeugen. Eine Weiterbildung zum Techniker HF oder einer vergleichbaren weiterführenden Schule ist von Vorteil. Zudem zeichnen dich folgende Eigenschaften und Fähigkeiten aus:Fundierte Kenntnisse in Spritzgusstechnik, Werkzeugbemusterung und ProzessoptimierungSehr gutes Verständnis für das Zusammenspiel von Werkzeug, Maschine, Material und ProzessAnalytische und strukturierte Vorgehensweise bei Prozess- und QualitätsabweichungenSorgfältige und nachvollziehbare Dokumentation von Versuchen, Ergebnissen und Maßnahmen in MS OfficeFähigkeit, technische Zusammenhänge adressatengerecht zu kommunizierenSehr gute DeutschkenntnisseErfahrung im Einrichten und Teachen von Robotern und Handlingsystemen ist von VorteilERGÄNZENDE HINWEISEFür diese Position berücksichtigen wir ausschliesslich Direktbewerbungen.WIR BIETENUnternehmenskultur: Basierend auf unserem KompassEntlohnung: Marktgerechter Lohn, Bonus und Aktienprogramm sowie attraktive Lohnnebenleistungen (REKA-Pay, Mobilitätsbeitrag und vieles mehr)Arbeitszeiten: 40h",
+"id": "c082dc41b26e",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Manager Process Engineering (all genders)",
+"co": "Lam Research",
+"loc": "Villach, Carinthia, Austria",
+"country": "AT",
+"url": "https://at.linkedin.com/jobs/view/manager-process-engineering-all-genders-at-lam-research-4436216546",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 64,
+"tags": [
+"Materials",
+"Forming / casting / heat treatment",
+"Process optimisation",
+"R&D / PhD / research",
+"Data analysis"
+],
+"flags": [
+"Senior title",
+"Asks for 5+ / several years"
+],
+"lang": "en",
+"track": "Metallurgy & Process",
+"tailor": {
+"lang": "en",
+"headline": "Process Metallurgist (M.Sc.) | Steelmaking & Secondary Metallurgy",
+"summary": "Metallurgist with an M.Sc. in Metallic Materials Technology (TU Bergakademie Freiberg) and industrial experience across the EAF-LF-RH-CC-hot rolling route at Deutsche Edelstahlwerke, where my thesis (grade 1.3) cut total oxygen in 100Cr6 from 12 to 7 ppm.",
+"lead": [
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Monitored the EAF - ladle furnace - continuous casting - hot rolling chain with process KPIs and initiated corrective actions (DEW).",
+"Evaluated industrial production data (Primetals Level 2, Excel pivot and statistics) to identify process instabilities (DEW).",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW)."
+],
+"match": [
+"Production data analysis (Excel)",
+"Research / scientific work"
+],
+"gaps": [
+"SPC",
+"DoE"
+]
+},
+"desc": "What You’ll DoTechnicalResponsible for performing professional process engineering research, development, and evaluation in support of the company’s complex semiconductor capital equipment and systems.Reviews processing techniques and methods applied in the manufacture, fabrication and evaluation of products. Involvement may begin at any step from pilot plant to full-scale manufacturing.Conceives and plans projects involving definition and selection of new concepts and approaches in the processing or development of new processes.Compiles and evaluates test data to determine appropriate limits and variables for process specifications.Supports customer technology managers in the planning, data collection, analysis, and reporting of customer demos to defend existing process applications.Drives the adoption of new technology at the customer site. Works closely with customer to demonstrate and introduce new technologies at customer sites through demos, on site evaluations, and new tool qualifications.Works with customer and senior engineers cross functionally to understand roadmaps, process flow, inflection points, requirements and business issues/ challenges.Works with suppliers to make sure required parts and supplies are availableContributes to product development and release activities.May act as CTM-single point of contact accountable for process related requests.LeadershipActs as a resource for colleagues with less experience; may lead small projects with manageable risks and resource requirements.Works with cross-functional teams to get information and results needed.Customer RelationProfessionally represents the company to the customer. Utilize knowledge of company’s product lines and services to keep existing/ potential customers informed when new/ additional needs are identified.Actively addresses any potential issues at the customer site and provide alternative solutions. Drive implementation of new solutions for the customer.Who We’re Looking ForPh.D./MA degree in Materials Science, Chemical Engineering, Chemistry or Physics Minimum 8-10 years of relevant experience as a Process Engineer in the semiconductor industry, preferably with a strong background in clean/wet etch processesFamiliarity with working in a chemical laboratory.Experience in surface preparation and analytical techniques.In-dept understanding and working knowledge of Statistical Process Control (SPC) and/or Design of Experiments (DOE).Strong organizational skills and demonstrated ab",
+"id": "0ec3263bb3b7",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Qualitätsprüfer – Quality Line Side (QLS) (m/w/d) für AIRBUS Helicopters",
+"co": "SimpleXX GmbH",
+"loc": "Donauwörth, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004198520-S",
+"posted": "2026-12-22",
+"src": "Arbeitsagentur",
+"fit": 62,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing",
+"Quality assurance"
+],
+"gaps": []
+},
+"desc": "Flugtriebwerkmechaniker/in Fluggerätelektroniker/in Werkstoffprüfer/in Flugtriebwerkmechaniker/in Fluggerätelektroniker/in Mechatroniker/in Qualitätssicherung Qualitätsmanager/in Fertigungsprüfer/in",
+"id": "969a36b3bdc4",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Interim ZfP-Prüfer (m/w/d)",
+"co": "Invenda GmbH",
+"loc": "Dortmund",
+"country": "DE",
+"url": "https://www.stepstone.de/stellenangebote--Interim-ZfP-Pruefer-m-w-d-Dortmund-Invenda-GmbH--14900228-inline.html",
+"posted": "2026-12-26",
+"src": "StepStone",
+"fit": 62,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "de",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": [
+"NDT / ZfP"
+]
+},
+"desc": "Für ein langfristiges Projekt im Bereich Qualitäts- und Werkstoffprüfung suchen wir kurzfristig einen erfahrenen ZfP-Prüfer mit gültiger UT2-Zertifizierung nach DIN EN ISO 9712.",
+"id": "98699a1e276b",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Qualitätsprüfer (m/w/d)",
+"co": "FERCHAU",
+"loc": "Düsseldorf, North Rhine-Westphalia, Germany",
+"country": "DE",
+"url": "https://de.linkedin.com/jobs/view/qualit%C3%A4tspr%C3%BCfer-m-w-d-at-ferchau-4438566965",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 58,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research"
+],
+"flags": [
+"Temp agency / Zeitarbeit: check visa rules",
+"German C1+ asked"
+],
+"lang": "de",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW)."
+],
+"match": [
+"Materials testing",
+"Quality assurance",
+"Test reports / documentation",
+"Mechanical engineering / FEA"
+],
+"gaps": [
+"NDT / ZfP"
+]
+},
+"desc": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU und dafür suchen wir dich: als ambitionierte:r Qualitätsprüfer (m/w/d), der:die wie wir Technologien auf die nächste Stufe bringen möchte. Wir realisieren spannende Projekte für namhafte Kunden in allen Technologiebereichen und für alle Branchen und übernehmen Verantwortung für komplexe Entwicklungsprojekte.Qualitätsprüfer (m/w/d)Diese Herausforderungen übernimmst duDurchführung von zerstörungsfreien Prüfungen an Bauteilen und Werkstoffen (UT-, VT- und PT-Verfahren)Bewertung und Dokumentation von Prüfergebnissen gemäß Normen und KundenvorgabenMitwirkung bei der Qualitätssicherung entlang der gesamten ProduktionsketteErstellung von Prüfberichten und Weitergabe relevanter Informationen an die FachabteilungenUnterstützung bei der kontinuierlichen Verbesserung von PrüfprozessenDas sind deine Perspektiven für die ZukunftUnbefristeter ArbeitsvertragBetriebliche Altersvorsorge35h-WocheSatte Rabatte mit Einkaufsvergünstigungen, z. B. bei Reisen, Elektronik oder AutosBei uns kannst du Verantwortung übernehmen und dich weiterentwickelnBei uns kannst du eigene Ideen einbringen und aktiv mitgestaltenSonderurlaub für wichtige private Anlässe, z. B. Hochzeit, Umzug, GeburtUnsere Erwartungen an dichAbgeschlossene technische Ausbildung (z. B. Metalltechnik, Werkstoffprüfung, Maschinenbau) Fortbildung zum:zur Zerstörungsfreien Prüfer:in (Level 1 oder 2 nach ISO 9712)Fundierte Kenntnisse in Ultraschallprüfung (UT), Sichtprüfung (VT) und Farbeindringprüfung (PT) Erfahrungen in Werkstoffprüfung und QualitätssicherungSehr gute Deutschkenntnisse sind zwingend erforderlichUnser Angebot ist wie für dich gemacht? Dann freuen wir uns auf deine Bewerbung - gern online oder per E-Mail unter der Kennziffer LI68-52165-D bei Frau Flonja Zeneli. Wir matchen: dein Potenzial und unsere Möglichkeiten. Challenge accepted? Starten wir gemeinsam das nächste Level und entwickeln die Zukunft!Flonja ZeneliTalent Acquisition SpecialistFERCHAU GmbHWanheimer Straße 6640472 DüsseldorfDeutschlandFon +49 211 179395-13duesseldorf@ferchau.com",
+"id": "737fc9425fd1",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 1,
+"applied_role": false
+},
+{
+"t": "R&D Specialist - Dielectrics and Insulation",
+"co": "Hitachi Energy",
+"loc": "Ludvika, Dalarna County, Sweden",
+"country": "SE",
+"url": "https://se.linkedin.com/jobs/view/r-d-specialist-dielectrics-and-insulation-at-hitachi-energy-4498566794",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 58,
+"tags": [
+"Materials",
+"Failure analysis",
+"R&D / PhD / research"
+],
+"flags": [
+"Asks for 5+ / several years"
+],
+"lang": "en",
+"track": "Materials",
+"tailor": {
+"lang": "en",
+"headline": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation",
+"summary": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
+"lead": [
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions."
+],
+"match": [
+"Failure / damage analysis",
+"Mechanical engineering / FEA",
+"Research / scientific work"
+],
+"gaps": []
+},
+"desc": "The OpportunityAt Hitachi Energy, our purpose is advancing a sustainable energy future for all. Join our global Transformers R&D team and help develop reliable insulation solutions for future generations of power transformers.For our Transformers R&D team in Ludvika, we are looking for a senior engineer in high-voltage dielectrics, insulation systems and insulation materials. You will provide technical leadership in the understanding of dielectric phenomena and in the development, qualification and application of insulation systems for current and future generations of power transformers.You will lead technical development and investigations covering partial discharge (PD), pressboard and other cellulose-based materials, moisture and drying, ageing, and dielectric performance.How You’ll Make An ImpactLead R&D activities and feasibility studies in transformer dielectrics, insulation systems and materials.Plan, set up, run and evaluate laboratory experiments, including PD and other dielectric tests.Develop and qualify pressboard, paper and other insulation materials for Power Transformers, considering FEM simulations, Physics and the design of transformers, but also moisture, drying, ageing and material behaviour.Investigate complex dielectric or material-related issues and translate results into design rules and practical improvements, and technical specifications and reports.Provide senior technical support to factories and engineering teams during development and customer projects.Improve insulation-design methods and tools, and collaborate with research teams, laboratories, universities and suppliers.Mentor engineers and contribute to global knowledge sharing and technology development.Your BackgroundMSc or PhD in high-voltage engineering, electrical engineering, materials science, applied physics or a related field.Several years of industrial or research experience in high-voltage dielectrics, transformer insulation systems or insulation materials.Strong hands-on laboratory experience, including experimental planning, dielectric testing, material characterization and analysis of results.Good knowledge of PD, dielectric strength, pressboard and paper, material ageing, moisture and drying phenomena.Experience with failure analysis, electrical-field calculations or FEM simulation is an advantage.Ability to lead technical work, mentor colleagues and communicate clearly across global and cross-functional teams.Fluency in English, written and spoken.More Abou",
+"id": "b7f361fa8210",
+"also": [
+"Arbetsförmedlingen",
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Schweißaufsicht Qualitätssicherung (m/w/d)",
+"co": "ENGIE Deutschland",
+"loc": "Gladbeck, North Rhine-Westphalia, Germany",
+"country": "DE",
+"url": "https://de.linkedin.com/jobs/view/schwei%C3%9Faufsicht-qualit%C3%A4tssicherung-m-w-d-at-engie-deutschland-4498595488",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 54,
+"tags": [
+"Testing / characterisation",
+"Forming / casting / heat treatment",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [
+"Asks for 5+ / several years"
+],
+"lang": "de",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
+],
+"match": [
+"Quality assurance",
+"Test reports / documentation"
+],
+"gaps": [
+"NDT / ZfP",
+"Heat treatment",
+"Welding",
+"Batteries / electrochemistry"
+]
+},
+"desc": "ENGIE steht in Deutschland und weltweit für gebündelte Kompetenz bei der Energiewende, mit Energielösungen und Dienstleistungen von A wie Anlagenbau bis Z wie Zukunftstechnik. Mehr als 5.500 Mitarbeitende an 50 Standorten packen bereits jetzt beim Thema Energiezukunft richtig an. Wie wir das machen? Wir planen, bauen, betreiben und vermarkten Wind-, Photovoltaik- und Wasserkraftanlagen sowie Pump- und Batteriespeicher. Gleichzeitig begleiten wir Unternehmen, Industrie, Kommunen und die Wohnungswirtschaft bei ihren Nachhaltigkeitszielen und unterstützen sie mit gebäude- und energietechnischen Lösungen sowie technischem Gebäudemanagement im Bereich HKLS. Unser Leistungsspektrum umfasst zudem fachübergreifende Engineering-Lösungen in den Bereichen Energie, Wasser und Infrastruktur. Und das ist längt nicht alles. Du siehst: Wir gestalten die Energiezukunft – gemeinsam.Dein Morgen beginnt heute! Begrüße mit uns die Zukunft und werde Teil unseres Erfolges alsSchweißaufsicht Qualitätssicherung (m/w/d) Standort: Gladbeck Kennziffer: 75346 Das sind Deine Aufgaben: Erstellung von Schweiß- und Wärmebehandlungsanweisungen (WPS, Schweißpläne) sowie Wahrnehmung der Schweißaufsicht Schweißtechnische Beratung der Niederlassung, Projekte sowie nationaler und internationaler Kunden Prüfung und Umsetzung schweißtechnischer Qualitätsanforderungen gemäß Normen, Regelwerken und Kundenspezifikationen (z. B. ISO 3834-2, EN 1090-2) Durchführung von Arbeitsproben, Handfertigkeitsprüfungen und Schweißerqualifikationen sowie Beurteilung der Eignung von Nachunternehmern Wahrnehmung der Prüfaufsicht gemäß ISO 9712 (Stufe 2 oder 3) und AD-HP4 Erstellung von Prüfanweisungen und Prüfplänen (inkl. ZfP-Vollzugsplanung) sowie Bewertung von Prüfergebnissen (RT, UT, PT, VT) Prüfung von Baustellenunterlagen und Koordination der Baustelleneinrichtung für Schweißtechnik und Qualitätssicherung Mitwirkung am Berichtswesen sowie Erstellung der technischen Abschlussdokumentation nach Vorgaben der Projekt- und Bauleitung Mitverantwortung für das Qualitäts-, Umwelt- und Sicherheitsmanagement (IMS) sowie Wahrnehmung der Unternehmerpflichten in den Bereichen Arbeitsschutz, Betriebssicherheit, Gefahrstoffe und Umweltschutz als örtliche Vertretung der Geschäftsführung Dein Profil – das solltest Du mitbringen: Erfolgreich abgeschlossene Ausbildung mit Zusatzqualifikation als Schweißfachmann/Schweißaufsicht und/oder Zertifizierung in einem oder mehreren ZfP-Verfahren (Level II/III, z.B. VT, UT, HT, RT) Mehrj",
+"id": "bcb35f190ede",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Fachkraft Qualitätssicherung (m/w/d)",
+"co": "Woodward, Inc.",
+"loc": "Glatten, Baden-Württemberg, Germany",
+"country": "DE",
+"url": "https://de.linkedin.com/jobs/view/fachkraft-qualit%C3%A4tssicherung-m-w-d-at-woodward-inc-4488926690",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 50,
+"tags": [
+"Inclusions / cleanliness",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "de",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW)."
+],
+"match": [
+"Steel cleanliness / inclusions",
+"Quality assurance"
+],
+"gaps": []
+},
+"desc": "Woodward L'Orange ist als Pionier modernster Technologie auf dem Weg zu nachhaltigen Lösungen: Komponenten und Systeme für die Energiewandlungssysteme der Zukunft. Mit unseren rund 1.300 Mitarbeitern an den Standorten Stuttgart, Glatten, Wolfratshausen und Rellingen entwickeln und produzieren wir ein breites Produktportfolio an Komponenten für die Regelung, Dosierung und Aufbereitung von heutigen und künftigen Kraftstoffen (PTX). Dieses Portfolio umfasst u. A. die Einspritztechnik, einschließlich fortschrittlicher Common-Rail-Technologie. Ihren Einsatz finden unsere Produkte in den modernen Großmotoren und Brennstoffzellen von Schiffen, Kraftwerken, Eisenbahnen und weiteren Anwendungen.Am Standort GLATTEN suchen wir eine Fachkraft Qualitätssicherung (m/w/d)Ihre Aufgaben:Vorbereitung und Rüstung von Messsystemen Durchführung anfallender Messaufträge für Serien- und Neuteile Erstellung von Messprogrammen in 2D und 3D Mehrmaschinenbedienung, Betreuung von Messsystemen in den MessinselnIdentifikation und Beseitigung von Störungsursachen an MesssystemenIhr Profil:Abgeschlossene Ausbildung in einem Metallfachberuf Erste Erfahrungen im Messen dimensionaler Größen auf z.B. 3D Zeiss, Hommel Formtester, Jenoptik Konturmessgeräte, Mahr Kontur- und Oberflächenmessgeräte Selbstständige und systematische Arbeitsweise Genauigkeit und Qualitätsbewusstsein Bereitschaft zur Schichtarbeit (3-Schicht)Englischkenntnisse von VorteilIhre Vorteile:MetalltarifBetriebsrestaurantUmfangreiches WeiterbildungsprogrammModernes Gesundheits- & SportangebotMitarbeiterrabatteMercedes-Benz-Leasing RabatteFahrrad-LeasingBitte bewerben Sie sich mit einem aussagekräftigen Anschreiben, Lebenslauf und Zeugnissen. Alle Unterlagen können im Feld \"Lebenslauf\" hochgeladen werden.Woodward L'Orange GmbHRudolf-L'Orange-Straße 1D-72293 Glatten",
+"id": "c77d4c8135d2",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Laborant Chemie",
+"co": "ENGIE Belgium",
+"loc": "Beveren-Waas, Flemish Region, Belgium",
+"country": "BE",
+"url": "https://be.linkedin.com/jobs/view/laborant-chemie-at-engie-belgium-4498587518",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 50,
+"tags": [
+"Steel",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [
+"Dutch asked"
+],
+"lang": "nl",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "en",
+"headline": "Materials Testing Engineer (M.Sc.) | SEM-EDS & Metallography",
+"summary": "Materials engineer with hands-on laboratory experience in SEM-EDS, metallographic preparation, hardness testing and slag analysis (Horn & Co. Gruppe) and inclusion characterisation for 100Cr6 bearing steel (Deutsche Edelstahlwerke).",
+"lead": [
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Documented measurement data in Excel databases and wrote test reports supporting QA release decisions (Horn & Co. Gruppe).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW)."
+],
+"match": [],
+"gaps": []
+},
+"desc": "Ben jij iemand die wil weten waarom een meetwaarde afwijkt, en die het antwoord niet enkel op papier zoekt?Wissel je graag af tussen labo en terrein? Werk je graag zelfstandig en wil je bijdragen aan veilige, betrouwbare energieproductie en een koolstofneutrale toekomst? Dan ontmoeten wij JOU graag! Voor onze WKK’s (warmtekrachtkoppeling) en elektriciteitscentrales in de regio Antwerpen en Gent zijn we op zoek naar een Laborant (M/V/X).Samen met je collega's van het chemieteam bewaak je de waterkwaliteit en de chemische processen van onze installaties. Zo draag je mee bij aan een veilige en optimale energieproductie. WIJ BIEDEN JOU als Laborant Een afwisselende job waarin je labowerk combineert met terreinwerk op verschillende ENGIE-sites. Je werkt ongeveer 50% voor de regio Antwerpen en 50% voor de regio Gent. Een aangename werksfeer en een team van ervaren collega's die graag hun kennis delen. Een Senior Chemie leidt je op de werkvloer op en is je vaste aanspreekpunt. Autonomie en vertrouwen: je krijgt de ruimte om zelfstandig te werken en verantwoordelijkheid te nemen. Technisch leerrijk : je verdiept je o.a. in waterbehandeling en kwaliteit, demineralisatiewaterproductie en troubleshooting. Praktische en theoretische opleidingen, ter ondersteuning van jouw leer- en doorgroeitraject. Een competitief salarispakket. Het salaris wordt verhoogd in functie van aantal jaren relevante beroepservaring. Een contract van onbepaalde duur en tal van extralegale voordelen: Maaltijdcheques van 8 € Collectieve bonus (het bonusbedrag bedroeg 2.400 € in 2025) Dividendpremie (496,24 €) Een ruim pakket verzekeringen: groepsverzekering, hospitalisatieverzekering voor jou en je gezin, ambulante zorgen, sociaal fonds, enz. Verplaatsings- en mobiliteitsvergoedingen, ook voor je verplaatsingen tussen de sites 30% korting op je energiefactuur Inkomensgarantie van één jaar bij ziekte of ongeval Fietslease Laptop GSM Flexibiliteit: een goede balans tussen werk en privé dankzij 34 vakantiedagen en een dagfunctie van 38u met glijdende start tussen 7u en 9u. Je werkt zonder ploegen of wachtdienst. Veiligheid: veiligheid komt bij ons steeds op de eerste plaats. Een warm welkom in een dynamische en zorgzame organisatie die zich inzet voor welzijn, inclusie en diversiteit, waar iedereen zichzelf kan zijn. JOUW VERANTWOORDELIJKHEDEN als Laborant Je volgt de chemische processen, waterkwaliteit en waterbehandeling op (zoals demineralisatiewaterproductie, conditionering van de kringen en a",
+"id": "bea588c747f9",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Qualitätsprüfer ZfP Schwerpunkt Schweißtechnik (m/w/d)",
+"co": "Eirenschmalz Blechtechnik GmbH & Co. KG",
+"loc": "Schwabsoien",
+"country": "DE",
+"url": "https://www.stepstone.de/stellenangebote--Qualitaetspruefer-ZfP-Schwerpunkt-Schweisstechnik-m-w-d-Schwabsoien-Eirenschmalz-Blechtechnik-GmbH-Co-KG--14800995-inline.html",
+"posted": "2026-12-27",
+"src": "StepStone",
+"fit": 50,
+"tags": [
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "de",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
+],
+"match": [],
+"gaps": [
+"NDT / ZfP",
+"Welding"
+]
+},
+"desc": "Seit 1990 schaffen wir als unabhängige, erfolgreiche Unternehmensgruppe Lösungen rund um die Blech- und Rohrbearbeitung. Wir bieten unseren namhaften Kunden aus verschiedensten Branchen mit unserem hochmodernen Maschinenpark individuelle und zukunftsorientierte Lösungen.",
+"id": "76ce3a3cb676",
+"also": [
+"StepStone"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Konstruktionsmechaniker - Stahlbau / Schweißtechnik (m/w/d)",
+"co": "CHS Container Holding GmbH",
+"loc": "Bremen",
+"country": "DE",
+"url": "https://www.stepstone.de/stellenangebote--Konstruktionsmechaniker-Stahlbau-Schweisstechnik-m-w-d-Bremen-CHS-Container-Holding-GmbH--14056456-inline.html",
+"posted": "2026-12-26",
+"src": "StepStone",
+"fit": 50,
+"tags": [
+"Steel",
+"R&D / PhD / research"
+],
+"flags": [],
+"lang": "de",
+"track": "Materials",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
+"lead": [
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Masterarbeit (Note 1,3): Prozessoptimierung der 100Cr6-Herstellung bei DEW Siegen mit FactSage-Modellierung von Schlacke und Einschlüssen."
+],
+"match": [],
+"gaps": [
+"Welding"
+]
+},
+"desc": "Wir gestalten die Zukunft modularer Raumlösungen und globaler Logistik. Unsere Vision ist es, durch maßgeschneiderte Containerkonzepte Projekte weltweit zu realisieren. Sie sind eingeladen, an dieser Entwicklung mitzuwirken, indem Sie sich an der Konzeption und Umsetzung vielseitiger Transport- und",
+"id": "ebf2ad1dec8f",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Lehre zum Metalltechniker - Zerspanungstechnik (f/m/d) 2027",
+"co": "iPEK International GmbH",
+"loc": "Hirschegg-Pack, Styria, Austria",
+"country": "AT",
+"url": "https://at.linkedin.com/jobs/view/lehre-zum-metalltechniker-zerspanungstechnik-f-m-d-2027-at-ipek-international-gmbh-4473370014",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 46,
+"tags": [
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research"
+],
+"flags": [],
+"lang": "de",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffprüfingenieur (M.Sc.) | REM-EDX & Metallographie",
+"summary": "Werkstoffingenieur mit praktischer Laborerfahrung in REM-EDX, metallographischer Präparation, Härteprüfung und Schlackenanalyse (Horn & Co. Gruppe) sowie Einschlusscharakterisierung an 100Cr6-Wälzlagerstahl (Deutsche Edelstahlwerke).",
+"lead": [
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW)."
+],
+"match": [
+"Research / scientific work"
+],
+"gaps": []
+},
+"desc": "Du begeisterst dich für Technik und möchtest lernen, wie aus Metall präzise Bauteile entstehen?Perfekt! Alles Weitere lernst du während deiner Lehre bei uns.Als Metalltechniker - Zerspanungstechnik (f/m/d) fertigst du hochpräzise Bauteile mit modernen CNC-Maschinen.Du lernst die Grundlagen der Metallbearbeitung und arbeitest mit verschiedenen Werkzeugen und Maschinen.Schritt für Schritt übernimmst du die Einrichtung, Programmierung und Bedienung von CNC-gesteuerten Bearbeitungszentren.Du prüfst Werkstücke nach technischen Zeichnungen und stellst deren Qualität sicher.Das Bringst Du MitErfolgreich abgeschlossene Pflichtschule mit guten Leistungen oder du stehst kurz vor einem erfolgreichen SchulabschlussInteresse an Technik, modernen Fertigungstechnologien und idealerweise erste Erfahrungen mit 3D-DruckGute Kenntnisse in Mathematik und naturwissenschaftlichen FächernTechnisches Verständnis und handwerkliches GeschickFreude an der Arbeit mit Maschinen und ComputernSorgfältige und verantwortungsbewusste Arbeitsweise sowie TeamgeistDas Bieten Wir DirAttraktive Lehrlingsentschädigung (brutto) nach dem Kollektivvertrag FEEI: 1. Lehrjahr: ab 1.260,23 € (mit Matura: 1.575,27 €) 2. Lehrjahr: ab 1.575,27 € (mit Matura: 2.047,86 €) 3. Lehrjahr: ab 1.890,32 € (mit Matura: 2.362,91 €) 4. Lehrjahr: ab 2.457,43 € (mit Matura: 2.611,01 €)Abwechslungsreiche und praxisnahe LehreWertschätzendes ArbeitsumfeldEigene Projekte und vielseitige PraxiseinsätzePrüfungsvorbereitung sowie Zeugnis- und PrüfungsprämienWeiterbildungsmöglichkeiten und EntwicklungsperspektivenHABEN WIR DEIN INTERESSE GEWECKT?Dann freuen wir uns auf deine Bewerbung!Compensation InformationThe expected pay range for this position is 1.260 - 2.611 annually.Ultimately, in determining your pay, we may also consider your experience, and other objective job-related factors. This position may be eligible for a bonus or other incentive plan, as well as other forms of compensation.\"Möchten Sie Teil des Teams werden? Dann freuen wir uns auf Ihre Bewerbung und darauf, Sie bald persönlich kennenzulernen.Als Teil der IDEX Corporation Group heißen wir alle Menschen willkommen, die zur Vielfalt unseres Unternehmens beitragen.Die männliche Form wird in dieser Stellenausschreibung nur zur besseren Lesbarkeit verwendet, bezieht sich aber auf das weibliche, diverse und männliche Geschlecht.“Job Family: OperationsBusiness Unit: iPEK",
+"id": "3b80d6aafa3d",
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Verfahrenstechniker*in Kunststofftechnologie",
+"co": "SIGA",
+"loc": "Halberstadt, Saxony-Anhalt, Germany",
+"country": "DE",
+"url": "https://de.linkedin.com/jobs/view/verfahrenstechniker-in-kunststofftechnologie-at-siga-4481383293",
+"posted": "2026-12-26",
+"src": "LinkedIn",
+"fit": 44,
+"tags": [
+"Materials",
+"Quality (QA/QC/CAPA)",
+"R&D / PhD / research"
+],
+"flags": [
+"Asks for 5+ / several years",
+"German C1+ asked"
+],
+"lang": "de",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffprüfingenieur (M.Sc.) | REM-EDX & Metallographie",
+"summary": "Werkstoffingenieur mit praktischer Laborerfahrung in REM-EDX, metallographischer Präparation, Härteprüfung und Schlackenanalyse (Horn & Co. Gruppe) sowie Einschlusscharakterisierung an 100Cr6-Wälzlagerstahl (Deutsche Edelstahlwerke).",
+"lead": [
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW)."
+],
+"match": [
+"Process optimisation"
+],
+"gaps": []
+},
+"desc": "SIGAHalberstadtBerufserfahrungIngenieurTechnische Berufe (Sonstige)VollzeitWir streben nach einer Welt, in der Gebäude keine Energie verschwenden. SIGA produziert eine rundum dichte, energieeffiziente Gebäudehülle aus hochwertigen Membranen, Dichtbändern und Dichtstoffen, welche weltweit vertrieben werden. Rund 650 Mitarbeitende in 23 Ländern setzen sich jeden Tag für diese Vision ein.Im Engineering-Team in Halberstadt entwickeln wir Fertigungsprozesse, welche den Kunden in kürzester Zeit Fortschritte ermöglichen. Gemeinsam sorgen wir für höchste Qualität, Effizienz und technische Innovation in der Fertigung unserer Produkte. Die kontinuierliche Senkung des Ressourcenverbrauchs und die Verbesserung der Produktionsprozesse stehen im Zentrum unseres Handelns. Du willst aktiv die Zukunft einer nachhaltigen Produktion mitgestalten, Verantwortung übernehmen und innovative Verfahren entwickeln? Dann werde Teil unseres Engineering-Teams in Halberstadt.Qualifikationen und EigenschaftenMasterabschluss in Verfahrenstechnik, Materialwissenschaft oder ChemieMindestens 5 Jahre Berufserfahrung in der Kunststoffverarbeitung und Extrusion (Spinnvliesherstellung, Extrusionsbeschichtung) Sehr gute Deutschkenntnisse (Niveau C1/C2) und gute Englischkenntnisse (Niveau B1/B2)Hohe IT-Affinität mit fundierten MS Office-Kenntnissen sowie Basiskenntnisse im Umgang mit KI-Tools wie Prompting und deren Nutzung im AlltagStrukturiertes, analytisches Denkvermögen, ausgeprägte Teamfähigkeit und eine Hands-on-MentalitätBis zu 20% Reisebereitschaft, insbesondere für Lieferanten- oder Kundenbesuche sowie Einsätze an anderen SIGA-Standorten in der EinarbeitungsphaseÜber den JobIn dieser spannenden Rolle übernimmst du die Verantwortung für die Weiterentwicklung und Optimierung der Fertigungsprozesse am Standort Halberstadt. Du planst, begleitest und leitest Produktionstests, optimierst die Abläufe an den Anlagen und entwickelst Verfahren für neue oder alternative Materialien. Dank deinem verfahrenstechnischen Know-how trägst du dazu bei, die Qualität, Stabilität und Effizienz der Produktionsprozesse zu steigern und die Herstellungskosten nachhaltig zu senken. Auch Energieeffizienz, Materialeinsatz und Ausschussreduktion gehören zu deinem Verantwortungsbereich. In enger Zusammenarbeit mit Engineering, Produktion und Produktentwicklung treibst du Projekte aller Art mit Bezug zum Kernprozess Produktion voran, führst neue Technologien ein und entwickelst die Produktion in Halberstadt schrittweise",
+"id": "2b52f5ed762f",
+"also": [
+"LinkedIn"
+],
+"firstSeen": "2026-12-27",
+"applied_co": 0,
+"applied_role": false
+},
 {
 "t": "Research Fellow in Energy and Processes (M/W)",
 "co": "CHEManager International",
@@ -583,6 +1693,9 @@
 },
 "desc": "Werkstoffprüfer/in (mit Schwerpunkten) Fachkraft - Qualitätssicherung/-management Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in (mit Schwerpunkten) Fachkraft - Qualitätssicherung/-management",
 "id": "1d8c6f6e111d",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-26",
 "applied_co": 0,
 "applied_role": false
@@ -625,7 +1738,6 @@
 "desc": "Qualität und Präzision sind deine Stärke? Dann werde Teil unseres Teams! Du hast ein gutes Auge für Qualität, arbeitest sorgfältig und übernimmst gerne Verantwortung? Dann bist du bei uns genau richtig! Als international tätiges Industrieunternehmen produzieren wir hochwertige Aluminium-Strangpres",
 "id": "8d7f8f54bc22",
 "also": [
-"Arbeitsagentur",
 "StepStone"
 ],
 "firstSeen": "2026-12-26",
@@ -671,6 +1783,9 @@
 },
 "desc": "Konstruktionsmechaniker/in Schweißer/in Werkstoffprüfer/in (mit Schwerpunkten) Konstruktionsmechaniker/in Schweißer/in",
 "id": "48bb8f1f95d2",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-26",
 "applied_co": 1,
 "applied_role": false
@@ -937,6 +2052,9 @@
 },
 "desc": "Werkstoffprüfer/in - Metalltechnik Industriemechaniker/in Werkstoffprüfer/in - Metalltechnik Industriemechaniker/in Zerspanungsmechaniker/in",
 "id": "11f021a1f83b",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-26",
 "applied_co": 0,
 "applied_role": false
@@ -979,7 +2097,6 @@
 "desc": "Die Liebherr-Aerospace Lindenberg GmbH zählt zu den führenden europäischen Herstellern von Flugzeugausrüstungen. Am Standort Lindenberg werden anspruchsvolle Komponenten und Systeme für die internationale Luftfahrtindustrie gefertigt. In der Werkstoffprüfung stellen Sie durch präzise Prüfverfahren s",
 "id": "deb6f00650d2",
 "also": [
-"Arbeitsagentur",
 "StepStone"
 ],
 "firstSeen": "2026-12-26",
@@ -3430,7 +4547,6 @@
 "id": "f897c2936ba2",
 "also": [
 "Arbeitsagentur",
-"Indeed",
 "LinkedIn"
 ],
 "firstSeen": "2026-12-24",
@@ -4792,8 +5908,7 @@
 "desc": "Driv materialtekniskt utvecklingsarbete och felanalys i ett laboratorium hos en internationell aktör inom fordonsindustrin. Här får du en central roll i ett materialtekniskt laboratorium hos en stor internationell aktör inom fordonsindustrin. Du kombinerar praktiskt laboratoriearbete med teknisk analys, projektledning och rådgivning för att bidra till hög kvalitet och hållbara produktlösningar. Om rollen Arbeta i ett materialtekniskt laboratorium med fokus på analys, kvalitet och utveckling. Driva egna analys- och utvecklingsuppdrag från frågeställning till teknisk rapport. Ge specialiststöd och teknisk rådgivning till interna verksamheter. Bidra till utveckling av materialteknik från tidiga faser till produktunderhåll. Det här kommer du göra Utföra underhåll och dagligt stöd i laboratoriemiljön. Hantera kemikalier samt bidra i frågor om kemikaliesäkerhet och utbildning. Analysera metalliska material, partiklar, kylvätskor, oljor och fetter. Genomföra felanalyser kopplade till fältärenden och utvecklingsprov. Dokumentera resultat och leverera tekniska rapporter och rekommendationer. Vi söker dig som har Högskole- eller civilingenjörsexamen inom kemi, kemiteknik eller närliggande område. Minst fem års relevant erfarenhet inom materialteknik eller kemiskt laboratoriearbete. Praktisk erfarenhet av arbete i kemiskt laboratorium och hantering av kemikalier. Vana att använda och tolka resultat från analytiska instrument. Erfarenhet av att självständigt driva tekniska utredningar och kommunicera resultat i rapportform. Teknik & Verktyg Analytiska laboratorieinstrument. Material- och partikelanalys. Analys av kylvätskor, oljor och fetter. Felanalys och teknisk rapportering. Praktisk information Ort: Göteborg Arbetssätt: Arbete på plats i laboratorium. Språk: Svenska och engelska i professionell miljö.",
 "id": "3478061968b4",
 "also": [
-"Arbetsförmedlingen",
-"Indeed"
+"Arbetsförmedlingen"
 ],
 "firstSeen": "2026-12-24",
 "applied_co": 0,
@@ -12369,8 +13484,8 @@
 "co": "TaskVerse",
 "loc": "France",
 "country": "FR",
-"url": "https://fr.linkedin.com/jobs/view/process-support-engineer-at-taskverse-4506385173",
-"posted": "2026-12-26",
+"url": "https://fr.linkedin.com/jobs/view/process-support-engineer-at-taskverse-4506629371",
+"posted": "2026-12-27",
 "src": "LinkedIn",
 "fit": 100,
 "tags": [
@@ -12399,7 +13514,7 @@
 ],
 "gaps": []
 },
-"desc": "About The CompanyApplied Materials is a global leader in materials science and engineering solutions that help make virtually every new semiconductor chip and advanced display. The equipment and services we develop are essential to advancing artificial intelligence and enabling the commercialization of next-generation semiconductor technologies. Our work supports progress across the electronics industry, bringing together people who solve complex engineering challenges and help advance technology worldwide.At Applied Materials, employees are encouraged to learn, develop, and contribute to innovative solutions for customers. The company supports professional growth and employee wellbeing through programs designed to help people thrive at work and beyond.About The RoleApplied Materials is seeking a Process Support Engineer to support its Etch products within the ICAPS Europe South Account. Based in Bernin, France, you will guide products through key stages of their lifecycle, from early collaboration and evaluation to equipment installation, process qualification, and ongoing performance improvement.In this customer-facing engineering role, you will work closely with customers, Research and Development teams, Product Groups, Sales, and Service teams. You will help qualify equipment, optimize process performance and cost of ownership, and develop technical solutions that address customer needs. The role also involves investigating process deviations, analyzing experimental results, and communicating clear conclusions to technical and customer stakeholders. Travel to other customer sites or business units may be required, depending on business needs, and is expected to be approximately 15% of the time.This is a full-time position with a cadre au forfait arrangement. The expected salary range is €56,000 to €77,000. The offer to a selected candidate will reflect factors such as location, job-related knowledge, skills, experience, hire grade, and internal equity.QualificationsMaster’s degree or PhD in chemistry, physics, materials engineering, microelectronics, or a related discipline, together with relevant professional experience.Experience in the semiconductor industry, preferably involving advanced production equipment and direct customer interaction.Experience as an Etch Process Engineer is preferred.Knowledge of semiconductor integration and the process requirements involved in advanced chip manufacturing.Fluency in English, with the ability to explain tech",
+"desc": "About The CompanyApplied Materials is a global leader in materials science and engineering solutions that enable the production of advanced semiconductor chips and displays. Its equipment and services help customers advance technology, support artificial intelligence, and bring next-generation semiconductor innovations to market. At the foundation of the electronics industry, Applied Materials brings together engineers, scientists, and customer-focused professionals to solve complex challenges and advance the capabilities of materials and manufacturing. The company fosters a supportive work culture where employees can continue learning, develop their skills, and contribute to solutions that matter to customers around the world.About The RoleApplied Materials is seeking a Process Support Engineer to support Etch products within its ICAPS Europe South Account, based in Bernin, France. In this full-time role, you will guide products through key stages of their lifecycle, from early customer collaboration and product evaluation to equipment installation, process qualification, and ongoing optimization. You will work directly with customer teams and partner with Research and Development, Sales, Product Groups, and Service to develop and implement effective technical solutions.The role combines customer-facing process engineering with practical troubleshooting and data-driven experimentation. You will help qualify equipment after installation, improve process performance and cost of ownership, and investigate complex deviations through structured analysis. You will also contribute to experiments and process development that support advanced semiconductor manufacturing. The position may involve travel to other customer locations or business units, depending on business requirements, with travel expected to be approximately 15%.QualificationsMaster’s degree or PhD in chemistry, physics, materials engineering, microelectronics, or a related technical discipline, together with relevant professional experience.Professional experience in the semiconductor industry, preferably working with advanced production equipment and customer-facing technical support.Experience as an Etch Process Engineer is strongly preferred.Knowledge of semiconductor integration and the process requirements involved in advanced chip manufacturing.Ability to analyze technical data, develop test approaches, and draw clear conclusions from process experiments.Fluency in English and the ability to",
 "id": "e7b4de4089a9",
 "also": [
 "LinkedIn"
@@ -19405,49 +20520,6 @@
 "applied_role": false
 },
 {
-"t": "Materials Engineer | Remote",
-"co": "Crossing Hurdles",
-"loc": "Switzerland",
-"country": "CH",
-"url": "https://ch.linkedin.com/jobs/view/materials-engineer-remote-at-crossing-hurdles-4502101596",
-"posted": "2026-12-16",
-"src": "LinkedIn",
-"fit": 84,
-"tags": [
-"Metallurgy",
-"Materials",
-"R&D / PhD / research"
-],
-"flags": [],
-"lang": "en",
-"track": "Materials",
-"tailor": {
-"lang": "en",
-"headline": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation",
-"summary": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
-"lead": [
-"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
-"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
-"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
-"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions."
-],
-"match": [
-"Research / scientific work"
-],
-"gaps": [
-"Python / MATLAB"
-]
-},
-"desc": "Position: Astronomy/Astrophysics ExpertType: ContractCompensation: $60 - $120/hourLocation: RemoteCommitment: 10-40 hrs/weekRole ResponsibilitiesSolve and validate computational materials science and engineering problems. Create material structures, compositions, and simulation inputs. Analyze material properties and performance using computational models. Run materials simulations and validate results using Python. Automate calculations, process data, and evaluate outputs. RequirementsMS or PhD in Materials Science, Metallurgy, or a related field. MS or PhD in Mechanical or Chemical Engineering with a strong materials background. Strong understanding of material properties and behavior. Experience in computational modeling, simulation, or materials analysis. Python programming and experience with coding agents. Application ProcessEasy Apply on LinkedIn Check email for next steps Participate in resume evaluation & interview stage",
-"id": "137ecfeec7f0",
-"also": [
-"LinkedIn"
-],
-"firstSeen": "2026-12-17",
-"applied_co": 0,
-"applied_role": false
-},
-{
 "t": "PhD Student in Gas Transport in Snow (f/m/d)",
 "co": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL",
 "loc": "Davos, Graubünden, Switzerland",
@@ -21895,8 +22967,8 @@
 "co": "Algeco GmbH",
 "loc": "Eningen unter Achalm, Germany",
 "country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260907-21033128-S",
-"posted": "2026-12-21",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260907-46918442-S",
+"posted": "2026-12-26",
 "src": "Arbeitsagentur",
 "fit": 66,
 "tags": [
@@ -22956,45 +24028,6 @@
 ],
 "firstSeen": "2026-12-16",
 "applied_co": 1,
-"applied_role": false
-},
-{
-"t": "Prüfstandstechniker/Versuchstechniker (m/w/d) - Tribologie",
-"co": "GGB Heilbronn GmbH",
-"loc": "Heilbronn, Neckar, Germany",
-"country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5022043094-S",
-"posted": "2026-12-15",
-"src": "Arbeitsagentur",
-"fit": 38,
-"tags": [
-"Materials"
-],
-"flags": [],
-"lang": "",
-"track": "Testing & Lab",
-"tailor": {
-"lang": "de",
-"headline": "Werkstoffprüfingenieur (M.Sc.) | REM-EDX & Metallographie",
-"summary": "Werkstoffingenieur mit praktischer Laborerfahrung in REM-EDX, metallographischer Präparation, Härteprüfung und Schlackenanalyse (Horn & Co. Gruppe) sowie Einschlusscharakterisierung an 100Cr6-Wälzlagerstahl (Deutsche Edelstahlwerke).",
-"lead": [
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
-"Masterarbeit (Note 1,3): Prozessoptimierung der 100Cr6-Herstellung bei DEW Siegen mit FactSage-Modellierung von Schlacke und Einschlüssen."
-],
-"match": [
-"Aluminium composites (BSc thesis)"
-],
-"gaps": []
-},
-"desc": "Techniker/in - Werkstofftechnik/Bachelor Professional in Technik Techniker/in - Werkstofftechnik/Bachelor Professional in Technik",
-"id": "f54c841c6f4c",
-"also": [
-"Arbeitsagentur"
-],
-"firstSeen": "2026-12-16",
-"applied_co": 0,
 "applied_role": false
 },
 {
@@ -24941,8 +25974,8 @@
 "co": "Märkisches Werk GmbH",
 "loc": "Halver, North Rhine-Westphalia, Germany",
 "country": "DE",
-"url": "https://de.linkedin.com/jobs/view/werkstoffpr%C3%BCfer-m-w-d-at-m%C3%A4rkisches-werk-gmbh-4504586674",
-"posted": "2026-12-21",
+"url": "https://de.linkedin.com/jobs/view/werkstoffpr%C3%BCfer-m-w-d-at-m%C3%A4rkisches-werk-gmbh-4506392377",
+"posted": "2026-12-26",
 "src": "LinkedIn",
 "fit": 58,
 "tags": [
@@ -24980,7 +26013,7 @@
 "TEM"
 ]
 },
-"desc": "Das Märkische Werk ist Weltmarkt- und Technologieführer in der Entwicklung und Herstellung von Komponenten und Zylinderkopfsystemen für Industriemotoren in den Bereichen Marine, Lokomotive, Power Generation, Öl- und Gasindustrie sowie High Performance Racing. Als weltweit agierendes Familienunternehmen mit Tochterfirmen in den USA, China und Japan kann das Märkische Werk auf eine über 160-jährige Tradition mit stetigen Innovationen zurückblicken.Eine präzise Werkstoffprüfung ist zentral für unsere Qualitätssicherung. Mit fachlicher Kompetenz, modernen Prüfverfahren und geschultem Blick sorgt unser Laborteam dafür, dass Materialien und Produkte höchsten Qualitätsstandards entsprechen. Zur Verstärkung unseres Teams im Bereich Labor / Qualitätssicherung am Standort Halver suchen wir zum nächstmöglichen Zeitpunkt einen:Werkstoffprüfer (m/w/d)Deine Aufgaben: Du bewertest Zulieferprodukte anhand der geltenden Spezifikationen und dokumentierst die Ergebnisse. Du koordinierst und führst interne werkstofftechnische Prüfungen durch (z. B. Härteprüfungen, Zugversuche, Schliffpräparation und Mikrostrukturanalysen). Du beauftragst externe Untersuchungen gemäß den Anforderungen der Prozessdokumentation. Du löst Lieferantenreklamationen im CAQ-System aus und bearbeitest diese. Du führst Wareneingangs-, Muster-, Warenausgangs- und Sonderprüfungen gemäß den Vorgaben aus dem CAQ-System durch. Du unterstützt bei der Bearbeitung von Kundenreklamationen sowie bei internen Reklamationen im CAQ-System. Du erstellst und pflegst Prüfpläne im CAQ-System und dokumentierst Untersuchungsergebnisse. Du erstellst Berichte, Werksbescheinigungen und Prozessdokumentationen aus Fertigungsaufträgen. Du nimmst an internen und externen Audits teil. In Vertretung führst Du Materialprüfungen an Bauteilen aus der Fertigung durch (z. B. Schliffpräparation, Zugversuche, Härteprüfungen). Dein Profil: Abgeschlossene Ausbildung als Werkstoffprüfer (m/w/d) im Metallbereich Mehrjährige Berufserfahrung in der mechanischen Werkstoffprüfung Technisches Verständnis, analytische Arbeitsweise sowie Freude an komplexen technischen Themen Interesse an digitalen Prozessen und Qualitätssicherungssystemen Gute Kenntnisse in Microsoft Office sowie sehr gute Deutschkenntnisse; Englischkenntnisse von Vorteil Deine Perspektiven: Verantwortungsvolle Tätigkeit mit abwechslungsreichen Aufgaben im Bereich der QS Flache Hierarchien, kurze Entscheidungswege und ein offenes Miteinander Attraktive Vergütung, flexible Arbeitsz",
+"desc": "Das Märkische Werk ist Weltmarkt- und Technologieführer in der Entwicklung und Herstellung von Komponenten und Zylinderkopfsystemen für Industriemotoren in den Bereichen Marine, Lokomotive, Power Generation, Öl- und Gasindustrie sowie High Performance Racing. Als weltweit agierendes Familienunternehmen mit Tochterfirmen in den USA, China und Japan kann das Märkische Werk auf eine über 160-jährige Tradition mit stetigen Innovationen zurückblicken. Eine präzise Werkstoffprüfung ist zentral für unsere Qualitätssicherung. Mit fachlicher Kompetenz, modernen Prüfverfahren und geschultem Blick sorgt unser Laborteam dafür, dass Materialien und Produkte höchsten Qualitätsstandards entsprechen. Zur Verstärkung unseres Teams im Bereich Labor / Qualitätssicherung am Standort Halver suchen wir zum nächstmöglichen Zeitpunkt einen: Werkstoffprüfer (m/w/d) Deine Aufgaben: Du bewertest Zulieferprodukte anhand der geltenden Spezifikationen und dokumentierst die Ergebnisse. Du koordinierst und führst interne werkstofftechnische Prüfungen durch (z. B. Härteprüfungen, Zugversuche, Schliffpräparation und Mikrostrukturanalysen). Du beauftragst externe Untersuchungen gemäß den Anforderungen der Prozessdokumentation. Du löst Lieferantenreklamationen im CAQ-System aus und bearbeitest diese. Du führst Wareneingangs-, Muster-, Warenausgangs- und Sonderprüfungen gemäß den Vorgaben aus dem CAQ-System durch. Du unterstützt bei der Bearbeitung von Kundenreklamationen sowie bei internen Reklamationen im CAQ-System. Du erstellst und pflegst Prüfpläne im CAQ-System und dokumentierst Untersuchungsergebnisse. Du erstellst Berichte, Werksbescheinigungen und Prozessdokumentationen aus Fertigungsaufträgen. Du nimmst an internen und externen Audits teil. In Vertretung führst Du Materialprüfungen an Bauteilen aus der Fertigung durch (z. B. Schliffpräparation, Zugversuche, Härteprüfungen). Dein Profil: Abgeschlossene Ausbildung als Werkstoffprüfer (m/w/d) im Metallbereich Mehrjährige Berufserfahrung in der mechanischen Werkstoffprüfung Technisches Verständnis, analytische Arbeitsweise sowie Freude an komplexen technischen Themen Interesse an digitalen Prozessen und Qualitätssicherungssystemen Gute Kenntnisse in Microsoft Office sowie sehr gute Deutschkenntnisse; Englischkenntnisse von Vorteil Deine Perspektiven: Verantwortungsvolle Tätigkeit mit abwechslungsreichen Aufgaben im Bereich der QS Flache Hierarchien, kurze Entscheidungswege und ein offenes Miteinander Attraktive Vergütung, flexible Arbei",
 "id": "6c36c7082593",
 "also": [
 "LinkedIn"
@@ -26920,55 +27953,6 @@
 "applied_role": false
 },
 {
-"t": "Test Engineer (all genders)",
-"co": "Lam Research",
-"loc": "Salzburg, Austria",
-"country": "AT",
-"url": "https://at.linkedin.com/jobs/view/test-engineer-all-genders-at-lam-research-4467872570",
-"posted": "2026-12-13",
-"src": "LinkedIn",
-"fit": 74,
-"tags": [
-"Failure analysis",
-"Quality (QA/QC/CAPA)",
-"R&D / PhD / research",
-"Data analysis"
-],
-"flags": [
-"Asks for 5+ / several years"
-],
-"lang": "en",
-"track": "PhD & Research",
-"tailor": {
-"lang": "en",
-"headline": "Metallurgist (M.Sc., thesis 1.3) | Research in Steel Cleanliness & Thermodynamics",
-"summary": "M.Sc. Metallic Materials Technology graduate (TU Bergakademie Freiberg) with an industry-based thesis (grade 1.3) combining FactSage thermodynamic modelling, SEM-EDS inclusion analysis and plant trials, motivated to pursue doctoral research.",
-"lead": [
-"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions.",
-"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
-"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
-"Evaluated industrial production data (Primetals Level 2, Excel pivot and statistics) to identify process instabilities (DEW)."
-],
-"match": [
-"Root cause analysis",
-"CAPA",
-"Production data analysis (Excel)",
-"Research / scientific work"
-],
-"gaps": [
-"Python / MATLAB"
-]
-},
-"desc": "The group you’ll be a part ofIn the Global Products Group, we are dedicated to excellence in the design and engineering of Lam's etch and deposition products. We drive innovation to ensure our cutting-edge solutions are helping to solve the biggest challenges in the semiconductor industry.The impact you’ll makeIn this position, you as a test engineer play a vital role in supporting panel equipment production. You will have the opportunity to work across organization functions to resolve technical, quality and production challenges, as well as opportunity to develop excellence in product design and test. The candidate will be responsible for developing test procedures on new products from Pilot to high volume, resolving any manufacturing floor test issue, improving product quality, and reducing the test cycle time.What You’ll DoWorks cross functionally with design engineering for new product developmentEnsures PDR deliverables are in place including test fixtures, test procedures, test specifications, and control chartsConducts validation on all new test software and fixturesDefines, designs, documents, builds, calibrates, troubleshoots, and supports all manufacturing test fixturesSoftware skills to create / modify manufacturing’s test scriptsImproves product quality through test first pass yield and trend data. Analyzes factory non-conformances and field escalations for root cause and corrective actionResolves test issues cross functionally with Suppliers, Supplier Engineering, and Design EngineeringPresentation & verbal skills to present test fixture designs, test processes or spec changes at engineering design reviewsDefines and implements metrics to lead test process improvementsTechnical writing skills to communicate and document test proceduresAbility to accomplish assigned tasks with minimal technical guidanceWho We’re Looking ForMinimum of 5 years of related experience with a Bachelor’s degree; or 3 years and a Master’s degree; or a PhD without experience; or equivalent work experience.Coding experience with Python and C++Experience with testing and assembling electro-mechanical assembliesAble to troubleshoot vacuum, pressure, electrical and pneumatic systemsStrong analytical skillsWhat We're OfferingThis position is subject to the Austrian Collective Bargaining Agreement for Employees in the Metal Technology Industry in occupation group F depending on educational background. A higher payment is negotiable depending on education, expertise and skill",
-"id": "a10b285faa6d",
-"also": [
-"LinkedIn"
-],
-"firstSeen": "2026-12-13",
-"applied_co": 0,
-"applied_role": false
-},
-{
 "t": "Techniker Entwicklung (m/w/d)",
 "co": "OLEDWorks",
 "loc": "Aachen, North Rhine-Westphalia, Germany",
@@ -27638,51 +28622,6 @@
 "id": "4fae9f8159d8",
 "also": [
 "Arbeitsagentur"
-],
-"firstSeen": "2026-12-13",
-"applied_co": 0,
-"applied_role": false
-},
-{
-"t": "R&D Specialist - Dielectrics and Insulation",
-"co": "Hitachi Energy Sweden AB",
-"loc": "Ludvika, Sweden",
-"country": "SE",
-"url": "https://arbetsformedlingen.se/platsbanken/annonser/31820763",
-"posted": "2026-12-07",
-"src": "Arbetsförmedlingen",
-"fit": 58,
-"tags": [
-"Materials",
-"Failure analysis",
-"R&D / PhD / research"
-],
-"flags": [
-"Asks for 5+ / several years"
-],
-"lang": "en",
-"track": "Materials",
-"tailor": {
-"lang": "en",
-"headline": "Materials Engineer (M.Sc.) | Metallic Materials & Characterisation",
-"summary": "Materials engineer (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg) linking process, composition, microstructure and component quality, with industrial experience at Deutsche Edelstahlwerke and Horn & Co. Gruppe.",
-"lead": [
-"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
-"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW).",
-"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
-"Master's thesis (grade 1.3): process optimisation of 100Cr6 production at DEW Siegen with FactSage modelling of slag and inclusions."
-],
-"match": [
-"Failure / damage analysis",
-"Mechanical engineering / FEA",
-"Research / scientific work"
-],
-"gaps": []
-},
-"desc": "The Opportunity At Hitachi Energy, our purpose is advancing a sustainable energy future for all. Join our global Transformers R&D team and help develop reliable insulation solutions for future generations of power transformers. For our Transformers R&D team in Ludvika, we are looking for a senior engineer in high-voltage dielectrics, insulation systems and insulation materials. You will provide technical leadership in the understanding of dielectric phenomena and in the development, qualification and application of insulation systems for current and future generations of power transformers. You will lead technical development and investigations covering partial discharge (PD), pressboard and other cellulose-based materials, moisture and drying, ageing, and dielectric performance. How you’ll make an impact Lead R&D activities and feasibility studies in transformer dielectrics, insulation systems and materials. Plan, set up, run and evaluate laboratory experiments, including PD and other dielectric tests. Develop and qualify pressboard, paper and other insulation materials for Power Transformers, considering FEM simulations, Physics and the design of transformers, but also moisture, drying, ageing and material behaviour. Investigate complex dielectric or material-related issues and translate results into design rules and practical improvements, and technical specifications and reports. Provide senior technical support to factories and engineering teams during development and customer projects. Improve insulation-design methods and tools, and collaborate with research teams, laboratories, universities and suppliers. Mentor engineers and contribute to global knowledge sharing and technology development. Your Background MSc or PhD in high-voltage engineering, electrical engineering, materials science, applied physics or a related field. Several years of industrial or research experience in high-voltage dielectrics, transformer insulation systems or insulation materials. Strong hands-on laboratory experience, including experimental planning, dielectric testing, material characterization and analysis of results. Good knowledge of PD, dielectric strength, pressboard and paper, material ageing, moisture and drying phenomena. Experience with failure analysis, electrical-field calculations or FEM simulation is an advantage. Ability to lead technical work, mentor colleagues and communicate clearly across global and cross-functional teams. Fluency in English, written a",
-"id": "28b3ab2d2e59",
-"also": [
-"Arbetsförmedlingen"
 ],
 "firstSeen": "2026-12-13",
 "applied_co": 0,
