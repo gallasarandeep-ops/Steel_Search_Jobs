@@ -1,16 +1,93 @@
 {
-"generated": "2026-12-29 06:20 UTC",
-"count": 698,
+"generated": "2026-12-30 05:46 UTC",
+"count": 700,
 "status": {
-"Arbeitsagentur": "ok (105)",
-"Arbetsförmedlingen": "ok (68)",
-"EURAXESS": "ok (0)",
+"Arbeitsagentur": "ok (90)",
+"Arbetsförmedlingen": "ok (60)",
+"EURAXESS": "ok (12)",
 "Apify budget": "paused: $4.77 used, cap $4.50",
 "SSAB": "ok (0)",
 "Calderys": "ok (0)"
 },
 "applied_total": 246,
 "jobs": [
+{
+"t": "Qualitätsprüfer (m/w/d) – Fertigung & Produktion",
+"co": "Orizon GmbH NL Augsburg Nord",
+"loc": "Trittau, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004210107-S",
+"posted": "2026-12-29",
+"src": "Arbeitsagentur",
+"fit": 62,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": []
+},
+"desc": "Werkstoffprüfer/in - Metalltechnik Industriemechaniker/in Werkstoffprüfer/in - Metalltechnik Industriemechaniker/in Feinwerkmechaniker/in Zerspanungsmechaniker",
+"id": "3eb444c90e85",
+"firstSeen": "2026-12-30",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Werkstoffprüfer (m/w/d)",
+"co": "Walter-Fach-Kraft Personal GmbH",
+"loc": "Duisburg, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12322-MIR3MJXWVHUXC1IV-S",
+"posted": "2026-12-29",
+"src": "Arbeitsagentur",
+"fit": 44,
+"tags": [
+"Materials",
+"Testing / characterisation"
+],
+"flags": [
+"Temp agency / Zeitarbeit: check visa rules"
+],
+"lang": "",
+"track": "Materials",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
+"lead": [
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": []
+},
+"desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
+"id": "8bfe01ee0c0d",
+"firstSeen": "2026-12-30",
+"applied_co": 0,
+"applied_role": false
+},
 {
 "t": "Ingenieur zerstörungsfreie Werkstoffprüfung (w/m/d)",
 "co": "TÜV SÜD AG",
@@ -47,6 +124,9 @@
 },
 "desc": "Ingenieur/in - Maschinenbau Ingenieur/in - Maschinenbau",
 "id": "84d548ada1cc",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-29",
 "applied_co": 0,
 "applied_role": false
@@ -87,6 +167,9 @@
 },
 "desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
 "id": "f73e1fc6c2b5",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-29",
 "applied_co": 0,
 "applied_role": false
@@ -126,6 +209,9 @@
 },
 "desc": "Qualitätssicherungstechniker/in Werkstoffprüfer/in (mit Schwerpunkten) Werkstoffprüfer/in (mit Schwerpunkten) Qualitätssicherungstechniker/in",
 "id": "6935de1ab3cf",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-29",
 "applied_co": 0,
 "applied_role": false
@@ -285,6 +371,9 @@
 },
 "desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
 "id": "cfa98468dd86",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-29",
 "applied_co": 0,
 "applied_role": false
@@ -2241,6 +2330,7 @@
 "desc": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU und dafür suchen wir dich: als ambitionierte:r Qualitätsprüfer (m/w/d), der:die wie wir Technologien auf die nächste Stufe bringen möchte. Wir realisieren spannende Projekte für namhafte Kunden in allen Technologiebereichen und für alle Branchen und übernehmen Verantwortung für komplexe Entwicklungsprojekte.Qualitätsprüfer (m/w/d)Diese Herausforderungen übernimmst duDurchführung von zerstörungsfreien Prüfungen an Bauteilen und Werkstoffen (UT-, VT- und PT-Verfahren)Bewertung und Dokumentation von Prüfergebnissen gemäß Normen und KundenvorgabenMitwirkung bei der Qualitätssicherung entlang der gesamten ProduktionsketteErstellung von Prüfberichten und Weitergabe relevanter Informationen an die FachabteilungenUnterstützung bei der kontinuierlichen Verbesserung von PrüfprozessenDas sind deine Perspektiven für die ZukunftUnbefristeter ArbeitsvertragBetriebliche Altersvorsorge35h-WocheSatte Rabatte mit Einkaufsvergünstigungen, z. B. bei Reisen, Elektronik oder AutosBei uns kannst du Verantwortung übernehmen und dich weiterentwickelnBei uns kannst du eigene Ideen einbringen und aktiv mitgestaltenSonderurlaub für wichtige private Anlässe, z. B. Hochzeit, Umzug, GeburtUnsere Erwartungen an dichAbgeschlossene technische Ausbildung (z. B. Metalltechnik, Werkstoffprüfung, Maschinenbau) Fortbildung zum:zur Zerstörungsfreien Prüfer:in (Level 1 oder 2 nach ISO 9712)Fundierte Kenntnisse in Ultraschallprüfung (UT), Sichtprüfung (VT) und Farbeindringprüfung (PT) Erfahrungen in Werkstoffprüfung und QualitätssicherungSehr gute Deutschkenntnisse sind zwingend erforderlichUnser Angebot ist wie für dich gemacht? Dann freuen wir uns auf deine Bewerbung - gern online oder per E-Mail unter der Kennziffer LI68-52165-D bei Frau Flonja Zeneli. Wir matchen: dein Potenzial und unsere Möglichkeiten. Challenge accepted? Starten wir gemeinsam das nächste Level und entwickeln die Zukunft!Flonja ZeneliTalent Acquisition SpecialistFERCHAU GmbHWanheimer Straße 6640472 DüsseldorfDeutschlandFon +49 211 179395-13duesseldorf@ferchau.com",
 "id": "737fc9425fd1",
 "also": [
+"Arbeitsagentur",
 "LinkedIn"
 ],
 "firstSeen": "2026-12-27",
