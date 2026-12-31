@@ -1,9 +1,9 @@
 {
-"generated": "2026-12-30 05:46 UTC",
-"count": 700,
+"generated": "2026-12-31 05:47 UTC",
+"count": 704,
 "status": {
-"Arbeitsagentur": "ok (90)",
-"Arbetsförmedlingen": "ok (60)",
+"Arbeitsagentur": "ok (83)",
+"Arbetsförmedlingen": "ok (54)",
 "EURAXESS": "ok (12)",
 "Apify budget": "paused: $4.77 used, cap $4.50",
 "SSAB": "ok (0)",
@@ -11,6 +11,167 @@
 },
 "applied_total": 246,
 "jobs": [
+{
+"t": "Production Engineer – CNC Machining & Programming",
+"co": "Veritaz AB",
+"loc": "Vänersborg, Sweden",
+"country": "SE",
+"url": "https://arbetsformedlingen.se/platsbanken/annonser/31900081",
+"posted": "2026-12-24",
+"src": "Arbetsförmedlingen",
+"fit": 68,
+"tags": [
+"Quality (QA/QC/CAPA)",
+"Process optimisation"
+],
+"flags": [
+"Swedish asked"
+],
+"lang": "en",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "en",
+"headline": "Materials Testing Engineer (M.Sc.) | SEM-EDS & Metallography",
+"summary": "Materials engineer with hands-on laboratory experience in SEM-EDS, metallographic preparation, hardness testing and slag analysis (Horn & Co. Gruppe) and inclusion characterisation for 100Cr6 bearing steel (Deutsche Edelstahlwerke).",
+"lead": [
+"Performed SEM-EDS, hardness testing, slag analysis and full metallographic preparation on steel and slag samples (Horn & Co. Gruppe).",
+"Characterised non-metallic inclusions (morphology, size distribution, composition) by SEM-EDS to assess steel cleanliness (DEW).",
+"Documented measurement data in Excel databases and wrote test reports supporting QA release decisions (Horn & Co. Gruppe).",
+"Reduced total oxygen (O_tot) in 100Cr6 bearing steel from 12 ppm to 7 ppm through root cause analysis and optimisation of alloying and vacuum degassing (DEW)."
+],
+"match": [
+"Process optimisation",
+"Aluminium composites (BSc thesis)"
+],
+"gaps": [
+"CAD"
+]
+},
+"desc": "Job Description We are looking for a structured, technically curious and solution-oriented Production Engineer with a focus on CNC machining and programming. The role is on-site in Vanersborg, within industrial manufacturing with automated processes and robotics. You will provide hands-on technical support close to production, solve problems and drive improvements. You will develop machining processes with a focus on quality, cost, productivity and operational reliability, and create, simulate and optimise CNC programs for multi-axis milling and turning. You will work with design engineers, operators, maintenance staff and suppliers on industrialisation and preparation of new products, machines and tools. The environment covers CNC-controlled machines, automation and manufacturing cells. What You Will Work On Develop machining processes with a focus on quality, cost, productivity and operational reliability. Create, simulate and optimise CNC programs for multi-axis milling and turning. Optimise programs and processes to achieve stable and efficient production. Provide technical support and problem-solving close to production. Drive continuous improvement work together with the production team. Evaluate new manufacturing methods, tools and techniques. Take part in investment projects for new machines, automation and manufacturing cells. Work with design and production on industrialisation and production adaptation. Prepare the introduction of new products, machines and tools. Collaborate with operators, design engineers, maintenance staff and suppliers. Combine independent analysis with practical problem-solving on the shop floor. What You Bring Fluent Swedish required. At least three years of hands-on experience of machining with CNC-controlled machines. Experience of independent CNC programming. Good understanding of metal cutting and machining processes. Education from university or vocational college in manufacturing, mechanical or production engineering, or equivalent competence gained through work experience. Good command of Swedish and English, spoken and written. Ability to work on-site in Vanersborg, close to production. Strong collaboration skills and a structured, solution-oriented way of working. Ability to combine independent analysis with practical problem-solving. Meritorious Experience of programming PLC systems. Experience of CAD and 3D modelling. Experience of project management in manufacturing industry. Experience of machining in five-ax",
+"id": "13f13a37f389",
+"firstSeen": "2026-12-31",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Fachkraft (m/w/d) im Chemielabor für Raumfahrtkomponenten für Raumfahrt",
+"co": "SimpleXX GmbH",
+"loc": "Hardthausen am Kocher, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004211770-S",
+"posted": "2026-12-30",
+"src": "Arbeitsagentur",
+"fit": 66,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffprüfingenieur (M.Sc.) | REM-EDX & Metallographie",
+"summary": "Werkstoffingenieur mit praktischer Laborerfahrung in REM-EDX, metallographischer Präparation, Härteprüfung und Schlackenanalyse (Horn & Co. Gruppe) sowie Einschlusscharakterisierung an 100Cr6-Wälzlagerstahl (Deutsche Edelstahlwerke).",
+"lead": [
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW)."
+],
+"match": [
+"Materials testing",
+"Quality assurance"
+],
+"gaps": []
+},
+"desc": "Chemikant/in Chemielaborant/in Werkstoffprüfer/in (mit Schwerpunkten) Chemikant/in Chemielaborant/in Qualitätssicherer/in Reinheitsanalytik Qualitätssicherungsprüfer/in Prüftechniker/in - Chemie",
+"id": "de3a4b8bba49",
+"firstSeen": "2026-12-31",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Qualitätstechniker (m/w/d) für Raumfahrt",
+"co": "SimpleXX GmbH",
+"loc": "Hardthausen am Kocher, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004211875-S",
+"posted": "2026-12-30",
+"src": "Arbeitsagentur",
+"fit": 62,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "",
+"track": "Testing & Lab",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffprüfingenieur (M.Sc.) | REM-EDX & Metallographie",
+"summary": "Werkstoffingenieur mit praktischer Laborerfahrung in REM-EDX, metallographischer Präparation, Härteprüfung und Schlackenanalyse (Horn & Co. Gruppe) sowie Einschlusscharakterisierung an 100Cr6-Wälzlagerstahl (Deutsche Edelstahlwerke).",
+"lead": [
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW)."
+],
+"match": [
+"Materials testing",
+"Quality assurance"
+],
+"gaps": [
+"NDT / ZfP"
+]
+},
+"desc": "Qualitätssicherungstechniker/in Qualitätskontrolleur/in Werkstoffprüfer/in (mit Schwerpunkten) Qualitätssicherungstechniker/in Qualitätskontrolleur/in Qualitätssicherung Qualitätsprüfer/in Messtechniker/in Zerstörungsfreie Prüfung",
+"id": "c8b9384adf01",
+"firstSeen": "2026-12-31",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Werkstoffprüfer (m/w/d) dringend",
+"co": "ARWA Personaldienstleistungen GmbH",
+"loc": "Könnern, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14385-477-2677887-26-S",
+"posted": "2026-12-30",
+"src": "Arbeitsagentur",
+"fit": 44,
+"tags": [
+"Materials",
+"Testing / characterisation"
+],
+"flags": [
+"Temp agency / Zeitarbeit: check visa rules"
+],
+"lang": "",
+"track": "Materials",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
+"lead": [
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": []
+},
+"desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
+"id": "00eec9b8a0f6",
+"firstSeen": "2026-12-31",
+"applied_co": 0,
+"applied_role": false
+},
 {
 "t": "Qualitätsprüfer (m/w/d) – Fertigung & Produktion",
 "co": "Orizon GmbH NL Augsburg Nord",
@@ -45,6 +206,9 @@
 },
 "desc": "Werkstoffprüfer/in - Metalltechnik Industriemechaniker/in Werkstoffprüfer/in - Metalltechnik Industriemechaniker/in Feinwerkmechaniker/in Zerspanungsmechaniker",
 "id": "3eb444c90e85",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-30",
 "applied_co": 0,
 "applied_role": false
@@ -84,6 +248,9 @@
 },
 "desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
 "id": "8bfe01ee0c0d",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-30",
 "applied_co": 0,
 "applied_role": false
@@ -124,6 +291,50 @@
 },
 "desc": "Ingenieur/in - Maschinenbau Ingenieur/in - Maschinenbau",
 "id": "84d548ada1cc",
+"also": [
+"Arbeitsagentur"
+],
+"firstSeen": "2026-12-29",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "ZfP-Prüfer (m/w/d)",
+"co": "Hoffmeier Industrieanlagen GmbH + Co. KG",
+"loc": "Hamm, Westfalen, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19207-j147S1537-2928-S",
+"posted": "2026-12-28",
+"src": "Arbeitsagentur",
+"fit": 62,
+"tags": [
+"Materials",
+"Testing / characterisation",
+"Quality (QA/QC/CAPA)"
+],
+"flags": [],
+"lang": "",
+"track": "Quality",
+"tailor": {
+"lang": "de",
+"headline": "Qualitätsingenieur (M.Sc.) | Metalle, Ursachenanalyse & CAPA",
+"summary": "Qualitätsorientierter Werkstoffingenieur mit Erfahrung in Ursachenanalyse, Lieferanten-CAPA und Wareneingangsprüfung (Amara Raja), QS-Prüfberichten (Horn & Co. Gruppe) und messbarer Qualitätsverbesserung bei 100Cr6 (O_tot 12 auf 7 ppm).",
+"lead": [
+"Unterstützung von Lieferanten-CAPA zur Behebung wiederkehrender Qualitätsabweichungen (Amara Raja).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": [
+"NDT / ZfP",
+"Welding"
+]
+},
+"desc": "Schweißfachmann/-frau Werkstoffprüfer/in (mit Schwerpunkten) Werkstoffprüfer/in (mit Schwerpunkten) Schweißfachmann/-frau Qualitätsfachmann/-frau - Fertigungsprüftechnik ZfP Prüfungen DIN EN ISO 9712",
+"id": "16980a2a0a46",
 "also": [
 "Arbeitsagentur"
 ],
@@ -246,46 +457,6 @@
 },
 "desc": "Ingenieur/in - Werkstofftechnik Ingenieur/in - Werkstofftechnik",
 "id": "976d2bda902d",
-"also": [
-"Arbeitsagentur"
-],
-"firstSeen": "2026-12-29",
-"applied_co": 0,
-"applied_role": false
-},
-{
-"t": "ZfP-Prüfer (m/w/d)",
-"co": "Hoffmeier Industrieanlagen GmbH & Co. KG",
-"loc": "Hamm, Westfalen, Germany",
-"country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-4af0195a-d779-4a44--S",
-"posted": "2026-12-29",
-"src": "Arbeitsagentur",
-"fit": 52,
-"tags": [
-"Materials",
-"Testing / characterisation"
-],
-"flags": [],
-"lang": "",
-"track": "Materials",
-"tailor": {
-"lang": "de",
-"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
-"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
-"lead": [
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
-],
-"match": [],
-"gaps": [
-"NDT / ZfP"
-]
-},
-"desc": "Ingenieur/in - Werkstofftechnik Ingenieur/in - Werkstofftechnik",
-"id": "16980a2a0a46",
 "also": [
 "Arbeitsagentur"
 ],
@@ -7282,48 +7453,6 @@
 },
 "desc": "Lohn - CHF85'800 - 89'700Unser ROCKEN Partner ist ein international tätiges Schweizer Industrieunternehmen, das sich auf die Entwicklung und Herstellung hochpräziser Metallgewebe und kundenspezifischer technischer Komponenten spezialisiert hat. Mit modernen Fertigungstechnologien, ausgeprägtem Engineering-Know-how und hohen Qualitätsstandards bietet das Unternehmen innovative Lösungen für anspruchsvolle industrielle Anwendungen.RolleDu möchtest industrielle Fertigungsprozesse nachhaltig verbessern und deine technischen sowie methodischen Kompetenzen in anspruchsvollen Optimierungsprojekten einsetzen?In dieser Funktion übernimmst du eine zentrale Rolle bei der Weiterentwicklung bestehender Produktionsstrukturen. Du identifizierst Verbesserungspotenziale, entwickelst wirtschaftliche Prozesslösungen und begleitest deren praktische Umsetzung. Gemeinsam mit verschiedenen Fachabteilungen gestaltest du effiziente Fertigungsabläufe und förderst eine nachhaltige Verbesserungskultur.VerantwortungDu führst systematische Arbeitsablauf- und Zeituntersuchungen nach REFA-Methodik durch und erarbeitest daraus konkrete Massnahmen zur Verbesserung der Fertigungsprozesse.Du koordinierst die Zusammenarbeit zwischen Produktion, Technik, Qualitätsmanagement, Logistik und Einkauf bei der Realisierung bereichsübergreifender Verbesserungsprojekte.Du entwickelst standardisierte Arbeitsmethoden und Prozessvorgaben, um reproduzierbare, effiziente und qualitativ hochwertige Fertigungsabläufe sicherzustellen.Du wertest produktionsrelevante Kennzahlen aus, identifizierst Abweichungen und leitest geeignete Massnahmen zur Steigerung der betrieblichen Leistungsfähigkeit ab.Du verantwortest Lean- und KVP-Projekte von der Identifikation bestehender Verbesserungspotenziale bis zur praktischen Umsetzung der erarbeiteten Massnahmen.Du prüfst innovative Fertigungs- und Prozesskonzepte hinsichtlich ihrer technischen Realisierbarkeit und Wirtschaftlichkeit und validierst diese durch praktische Versuche.Du unterstützt die Integration neuer Produktionsanlagen in bestehende Fertigungsstrukturen und begleitest technische Optimierungsprojekte.Du untersuchst bestehende Produktionsprozesse auf Schwachstellen und entwickelst nachhaltige Lösungen zur Verbesserung von Produktivität, Qualität und Ressourceneinsatz.Du wirkst aktiv an der Weiterentwicklung industrieller Produktionsstrukturen mit und etablierst effiziente Arbeitsabläufe im operativen Fertigungsumfeld.QualifikationenDu verfügst über eine abgesch",
 "id": "8c586a700bc5",
-"firstSeen": "2026-12-24",
-"applied_co": 0,
-"applied_role": false
-},
-{
-"t": "Werkstoffprüfer (m/w/d)",
-"co": "Cavio Personalmanagement GmbH Niederlassung Duisburg",
-"loc": "Duisburg, Germany",
-"country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-70A25899-S",
-"posted": "2026-12-23",
-"src": "Arbeitsagentur",
-"fit": 44,
-"tags": [
-"Materials",
-"Testing / characterisation"
-],
-"flags": [
-"Temp agency / Zeitarbeit: check visa rules"
-],
-"lang": "",
-"track": "Materials",
-"tailor": {
-"lang": "de",
-"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
-"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
-"lead": [
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
-],
-"match": [
-"Materials testing"
-],
-"gaps": []
-},
-"desc": "Werkstoffprüfer/in (mit Schwerpunkten) Werkstoffprüfer/in (mit Schwerpunkten)",
-"id": "2882d8ec864b",
-"also": [
-"Arbeitsagentur"
-],
 "firstSeen": "2026-12-24",
 "applied_co": 0,
 "applied_role": false
@@ -29693,8 +29822,8 @@
 "co": "SEH Engineering GmbH",
 "loc": "Hannover, Germany",
 "country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260722-19286029-S",
-"posted": "2026-12-28",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261202-34333401-S",
+"posted": "2026-12-30",
 "src": "Arbeitsagentur",
 "fit": 62,
 "tags": [
@@ -30819,6 +30948,134 @@
 "applied_role": false
 },
 {
+"t": "Werkstoffprüfer (m/w/d)",
+"co": "GeAT mbH Aschersleben",
+"loc": "Könnern, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15631-PUMI3FDXWI5EMCG1-S",
+"posted": "2026-12-30",
+"src": "Arbeitsagentur",
+"fit": 44,
+"tags": [
+"Materials",
+"Testing / characterisation"
+],
+"flags": [
+"Temp agency / Zeitarbeit: check visa rules"
+],
+"lang": "",
+"track": "Materials",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
+"lead": [
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": []
+},
+"desc": "Werkstoffprüfer/in (mit Schwerpunkten) Werkstoffprüfer/in (mit Schwerpunkten)",
+"id": "9d73a430614c",
+"also": [
+"Arbeitsagentur"
+],
+"firstSeen": "2026-12-13",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Werkstoffprüfer (m/w/d)",
+"co": "Cavio Personalmanagement GmbH Niederlassung Duisburg",
+"loc": "Oberhausen, Rheinland, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-70A25982-S",
+"posted": "2026-12-30",
+"src": "Arbeitsagentur",
+"fit": 44,
+"tags": [
+"Materials",
+"Testing / characterisation"
+],
+"flags": [
+"Temp agency / Zeitarbeit: check visa rules"
+],
+"lang": "",
+"track": "Materials",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
+"lead": [
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": []
+},
+"desc": "Werkstoffprüfer/in (mit Schwerpunkten) Werkstoffprüfer/in (mit Schwerpunkten)",
+"id": "e2718320e7d5",
+"also": [
+"Arbeitsagentur"
+],
+"firstSeen": "2026-12-13",
+"applied_co": 0,
+"applied_role": false
+},
+{
+"t": "Werkstoffprüfer (m/w/d) zerstörungsfreie Prüfung",
+"co": "Cavio Personalmanagement GmbH",
+"loc": "Essen, Ruhr, Germany",
+"country": "DE",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-70A26071-S",
+"posted": "2026-12-30",
+"src": "Arbeitsagentur",
+"fit": 44,
+"tags": [
+"Materials",
+"Testing / characterisation"
+],
+"flags": [
+"Temp agency / Zeitarbeit: check visa rules"
+],
+"lang": "",
+"track": "Materials",
+"tailor": {
+"lang": "de",
+"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
+"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
+"lead": [
+"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
+"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
+"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
+"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
+],
+"match": [
+"Materials testing"
+],
+"gaps": [
+"NDT / ZfP"
+]
+},
+"desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
+"id": "56d07b434574",
+"also": [
+"Arbeitsagentur"
+],
+"firstSeen": "2026-12-13",
+"applied_co": 0,
+"applied_role": false
+},
+{
 "t": "Werkstoffprüfer Metalltechnik ZP (m/w/d)",
 "co": "temPERSO Rummel & Glass GmbH",
 "loc": "Aalen, Württemberg, Germany",
@@ -30853,50 +31110,6 @@
 },
 "desc": "Werkstoffprüfer/in (mit Schwerpunkten) Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in (mit Schwerpunkten)",
 "id": "ebf82faeb90e",
-"also": [
-"Arbeitsagentur"
-],
-"firstSeen": "2026-12-13",
-"applied_co": 0,
-"applied_role": false
-},
-{
-"t": "Werkstoffprüfer (m/w/d) zerstörungsfreie Prüfung",
-"co": "Cavio Personalmanagement GmbH",
-"loc": "Essen, Ruhr, Germany",
-"country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14751-70A25869-S",
-"posted": "2026-12-17",
-"src": "Arbeitsagentur",
-"fit": 44,
-"tags": [
-"Materials",
-"Testing / characterisation"
-],
-"flags": [
-"Temp agency / Zeitarbeit: check visa rules"
-],
-"lang": "",
-"track": "Materials",
-"tailor": {
-"lang": "de",
-"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
-"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
-"lead": [
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
-],
-"match": [
-"Materials testing"
-],
-"gaps": [
-"NDT / ZfP"
-]
-},
-"desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
-"id": "56d07b434574",
 "also": [
 "Arbeitsagentur"
 ],
@@ -31028,48 +31241,6 @@
 "also": [
 "Arbeitsagentur",
 "StepStone"
-],
-"firstSeen": "2026-12-13",
-"applied_co": 0,
-"applied_role": false
-},
-{
-"t": "Werkstoffprüfer (m/w/d)",
-"co": "GeAT mbH Aschersleben",
-"loc": "Könnern, Germany",
-"country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15631-J3HO6AL9HUE9OMJU-S",
-"posted": "2026-12-10",
-"src": "Arbeitsagentur",
-"fit": 44,
-"tags": [
-"Materials",
-"Testing / characterisation"
-],
-"flags": [
-"Temp agency / Zeitarbeit: check visa rules"
-],
-"lang": "",
-"track": "Materials",
-"tailor": {
-"lang": "de",
-"headline": "Werkstoffingenieur (M.Sc.) | Metallische Werkstoffe & Charakterisierung",
-"summary": "Werkstoffingenieur (M.Sc. Metallic Materials Technology, TU Bergakademie Freiberg), der Prozess, Zusammensetzung, Gefüge und Bauteilqualität verknüpft, mit Industrieerfahrung bei den Deutschen Edelstahlwerken und Horn & Co. Gruppe.",
-"lead": [
-"Charakterisierung nichtmetallischer Einschlüsse (Morphologie, Größenverteilung, Zusammensetzung) mittels REM-EDX zur Bewertung des Reinheitsgrads (DEW).",
-"Senkung des Gesamtsauerstoffgehalts (O_tot) in 100Cr6-Wälzlagerstahl von 12 ppm auf 7 ppm durch Ursachenanalyse und Optimierung von Legierung und Vakuumentgasung (DEW).",
-"Durchführung von REM-EDX-Analysen, Härteprüfungen, Schlackenanalysen und metallographischer Probenpräparation an Stahl- und Schlackeproben (Horn & Co. Gruppe).",
-"Dokumentation von Messdaten in Excel-Datenbanken und Erstellung von Prüfberichten als Grundlage für QS-Freigabeentscheidungen (Horn & Co. Gruppe)."
-],
-"match": [
-"Materials testing"
-],
-"gaps": []
-},
-"desc": "Werkstoffprüfer/in (mit Schwerpunkten) Werkstoffprüfer/in (mit Schwerpunkten)",
-"id": "9d73a430614c",
-"also": [
-"Arbeitsagentur"
 ],
 "firstSeen": "2026-12-13",
 "applied_co": 0,
