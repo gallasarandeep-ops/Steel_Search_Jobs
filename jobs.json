@@ -1,10 +1,10 @@
 {
-"generated": "2026-12-31 05:47 UTC",
+"generated": "2027-01-01 05:51 UTC",
 "count": 704,
 "status": {
-"Arbeitsagentur": "ok (83)",
-"Arbetsförmedlingen": "ok (54)",
-"EURAXESS": "ok (12)",
+"Arbeitsagentur": "ok (81)",
+"Arbetsförmedlingen": "ok (55)",
+"EURAXESS": "ok (6)",
 "Apify budget": "paused: $4.77 used, cap $4.50",
 "SSAB": "ok (0)",
 "Calderys": "ok (0)"
@@ -88,6 +88,9 @@
 },
 "desc": "Chemikant/in Chemielaborant/in Werkstoffprüfer/in (mit Schwerpunkten) Chemikant/in Chemielaborant/in Qualitätssicherer/in Reinheitsanalytik Qualitätssicherungsprüfer/in Prüftechniker/in - Chemie",
 "id": "de3a4b8bba49",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-31",
 "applied_co": 0,
 "applied_role": false
@@ -129,6 +132,9 @@
 },
 "desc": "Qualitätssicherungstechniker/in Qualitätskontrolleur/in Werkstoffprüfer/in (mit Schwerpunkten) Qualitätssicherungstechniker/in Qualitätskontrolleur/in Qualitätssicherung Qualitätsprüfer/in Messtechniker/in Zerstörungsfreie Prüfung",
 "id": "c8b9384adf01",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-31",
 "applied_co": 0,
 "applied_role": false
@@ -168,6 +174,9 @@
 },
 "desc": "Werkstoffprüfer/in - Metalltechnik Werkstoffprüfer/in - Metalltechnik",
 "id": "00eec9b8a0f6",
+"also": [
+"Arbeitsagentur"
+],
 "firstSeen": "2026-12-31",
 "applied_co": 0,
 "applied_role": false
@@ -29488,8 +29497,8 @@
 "co": "Orange Engineering GmbH & Co. KG",
 "loc": "Bremen, Germany",
 "country": "DE",
-"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004087042-S",
-"posted": "2026-12-11",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004192779-S",
+"posted": "2027-01-01",
 "src": "Arbeitsagentur",
 "fit": 70,
 "tags": [
